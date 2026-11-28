@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T10:15:24.274Z",
+ "at": "2026-11-28T18:23:31.323Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61289-elio-lefleur-a-combattu-a-wwe-main-event": "2026-11-14",
@@ -377,7 +377,12 @@
   "poll:p-20261128-cody-clan": "2026-11-28",
   "poll:p-20261128-jacy-face": "2026-11-28",
   "poll:p-20261128-iquit": "2026-11-28",
-  "story:magnum-tully-iquit-1985": "2026-11-28"
+  "story:magnum-tully-iquit-1985": "2026-11-28",
+  "a:https://www.catch-newz.com/wwe/newz/61063-carte-wwe-survivor-series-wargames-2026": "2026-11-28",
+  "a:https://www.catch-newz.com/wwe/newz/61693-les-benefices-de-bronson-reed-sur-le-wwe-shop-seront-reverses-a-sa-famille": "2026-11-28",
+  "a:https://www.voxcatch.fr/2026/11/28/resultats-wwe-smackdown-27-novembre-2026/": "2026-11-28",
+  "a:https://www.catch-arena.com/bronson-reed-rappele-avant-wwe-survivor-series-dans-le-dernier-grapsody/": "2026-11-28",
+  "fd:WWE:2026-11-28": "2026-11-28"
  },
  "pend": {}
 }
