@@ -1,34 +1,7 @@
 {
- "at": "2026-11-28T18:23:31.323Z",
+ "at": "2026-11-28T23:55:03.843Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/61289-elio-lefleur-a-combattu-a-wwe-main-event": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/resultats/61271-wwe-smackdown-13-novembre-2026": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/newz/61291-stephanie-vaquer-rejoint-lequipe-de-charlotte-flair-le-wargames-feminin-est-officiel-pour-les-survivor-series": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/newz/61293-charlotte-flair-et-fatal-influence-invitees-au-john-cena-classic-a-smackdown": "2026-11-14",
-  "a:https://www.catch-newz.com/aew/newz/61292-perturbations-des-vols-aux-etats-unis-aew-full-gear-2026-impacte": "2026-11-14",
-  "poll:p-20261114-wargames-femmes": "2026-11-14",
-  "poll:p-20261114-destx-slater": "2026-11-14",
-  "poll:p-20261114-nxt-punk": "2026-11-14",
-  "poll:p-20261114-babies": "2026-11-14",
-  "story:austin-car-1999": "2026-11-14",
-  "t:wwe-tt:2026-11-13:dn6tg6o": "2026-11-14",
-  "ple:AEW:2026-11-14": "2026-11-14",
-  "ple:Stardom:2026-11-14": "2026-11-14",
-  "ple:Marigold:2026-11-14": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/newz/61266-mila-smidt-cory-zero-et-jgu-mises-a-lhonneur-dans-le-pwi-250-feminin-2026": "2026-11-14",
-  "a:https://www.voxcatch.fr/2026/11/14/resultats-wwe-smackdown-13-novembre-2026/": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/newz/61290-carlito-jai-limpression-que-la-wwe-ne-croyait-pas-en-liv-morgan": "2026-11-14",
-  "fd:AEW:2026-11-14": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/newz/61241-damian-priest-explique-pourquoi-il-a-soudainement-disparu-de-la-aaa": "2026-11-14",
-  "a:https://www.catch-newz.com/international/resultats/61296-resultats-de-cmll-viernes-espectacular-du-13-novembre-2026": "2026-11-14",
-  "a:https://www.catch-newz.com/wwe/newz/61301-spike-dudley-signe-un-contrat-de-legende-avec-la-wwe": "2026-11-14",
-  "a:https://www.catch-newz.com/aew/newz/61302-laew-organise-des-vols-prives-pour-full-gear-2026": "2026-11-14",
-  "c:WWE:2026-11-28:pntf9g": "2026-11-14",
-  "c:WWE:2026-11-28:1qnlcvx": "2026-11-14",
-  "a:https://www.catch-newz.com/international/newz/61309-tna-destination-x-2026-est-maintenu-mais-avec-des-changements": "2026-11-14",
-  "fr:2026-11-14": "2026-11-14",
-  "pick:AEW:2026-11-14": "2026-11-14",
   "a:https://www.catch-newz.com/aew/resultats/61305-aew-full-gear-2026": "2026-11-15",
   "a:https://www.catch-newz.com/aew/newz/61321-les-kasper-brothers-creed-brothers-signent-a-laew": "2026-11-15",
   "a:https://www.catch-newz.com/wwe/resultats/61306-resultats-et-streaming-aaa-lucha-libre-14-novembre-2026": "2026-11-15",
@@ -382,7 +355,23 @@
   "a:https://www.catch-newz.com/wwe/newz/61693-les-benefices-de-bronson-reed-sur-le-wwe-shop-seront-reverses-a-sa-famille": "2026-11-28",
   "a:https://www.voxcatch.fr/2026/11/28/resultats-wwe-smackdown-27-novembre-2026/": "2026-11-28",
   "a:https://www.catch-arena.com/bronson-reed-rappele-avant-wwe-survivor-series-dans-le-dernier-grapsody/": "2026-11-28",
-  "fd:WWE:2026-11-28": "2026-11-28"
+  "fd:WWE:2026-11-28": "2026-11-28",
+  "a:https://www.catch-newz.com/wwe/resultats/61695-wwe-survivor-series-wargames-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61694-lordre-des-matchs-de-wwe-survivor-series-wargames-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61696-les-premiers-details-entourant-les-circonstances-du-deces-de-bronson-reed": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61692-countdown-to-wwe-survivor-series-wargames-2026": "2026-11-29",
+  "a:https://www.catch-arena.com/mjf-defend-oba-femi-apres-le-deces-tragique-de-bronson-reed/": "2026-11-29"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 5 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "5 nouvelles infos"
+   }
+  ]
+ }
 }
