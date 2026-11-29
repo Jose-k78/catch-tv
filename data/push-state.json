@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T06:53:38.175Z",
+ "at": "2026-11-29T16:08:35.788Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/aew/resultats/61305-aew-full-gear-2026": "2026-11-15",
@@ -369,26 +369,15 @@
   "a:https://www.voxcatch.fr/2026/11/29/resultats-de-wwe-survivor-series-2026/": "2026-11-29",
   "a:https://www.catch-arena.com/wwe-prepare-un-duel-pour-le-titre-mondial-entre-roman-reigns-et-royce-keys/": "2026-11-29",
   "a:https://www.catch-arena.com/mjf-defend-oba-femi-face-aux-critiques-apres-la-mort-de-bronson-reed/": "2026-11-29",
-  "a:https://www.catch-arena.com/alexa-bliss-et-tatum-paxley-recuperent-les-titres-par-equipes-feminins-a-smackdown/": "2026-11-29"
+  "a:https://www.catch-arena.com/alexa-bliss-et-tatum-paxley-recuperent-les-titres-par-equipes-feminins-a-smackdown/": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61715-date-et-lieu-de-wwe-elimination-chamber-2027": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61714-roman-reigns-va-attendre-le-946-a-wwe-raw-suite-aux-survivor-series-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/international/resultats/61711-resultats-du-jour-5-de-la-njpw-world-tag-league-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/international/resultats/61710-resultats-du-jour-4-de-la-njpw-world-tag-league-2026": "2026-11-29",
+  "a:https://www.catch-arena.com/iyo-sky-defend-son-titre-feminin-intercontinental-face-a-sol-ruca-ce-lundi-a-raw/": "2026-11-29",
+  "a:https://www.catch-newz.com/international/resultats/61708-resultats-de-cmll-sabado-de-coliseo-du-28-novembre-2026": "2026-11-29",
+  "ple:NJPW:2026-11-29": "2026-11-29",
+  "ple:Stardom:2026-11-29": "2026-11-29"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 5 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "5 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 9 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "9 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
