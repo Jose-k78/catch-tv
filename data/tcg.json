@@ -4166,26 +4166,7 @@
   "back": "img/tcg/mwdl0lb3.jpg",
   "booster": "img/tcg/mwb10ljw.jpg"
  },
- "boosters": [
-  {
-   "id": "b-mwc70wmo",
-   "t": "946 Pack",
-   "n": 5,
-   "gim": 25,
-   "k": "WWE",
-   "cards": [
-    "Royce Keys",
-    "Jaida Parker",
-    "Carmelo Hayes",
-    "Lucien Price",
-    "Bronco Nima",
-    "Cruz Montana"
-   ],
-   "sub": "",
-   "on": true,
-   "img": "img/tcg/mwc70peg.jpg"
-  }
- ],
+ "boosters": [],
  "evoAdd": {
   "leon-slater": [
    "tna-x"
