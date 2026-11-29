@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T23:55:03.843Z",
+ "at": "2026-11-29T06:53:38.175Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/aew/resultats/61305-aew-full-gear-2026": "2026-11-15",
@@ -360,7 +360,16 @@
   "a:https://www.catch-newz.com/wwe/newz/61694-lordre-des-matchs-de-wwe-survivor-series-wargames-2026": "2026-11-29",
   "a:https://www.catch-newz.com/wwe/newz/61696-les-premiers-details-entourant-les-circonstances-du-deces-de-bronson-reed": "2026-11-29",
   "a:https://www.catch-newz.com/wwe/newz/61692-countdown-to-wwe-survivor-series-wargames-2026": "2026-11-29",
-  "a:https://www.catch-arena.com/mjf-defend-oba-femi-apres-le-deces-tragique-de-bronson-reed/": "2026-11-29"
+  "a:https://www.catch-arena.com/mjf-defend-oba-femi-apres-le-deces-tragique-de-bronson-reed/": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61701-rey-mysterio-annonce-son-dernier-match-en-carriere": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61700-the-rock-remercie-les-fans-aux-wwe-survivor-series-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61697-john-cena-annonce-les-derniers-participants-du-john-cena-classic-aux-survivor-series": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61698-survivor-series-alexa-bliss-blessee-et-sortie-du-match-wargames": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61699-survivor-series-qui-a-gagne-entre-equipe-usa-et-equipe-mexique": "2026-11-29",
+  "a:https://www.voxcatch.fr/2026/11/29/resultats-de-wwe-survivor-series-2026/": "2026-11-29",
+  "a:https://www.catch-arena.com/wwe-prepare-un-duel-pour-le-titre-mondial-entre-roman-reigns-et-royce-keys/": "2026-11-29",
+  "a:https://www.catch-arena.com/mjf-defend-oba-femi-face-aux-critiques-apres-la-mort-de-bronson-reed/": "2026-11-29",
+  "a:https://www.catch-arena.com/alexa-bliss-et-tatum-paxley-recuperent-les-titres-par-equipes-feminins-a-smackdown/": "2026-11-29"
  },
  "pend": {
   "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
@@ -371,6 +380,14 @@
     "url": "#/",
     "tag": "art",
     "short": "5 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "📰 9 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "9 nouvelles infos"
    }
   ]
  }
