@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T16:08:35.788Z",
+ "at": "2026-11-29T22:49:53.893Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/aew/resultats/61305-aew-full-gear-2026": "2026-11-15",
@@ -377,7 +377,27 @@
   "a:https://www.catch-arena.com/iyo-sky-defend-son-titre-feminin-intercontinental-face-a-sol-ruca-ce-lundi-a-raw/": "2026-11-29",
   "a:https://www.catch-newz.com/international/resultats/61708-resultats-de-cmll-sabado-de-coliseo-du-28-novembre-2026": "2026-11-29",
   "ple:NJPW:2026-11-29": "2026-11-29",
-  "ple:Stardom:2026-11-29": "2026-11-29"
+  "ple:Stardom:2026-11-29": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61639-preview-wwe-nxt-1er-decembre-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61722-austin-theory-bronson-reed-tu-es-la-personne-la-plus-geniale-du-monde": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61719-sol-ruca-aura-son-match-de-championnat-a-wwe-raw-le-30-novembre": "2026-11-29",
+  "a:https://www.catch-newz.com/international/newz/61709-carte-de-cmll-domingo-familiar-du-29-novembre-2026": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/newz/61716-la-wwe-honore-bronson-reed-aux-wwe-survivor-series": "2026-11-29",
+  "a:https://www.catch-arena.com/becky-lynch-rend-hommage-a-bronson-reed-apres-son-deces-en-wwe/": "2026-11-29",
+  "a:https://www.catch-arena.com/rey-mysterio-annonce-sa-retraite-wwe-avec-un-dernier-match-en-2027-a-mexico/": "2026-11-29",
+  "a:https://www.catch-newz.com/wwe/resultats/61718-resultats-et-streaming-aaa-lucha-libre-28-novembre-2026": "2026-11-29",
+  "fr:2026-11-29": "2026-11-29"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 8 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "8 nouvelles infos"
+   }
+  ]
+ }
 }
