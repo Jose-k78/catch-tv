@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "promotions": {
   "WWE": {
    "c": [
@@ -255,7 +255,11 @@
      "v": "Target Center Minneapolis",
      "h": "19:00",
      "tz": "America/New_York",
-     "dur": 240
+     "dur": 240,
+     "card": [
+      "Ladder match, titre mondial de la AEW : Will Ospreay contre MJF",
+      "Finale du Continental Classic : vainqueurs des demi-finales (à déterminer)"
+     ]
     }
    ],
    "s": {
@@ -371,7 +375,11 @@
       "Titre mondial féminin de la ROH : Athena contre Hyan",
       "Titre Television de la ROH : Action Andretti contre ELP contre Adam Priest",
       "Titre Pure féminin de la ROH (règles Pure) : Deonna Purrazzo contre Emi Sakura",
-      "Titres par équipe de la ROH : El Sky Team (Místico et Máscara Dorada) contre adversaires à annoncer"
+      "Titres par équipe de la ROH : El Sky Team (Místico et Máscara Dorada) contre adversaires à annoncer",
+      "Titre Pure de la ROH (règles Pure) : Lee Moriarty contre Wheeler Yuta",
+      "Titres par équipe à six de la ROH : Lethal Twist (Blake Christian, Jay Lethal et Lee Johnson) contre The Rascalz (Dezmond Xavier, Zachary Wentz et Myron Reed)",
+      "Titre Artist of Stardom : Triangle of Madness (Thekla, Julia Hart et Skye Blue) contre AZM, Miyu Amasaki et Marina Shafir",
+      "Finale du tournoi pour le titre Television féminin de la ROH : Zayda Steel contre adversaire à annoncer"
      ],
      "h": "19:00",
      "tz": "America/New_York",
