@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "promotions": {
   "WWE": {
    "c": [
@@ -73,7 +73,10 @@
      "d": "2026-12-12",
      "w": "Perth",
      "v": "RAC Arena Perth",
-     "nf": "82135686"
+     "nf": "82135686",
+     "card": [
+      "Titre Intercontinental : Ethan Page contre Chad Gable"
+     ]
     },
     {
      "t": "NXT Deadline",
@@ -89,7 +92,11 @@
      "br": "NXT",
      "h": "19:00",
      "tz": "America/New_York",
-     "dur": 180
+     "dur": 180,
+     "card": [
+      "Titre de NXT : Grayson Waller contre Mason Rook",
+      "Titre féminin de NXT (match Tables, Ladders & Chairs) : Kelani Jordan contre Kendal Grey"
+     ]
     }
    ],
    "s": {
