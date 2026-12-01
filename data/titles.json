@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -295,12 +295,17 @@
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
    "defs": [
     {
+     "d": "2026-11-28",
+     "ev": "Survivor Series: WarGames",
+     "vs": "Becky Lynch"
+    },
+    {
      "d": "2026-10-26",
      "ev": "Raw",
      "vs": "Becky Lynch (disqualification)"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "wwe-ic",
@@ -359,8 +364,14 @@
    ],
    "src": "Wrestling Inc.",
    "u": "https://www.wrestlinginc.com/2317253/wwe-raw-november-16-2026-results/",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-11-30",
+     "ev": "Raw",
+     "vs": "Sol Ruca"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "wwe-wtt",
@@ -388,8 +399,14 @@
    ],
    "src": "WWE.com",
    "u": "https://www.wwe.com/complete-crown-jewel-2026-results",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-11-30",
+     "ev": "Raw",
+     "vs": "Los Americanos (Bravo et Rayo Americano)"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "wwe-wwe",
