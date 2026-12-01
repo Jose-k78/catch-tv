@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "items": {
   "WWE|Raw|2026-10-26": {
    "txt": "Depuis le Save Mart Center de Fresno. Becky Lynch et Stephanie Vaquer se disputent la place d’aspirante n°1 au titre mondial féminin. Bayley et Lyra Valkyria règlent leurs comptes dans un match sans disqualification, IYO SKY affronte la championne intercontinentale Raquel Rodriguez sans titre en jeu (avec une chance au titre en vue), et Chad Gable et Dragon Lee font équipe contre Big Cass et Ethan Page.",
@@ -205,6 +205,21 @@
    "txt": "Final Battle, le grand rendez-vous de fin d'année de Ring of Honor, se tient au Boeing Center de San Antonio (Texas). Le titre mondial de la ROH se joue dans un Survival of the Fittest à six avec notamment Bandido et Mark Davis, tandis qu'Athena met en jeu le titre mondial féminin face à Hyan. Au programme aussi : un match à trois pour le titre Television (Action Andretti, ELP, Adam Priest), Deonna Purrazzo contre Emi Sakura sous règles Pure, et El Sky Team pour les titres par équipe.",
    "s": "The SmackDown Hotel",
    "u": "https://www.thesmackdownhotel.com/events-results/ppv-special/roh-final-battle-2026"
+  },
+  "WWE|Raw|2026-11-30": {
+   "txt": "Premier Raw après Survivor Series, au Simmons Bank Arena de North Little Rock (Arkansas). Penta et Je'Von Evans mettent en jeu le titre World Tag Team contre Los Americanos, IYO SKY défend le titre Women's Intercontinental face à Sol Ruca, et Chad Gable affronte Big Cass. Rey Mysterio et l'équipe Mexique ouvrent la soirée, tandis que The 946 et Roman Reigns restent au cœur des tensions.",
+   "s": "eWrestling",
+   "u": "https://ewrestling.com/article/wwe-raw-results-november-30-2026-little-rock-ar"
+  },
+  "WWE|NXT|2026-12-01": {
+   "txt": "Dernière ligne droite avant NXT TLC. Zilla Fatu, EK Prosper, Tristan Angels et Kam Hendrixx s'affrontent à quatre pour décrocher un match pour le titre North American de Jackson Drake à TLC. Mason Rook et le champion NXT Grayson Waller se retrouvent face à face, et Daga, Lexis King et Dion Lennox se disputent un match à trois.",
+   "s": "Ringside News",
+   "u": "https://www.ringsidenews.com/wwe-announces-several-matches-segments-december-1-nxt/"
+  },
+  "AEW|Dynamite|2026-12-02": {
+   "txt": "Dynamite de trois heures au Sames Auto Arena de Laredo (Texas), avec le retour annoncé de Will Ospreay. Mercedes Moné défend le titre mondial féminin contre Marina Shafir dans un No Holds Barred, et Queen Aminata remet le titre TBS en jeu face à Billie Starkz. La Continental Classic se poursuit (Takeshita contre Hangman Page, Jay White contre Brody King, Moxley contre Ciampa, Orange Cassidy contre Nick Wayne), et les Young Bucks et les Motor City Machine Guns retrouvent FTR et les Kasper Brothers.",
+   "s": "Catch-Newz",
+   "u": "https://catch-newz.com/aew/newz/61683-preview-aew-dynamite-2-decembre-2026"
   }
  }
 }
