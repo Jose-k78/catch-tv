@@ -1,524 +1,498 @@
 {
-  "updated": "2026-11-28",
-  "items": [
-    {
-      "id": "p-20261128-cody-clan",
-      "d": "2026-11-28",
-      "type": "",
-      "k": "WWE",
-      "q": "Cody Rhodes aimerait avoir son propre clan : avec qui doit-il le former ?",
-      "opts": [
-        "Jey Uso",
-        "Drew McIntyre",
-        "Sami Zayn"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261128-jacy-face",
-      "d": "2026-11-28",
-      "type": "",
-      "k": "WWE",
-      "q": "Jacy Jayne se dit ouverte à un rôle de gentille : tu veux la voir passer babyface ?",
-      "opts": [
-        "Oui",
-        "Non, elle est parfaite en heel"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261128-iquit",
-      "d": "2026-11-28",
-      "type": "",
-      "k": "",
-      "q": "Quel est le plus grand « I Quit » match de l'histoire ?",
-      "opts": [
-        "Magnum T.A. contre Tully Blanchard (1985)",
-        "The Rock contre Mankind (1999)",
-        "John Cena contre JBL (2005)"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261127-liv-becky",
-      "d": "2026-11-27",
-      "type": "",
-      "k": "WWE",
-      "q": "Survivor Series : qui gagne entre Liv Morgan et Becky Lynch ?",
-      "opts": [
-        "Liv Morgan",
-        "Becky Lynch"
-      ],
-      "other": false,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261127-usa-mexique",
-      "d": "2026-11-27",
-      "type": "",
-      "k": "WWE",
-      "q": "Survivor Series : Team USA ou Team Mexico, quelle équipe l'emporte ?",
-      "opts": [
-        "Team USA",
-        "Team Mexico"
-      ],
-      "other": false,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261127-meilleur-ss",
-      "d": "2026-11-27",
-      "type": "",
-      "k": "WWE",
-      "q": "Quelle est la plus grande soirée de l'histoire des Survivor Series ?",
-      "opts": [
-        "1991 : l'Undertaker bat Hulk Hogan",
-        "1997 : le Montreal Screwjob",
-        "2011 : le retour de The Rock"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261126-logan-paul",
-      "d": "2026-11-26",
-      "type": "",
-      "k": "WWE",
-      "q": "Le retour de Logan Paul à la WWE est annoncé pour décembre : face à qui doit-il revenir ?",
-      "opts": [
-        "Cody Rhodes",
-        "Jey Uso",
-        "Randy Orton"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261126-hardys",
-      "d": "2026-11-26",
-      "type": "",
-      "k": "TNA",
-      "q": "Les Hardy Boyz arrivent en fin de contrat avec la TNA : où doivent-ils aller en 2027 ?",
-      "opts": [
-        "Rester à la TNA",
-        "Revenir à la WWE",
-        "Retourner à l'AEW"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261126-keys-rock",
-      "d": "2026-11-26",
-      "type": "",
-      "k": "WWE",
-      "q": "Royce Keys menace The Rock avant les Survivor Series : tu veux voir un match entre eux ?",
-      "opts": [
-        "Oui, tout de suite",
-        "Oui, mais plus tard",
-        "Non"
-      ],
-      "other": false,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261126-dream-bull-rhea",
-      "d": "2026-11-26",
-      "type": "match",
-      "k": "",
-      "q": "Dream match : Bull Nakano contre Rhea Ripley, qui gagne ?",
-      "opts": [
-        "Bull Nakano",
-        "Rhea Ripley"
-      ],
-      "other": false,
-      "end": "2026-11-29"
-    },
-    {
-      "id": "p-20261125-cc-vainqueur",
-      "d": "2026-11-25",
-      "type": "",
-      "k": "AEW",
-      "q": "Continental Classic 2026 : qui va remporter le tournoi ?",
-      "opts": [
-        "Jon Moxley",
-        "Adam Page",
-        "Bandido"
-      ],
-      "other": true,
-      "end": "2026-12-19"
-    },
-    {
-      "id": "p-20261125-bret-shawn",
-      "d": "2026-11-25",
-      "type": "",
-      "k": "WWE",
-      "q": "Bret Hart ou Shawn Michaels : qui était le meilleur catcheur ?",
-      "opts": [
-        "Bret Hart",
-        "Shawn Michaels"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261125-montreal",
-      "d": "2026-11-25",
-      "type": "",
-      "k": "WWE",
-      "q": "Montreal Screwjob : qui est le plus responsable selon toi ?",
-      "opts": [
-        "Vince McMahon",
-        "Shawn Michaels",
-        "Bret Hart"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261122-gunther-ko",
-      "d": "2026-11-22",
-      "type": "",
-      "k": "WWE",
-      "q": "Gunther perd pour la première fois un match simple sans titre en jeu face à Kevin Owens : que doit-il faire ?",
-      "opts": [
-        "Exiger une revanche",
-        "Passer à autre chose"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261122-gable-ic",
-      "d": "2026-11-22",
-      "type": "",
-      "k": "WWE",
-      "q": "Chad Gable veut récupérer le titre Intercontinental : il y arrivera ?",
-      "opts": [
-        "Oui, bientôt",
-        "Non, pas cette fois"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261122-debut",
-      "d": "2026-11-22",
-      "type": "",
-      "k": "",
-      "q": "Quels sont les plus grands débuts de l'histoire du catch ?",
-      "opts": [
-        "L'Undertaker (Survivor Series 1990)",
-        "Kane (Badd Blood 1997)",
-        "Brock Lesnar (2002)"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261121-team-usa",
-      "d": "2026-11-21",
-      "type": "",
-      "k": "WWE",
-      "q": "Survivor Series : qui sera le 5e membre de la Team USA ?",
-      "opts": [
-        "Hacksaw Jim Duggan",
-        "Une star du roster actuel"
-      ],
-      "other": true,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261121-rich-swann",
-      "d": "2026-11-21",
-      "type": "",
-      "k": "TNA",
-      "q": "Rich Swann va quitter la TNA : où doit-il signer ?",
-      "opts": [
-        "AEW",
-        "WWE",
-        "Rester indépendant"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261121-equipe-fem",
-      "d": "2026-11-21",
-      "type": "",
-      "k": "",
-      "q": "Quelle est la plus grande équipe féminine de l'histoire ?",
-      "opts": [
-        "Crush Gals",
-        "Jumping Bomb Angels",
-        "The Kabuki Warriors"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261120-cody-heel",
-      "d": "2026-11-20",
-      "type": "",
-      "k": "WWE",
-      "q": "Plusieurs voix s’opposent à un heel turn de Cody Rhodes : et toi, tu en veux un ?",
-      "opts": [
-        "Oui, il est temps",
-        "Non, il doit rester face"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261120-rock-rumble",
-      "d": "2026-11-20",
-      "type": "",
-      "k": "WWE",
-      "q": "Charlotte Flair espère voir The Rock dans le Royal Rumble 2027 : il y sera ?",
-      "opts": [
-        "Oui, il entrera dans le Rumble",
-        "Non, pas de Rumble pour lui"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261120-jeff-hardy",
-      "d": "2026-11-20",
-      "type": "",
-      "k": "WWE",
-      "q": "Le retour de Jeff Hardy à la WWE serait inévitable : comment doit-il revenir ?",
-      "opts": [
-        "En équipe avec Matt Hardy",
-        "En solo"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261120-babies",
-      "d": "2026-11-20",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Liv Morgan et Athena ?",
-      "opts": [
-        "Liv Morgan",
-        "Athena"
-      ],
-      "other": false,
-      "end": "2026-11-22"
-    },
-    {
-      "id": "p-20261119-rock-ss",
-      "d": "2026-11-19",
-      "type": "",
-      "k": "WWE",
-      "q": "The Rock annonce son retour aux Survivor Series : que va-t-il faire ?",
-      "opts": [
-        "Aider Roman Reigns",
-        "Attaquer Roman Reigns",
-        "Juste un discours au micro"
-      ],
-      "other": true,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261119-mjf-ospreay",
-      "d": "2026-11-19",
-      "type": "",
-      "k": "AEW",
-      "q": "MJF défie Will Ospreay pour AEW Worlds End : qui gagnerait ce match ?",
-      "opts": [
-        "MJF",
-        "Will Ospreay"
-      ],
-      "other": false,
-      "end": "2026-12-19"
-    },
-    {
-      "id": "p-20261119-bigboomaj",
-      "d": "2026-11-19",
-      "type": "",
-      "k": "AEW",
-      "q": "Big Boom AJ est en fin de contrat avec l'AEW début 2027 : que doit-il faire ?",
-      "opts": [
-        "Prolonger à l'AEW",
-        "Partir à la WWE"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261119-dream-lita-syuri",
-      "d": "2026-11-19",
-      "type": "match",
-      "k": "",
-      "q": "Dream match : Lita contre Syuri, qui gagne ?",
-      "opts": [
-        "Lita",
-        "Syuri"
-      ],
-      "other": false,
-      "end": "2026-11-22"
-    },
-    {
-      "id": "p-20261118-usa-mexique",
-      "d": "2026-11-18",
-      "type": "",
-      "k": "WWE",
-      "q": "Survivor Series : qui gagne le match à élimination Team USA contre Team Mexico ?",
-      "opts": [
-        "Team USA",
-        "Team Mexico"
-      ],
-      "other": false,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261118-liv-becky",
-      "d": "2026-11-18",
-      "type": "",
-      "k": "WWE",
-      "q": "Survivor Series : qui repart avec le Women's World Championship, Liv Morgan ou Becky Lynch ?",
-      "opts": [
-        "Liv Morgan",
-        "Becky Lynch"
-      ],
-      "other": false,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261118-wargames-h",
-      "d": "2026-11-18",
-      "type": "",
-      "k": "WWE",
-      "q": "WarGames masculin aux Survivor Series : The Bloodline ou The 946, qui gagne ?",
-      "opts": [
-        "The Bloodline",
-        "The 946"
-      ],
-      "other": false,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261118-babies",
-      "d": "2026-11-18",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Tiffany Stratton et Mercedes Moné ?",
-      "opts": [
-        "Tiffany Stratton",
-        "Mercedes Moné"
-      ],
-      "other": false,
-      "end": "2026-11-20"
-    },
-    {
-      "id": "p-20261116-toni-storm",
-      "d": "2026-11-16",
-      "type": "",
-      "k": "AEW",
-      "q": "L’AEW annonce le retour de Toni Storm : contre qui doit-elle repartir en rivalité ?",
-      "opts": [
-        "Mercedes Moné",
-        "Marina Shafir"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261114-babies",
-      "d": "2026-11-14",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre IYO SKY et Kris Statlander ?",
-      "opts": [
-        "IYO SKY",
-        "Kris Statlander"
-      ],
-      "other": false,
-      "end": "2026-11-16"
-    },
-    {
-      "id": "p-20261112-babies",
-      "d": "2026-11-12",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Jade Cargill et Momo Watanabe ?",
-      "opts": [
-        "Jade Cargill",
-        "Momo Watanabe"
-      ],
-      "other": false,
-      "end": "2026-11-14"
-    },
-    {
-      "id": "p-20261108-babies",
-      "d": "2026-11-08",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Toni Storm et Utami Hayashishita ?",
-      "opts": [
-        "Toni Storm",
-        "Utami Hayashishita"
-      ],
-      "other": false,
-      "end": "2026-11-10"
-    },
-    {
-      "id": "p-20261106-babies",
-      "d": "2026-11-06",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Stephanie Vaquer et Starlight Kid ?",
-      "opts": [
-        "Stephanie Vaquer",
-        "Starlight Kid"
-      ],
-      "other": false,
-      "end": "2026-11-08"
-    },
-    {
-      "id": "p-20261104-babies",
-      "d": "2026-11-04",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Rhea Ripley et Mayu Iwatani ?",
-      "opts": [
-        "Rhea Ripley",
-        "Mayu Iwatani"
-      ],
-      "other": false,
-      "end": "2026-11-06"
-    },
-    {
-      "id": "p-20261030-babies",
-      "d": "2026-10-30",
-      "type": "babies",
-      "k": "",
-      "q": "Qui est la meilleure babies entre Mercedes Moné et Saya Kamitani ?",
-      "opts": [
-        "Mercedes Moné",
-        "Saya Kamitani"
-      ],
-      "other": false,
-      "end": "2026-11-01"
-    },
-    {
-      "id": "p-20261029-babies-1",
-      "d": "2026-10-29",
-      "k": "",
-      "type": "babies",
-      "q": "Qui est la meilleure babies entre Tiffany Stratton et Mina Shirakawa ?",
-      "opts": [
-        "Tiffany Stratton",
-        "Mina Shirakawa"
-      ],
-      "other": false,
-      "end": "2026-10-31"
-    }
-  ]
+ "updated": "2026-12-01",
+ "items": [
+  {
+   "id": "p-20261201-rey-dernier",
+   "d": "2026-12-01",
+   "type": "",
+   "k": "WWE",
+   "q": "Rey Mysterio a annoncé son dernier match pour 2027 : qui doit être son ultime adversaire ?",
+   "opts": [
+    "Dominik Mysterio",
+    "Penta"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261201-reigns-keys",
+   "d": "2026-12-01",
+   "type": "",
+   "k": "WWE",
+   "q": "Un duel pour le titre mondial se prépare entre Roman Reigns et Royce Keys : qui doit l'emporter ?",
+   "opts": [
+    "Roman Reigns",
+    "Royce Keys"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261201-rey-meilleur",
+   "d": "2026-12-01",
+   "type": "",
+   "k": "",
+   "q": "Quel est le plus grand match de la carrière de Rey Mysterio ?",
+   "opts": [
+    "Contre Eddie Guerrero à Halloween Havoc 1997",
+    "Le triple menace de WrestleMania 22"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261128-cody-clan",
+   "d": "2026-11-28",
+   "type": "",
+   "k": "WWE",
+   "q": "Cody Rhodes aimerait avoir son propre clan : avec qui doit-il le former ?",
+   "opts": [
+    "Jey Uso",
+    "Drew McIntyre",
+    "Sami Zayn"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261128-jacy-face",
+   "d": "2026-11-28",
+   "type": "",
+   "k": "WWE",
+   "q": "Jacy Jayne se dit ouverte à un rôle de gentille : tu veux la voir passer babyface ?",
+   "opts": [
+    "Oui",
+    "Non, elle est parfaite en heel"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261128-iquit",
+   "d": "2026-11-28",
+   "type": "",
+   "k": "",
+   "q": "Quel est le plus grand « I Quit » match de l'histoire ?",
+   "opts": [
+    "Magnum T.A. contre Tully Blanchard (1985)",
+    "The Rock contre Mankind (1999)",
+    "John Cena contre JBL (2005)"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261127-liv-becky",
+   "d": "2026-11-27",
+   "type": "",
+   "k": "WWE",
+   "q": "Survivor Series : qui gagne entre Liv Morgan et Becky Lynch ?",
+   "opts": [
+    "Liv Morgan",
+    "Becky Lynch"
+   ],
+   "other": false,
+   "end": "2026-11-28"
+  },
+  {
+   "id": "p-20261127-usa-mexique",
+   "d": "2026-11-27",
+   "type": "",
+   "k": "WWE",
+   "q": "Survivor Series : Team USA ou Team Mexico, quelle équipe l'emporte ?",
+   "opts": [
+    "Team USA",
+    "Team Mexico"
+   ],
+   "other": false,
+   "end": "2026-11-28"
+  },
+  {
+   "id": "p-20261127-meilleur-ss",
+   "d": "2026-11-27",
+   "type": "",
+   "k": "WWE",
+   "q": "Quelle est la plus grande soirée de l'histoire des Survivor Series ?",
+   "opts": [
+    "1991 : l'Undertaker bat Hulk Hogan",
+    "1997 : le Montreal Screwjob",
+    "2011 : le retour de The Rock"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261126-logan-paul",
+   "d": "2026-11-26",
+   "type": "",
+   "k": "WWE",
+   "q": "Le retour de Logan Paul à la WWE est annoncé pour décembre : face à qui doit-il revenir ?",
+   "opts": [
+    "Cody Rhodes",
+    "Jey Uso",
+    "Randy Orton"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261126-hardys",
+   "d": "2026-11-26",
+   "type": "",
+   "k": "TNA",
+   "q": "Les Hardy Boyz arrivent en fin de contrat avec la TNA : où doivent-ils aller en 2027 ?",
+   "opts": [
+    "Rester à la TNA",
+    "Revenir à la WWE",
+    "Retourner à l'AEW"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261126-keys-rock",
+   "d": "2026-11-26",
+   "type": "",
+   "k": "WWE",
+   "q": "Royce Keys menace The Rock avant les Survivor Series : tu veux voir un match entre eux ?",
+   "opts": [
+    "Oui, tout de suite",
+    "Oui, mais plus tard",
+    "Non"
+   ],
+   "other": false,
+   "end": "2026-11-28"
+  },
+  {
+   "id": "p-20261126-dream-bull-rhea",
+   "d": "2026-11-26",
+   "type": "match",
+   "k": "",
+   "q": "Dream match : Bull Nakano contre Rhea Ripley, qui gagne ?",
+   "opts": [
+    "Bull Nakano",
+    "Rhea Ripley"
+   ],
+   "other": false,
+   "end": "2026-11-29"
+  },
+  {
+   "id": "p-20261125-cc-vainqueur",
+   "d": "2026-11-25",
+   "type": "",
+   "k": "AEW",
+   "q": "Continental Classic 2026 : qui va remporter le tournoi ?",
+   "opts": [
+    "Jon Moxley",
+    "Adam Page",
+    "Bandido"
+   ],
+   "other": true,
+   "end": "2026-12-19"
+  },
+  {
+   "id": "p-20261125-bret-shawn",
+   "d": "2026-11-25",
+   "type": "",
+   "k": "WWE",
+   "q": "Bret Hart ou Shawn Michaels : qui était le meilleur catcheur ?",
+   "opts": [
+    "Bret Hart",
+    "Shawn Michaels"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261125-montreal",
+   "d": "2026-11-25",
+   "type": "",
+   "k": "WWE",
+   "q": "Montreal Screwjob : qui est le plus responsable selon toi ?",
+   "opts": [
+    "Vince McMahon",
+    "Shawn Michaels",
+    "Bret Hart"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261122-gunther-ko",
+   "d": "2026-11-22",
+   "type": "",
+   "k": "WWE",
+   "q": "Gunther perd pour la première fois un match simple sans titre en jeu face à Kevin Owens : que doit-il faire ?",
+   "opts": [
+    "Exiger une revanche",
+    "Passer à autre chose"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261122-gable-ic",
+   "d": "2026-11-22",
+   "type": "",
+   "k": "WWE",
+   "q": "Chad Gable veut récupérer le titre Intercontinental : il y arrivera ?",
+   "opts": [
+    "Oui, bientôt",
+    "Non, pas cette fois"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261122-debut",
+   "d": "2026-11-22",
+   "type": "",
+   "k": "",
+   "q": "Quels sont les plus grands débuts de l'histoire du catch ?",
+   "opts": [
+    "L'Undertaker (Survivor Series 1990)",
+    "Kane (Badd Blood 1997)",
+    "Brock Lesnar (2002)"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261121-team-usa",
+   "d": "2026-11-21",
+   "type": "",
+   "k": "WWE",
+   "q": "Survivor Series : qui sera le 5e membre de la Team USA ?",
+   "opts": [
+    "Hacksaw Jim Duggan",
+    "Une star du roster actuel"
+   ],
+   "other": true,
+   "end": "2026-11-28"
+  },
+  {
+   "id": "p-20261121-rich-swann",
+   "d": "2026-11-21",
+   "type": "",
+   "k": "TNA",
+   "q": "Rich Swann va quitter la TNA : où doit-il signer ?",
+   "opts": [
+    "AEW",
+    "WWE",
+    "Rester indépendant"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261121-equipe-fem",
+   "d": "2026-11-21",
+   "type": "",
+   "k": "",
+   "q": "Quelle est la plus grande équipe féminine de l'histoire ?",
+   "opts": [
+    "Crush Gals",
+    "Jumping Bomb Angels",
+    "The Kabuki Warriors"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261120-cody-heel",
+   "d": "2026-11-20",
+   "type": "",
+   "k": "WWE",
+   "q": "Plusieurs voix s’opposent à un heel turn de Cody Rhodes : et toi, tu en veux un ?",
+   "opts": [
+    "Oui, il est temps",
+    "Non, il doit rester face"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261120-rock-rumble",
+   "d": "2026-11-20",
+   "type": "",
+   "k": "WWE",
+   "q": "Charlotte Flair espère voir The Rock dans le Royal Rumble 2027 : il y sera ?",
+   "opts": [
+    "Oui, il entrera dans le Rumble",
+    "Non, pas de Rumble pour lui"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261120-jeff-hardy",
+   "d": "2026-11-20",
+   "type": "",
+   "k": "WWE",
+   "q": "Le retour de Jeff Hardy à la WWE serait inévitable : comment doit-il revenir ?",
+   "opts": [
+    "En équipe avec Matt Hardy",
+    "En solo"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261120-babies",
+   "d": "2026-11-20",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Liv Morgan et Athena ?",
+   "opts": [
+    "Liv Morgan",
+    "Athena"
+   ],
+   "other": false,
+   "end": "2026-11-22"
+  },
+  {
+   "id": "p-20261119-rock-ss",
+   "d": "2026-11-19",
+   "type": "",
+   "k": "WWE",
+   "q": "The Rock annonce son retour aux Survivor Series : que va-t-il faire ?",
+   "opts": [
+    "Aider Roman Reigns",
+    "Attaquer Roman Reigns",
+    "Juste un discours au micro"
+   ],
+   "other": true,
+   "end": "2026-11-28"
+  },
+  {
+   "id": "p-20261119-mjf-ospreay",
+   "d": "2026-11-19",
+   "type": "",
+   "k": "AEW",
+   "q": "MJF défie Will Ospreay pour AEW Worlds End : qui gagnerait ce match ?",
+   "opts": [
+    "MJF",
+    "Will Ospreay"
+   ],
+   "other": false,
+   "end": "2026-12-19"
+  },
+  {
+   "id": "p-20261119-bigboomaj",
+   "d": "2026-11-19",
+   "type": "",
+   "k": "AEW",
+   "q": "Big Boom AJ est en fin de contrat avec l'AEW début 2027 : que doit-il faire ?",
+   "opts": [
+    "Prolonger à l'AEW",
+    "Partir à la WWE"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261119-dream-lita-syuri",
+   "d": "2026-11-19",
+   "type": "match",
+   "k": "",
+   "q": "Dream match : Lita contre Syuri, qui gagne ?",
+   "opts": [
+    "Lita",
+    "Syuri"
+   ],
+   "other": false,
+   "end": "2026-11-22"
+  },
+  {
+   "id": "p-20261118-usa-mexique",
+   "d": "2026-11-18",
+   "type": "",
+   "k": "WWE",
+   "q": "Survivor Series : qui gagne le match à élimination Team USA contre Team Mexico ?",
+   "opts": [
+    "Team USA",
+    "Team Mexico"
+   ],
+   "other": false,
+   "end": "2026-11-28"
+  },
+  {
+   "id": "p-20261118-babies",
+   "d": "2026-11-18",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Tiffany Stratton et Mercedes Moné ?",
+   "opts": [
+    "Tiffany Stratton",
+    "Mercedes Moné"
+   ],
+   "other": false,
+   "end": "2026-11-20"
+  },
+  {
+   "id": "p-20261114-babies",
+   "d": "2026-11-14",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre IYO SKY et Kris Statlander ?",
+   "opts": [
+    "IYO SKY",
+    "Kris Statlander"
+   ],
+   "other": false,
+   "end": "2026-11-16"
+  },
+  {
+   "id": "p-20261112-babies",
+   "d": "2026-11-12",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Jade Cargill et Momo Watanabe ?",
+   "opts": [
+    "Jade Cargill",
+    "Momo Watanabe"
+   ],
+   "other": false,
+   "end": "2026-11-14"
+  },
+  {
+   "id": "p-20261108-babies",
+   "d": "2026-11-08",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Toni Storm et Utami Hayashishita ?",
+   "opts": [
+    "Toni Storm",
+    "Utami Hayashishita"
+   ],
+   "other": false,
+   "end": "2026-11-10"
+  },
+  {
+   "id": "p-20261106-babies",
+   "d": "2026-11-06",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Stephanie Vaquer et Starlight Kid ?",
+   "opts": [
+    "Stephanie Vaquer",
+    "Starlight Kid"
+   ],
+   "other": false,
+   "end": "2026-11-08"
+  },
+  {
+   "id": "p-20261104-babies",
+   "d": "2026-11-04",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Rhea Ripley et Mayu Iwatani ?",
+   "opts": [
+    "Rhea Ripley",
+    "Mayu Iwatani"
+   ],
+   "other": false,
+   "end": "2026-11-06"
+  }
+ ]
 }
