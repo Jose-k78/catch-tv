@@ -1,112 +1,7 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "TNA|Impact|2026-10-29": {
-   "res": [
-    "M By Elegance a battu Jada Stone et conserve le titre Knockouts TV",
-    "Zero a battu BDE",
-    "Amazing Red a battu Cedric Alexander et conserve le titre X-Division",
-    "AJ Francis a battu John Skyler",
-    "Elijah a battu Ryan Nemeth"
-   ],
-   "seg": [
-    {
-     "k": "Backstage",
-     "t": "Au sein de The System, Eddie Edwards soutient Cedric Alexander avant son match pour le titre X-Division ; Eddie et Bear Bronson se disputent jusqu’à l’intervention de Brian Myers."
-    },
-    {
-     "k": "Annonce",
-     "t": "Ricky Sosa annonce qu’il représentera la Belgique à la TNA World X Cup ; Fabian Aichner représentera aussi son pays."
-    },
-    {
-     "k": "Backstage",
-     "t": "Elayna Black demande à Heather By Elegance jusqu’à quand elle supportera M et annonce qu’elle vise le titre Knockouts TV."
-    },
-    {
-     "k": "Annonce",
-     "t": "Après une attaque de Zoey Serrano sur un agent de sécurité et une menace de Shayna Baszler, Daria Rae annonce Indi Hartwell contre Shayna Baszler pour le titre mondial des Knockouts."
-    },
-    {
-     "k": "Promo",
-     "t": "Kiera Hogan et Tasha Steelz évoquent le retour de Fire & Flava et défient Shotzi Blackheart et Allie."
-    },
-    {
-     "k": "Contrat",
-     "t": "Bear Bronson défie Eddie Edwards : le vainqueur prendra le contrôle de The System. Eddie accepte."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Leon Slater invite Trey Miguel sur le ring ; après avoir parlé de leurs carrières, ils se serrent la main puis se fixent du regard."
-    },
-    {
-     "k": "Promo",
-     "t": "Mustafa Ali prévient Frankie Kazarian qu’Avery Styles finira par le trahir."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le match d’Elijah, Nic Nemeth l’attaque ; Elijah brise ensuite une guitare sur la tête de Ryan Nemeth."
-    },
-    {
-     "k": "Autre",
-     "t": "Match cinématique « Slaughterhouse Syx » entre les Hardys et Syx : Jeff Hardy finit coincé sous une poubelle après une attaque à la hache."
-    }
-   ],
-   "s": "PWTorch",
-   "u": "https://www.pwtorch.com/site/2026/10/29/tna-impact-tv-results-10-29-hardys-vs-syx-red-vs-alexander-elijah-vs-nemeth-skyler-vs-francis/"
-  },
-  "WWE|SmackDown|2026-10-30": {
-   "res": [
-    "Chelsea Green a battu Nikki Bella et conserve le titre féminin de la WWE.",
-    "Rey Fénix a battu Ricky Saints et conserve le titre AAA Cruiserweight.",
-    "Jade Cargill a battu Tatum Paxley.",
-    "Sami Zayn a battu Trick Williams et conserve le titre incontesté de la WWE."
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "Danhausen anime le show spécial veille d’Halloween et présente la carte, dont Zayn contre Williams et Green contre Bella pour les titres."
-    },
-    {
-     "k": "Promo",
-     "t": "Cody Rhodes parle de Randy Orton, de Crown Jewel et de son match Last Man Standing, laissant entendre que le vainqueur deviendra aspirant n°1."
-    },
-    {
-     "k": "Backstage",
-     "t": "Tiffany Stratton prévoit d’encaisser sa mallette sur Liv Morgan dès qu’elle sera seule ; elle refuse l’échange proposé par Danhausen."
-    },
-    {
-     "k": "Attaque",
-     "t": "Liv Morgan félicite puis nargue Chelsea Green avant Crown Jewel ; Roxanne Perez attaque Stratton, Green, Morgan et Raquel Rodriguez s’en prennent à elle, et IYO SKY vient à son secours."
-    },
-    {
-     "k": "Interview",
-     "t": "Blake Monroe veut repartir de l’avant après sa rivalité avec Giulia et se moque du règne de Chelsea Green."
-    },
-    {
-     "k": "Backstage",
-     "t": "Trick Williams promet de repartir avec deux titres et de défier Roman Reigns ; l’expérience de Danhausen fait fuir Lil Yachty."
-    },
-    {
-     "k": "Backstage",
-     "t": "Damian Priest, furieux de la chance donnée à Trick Williams, est confronté par FrAxiom pour son attaque sur R-Truth : un match se prépare."
-    },
-    {
-     "k": "Attaque",
-     "t": "Gunther passe Danhausen à travers une table, puis le Demon Balor apparaît, frappe Gunther à l’échelle et l’achève d’un Coup de Grâce."
-    },
-    {
-     "k": "Annonce",
-     "t": "Rappel du match No Holds Barred entre Kevin Owens et CM Punk, vendredi prochain au Barclays Center."
-    },
-    {
-     "k": "Autre",
-     "t": "Le main event est d’abord donné vainqueur par disqualification pour Williams, puis relancé sans disqualification par Nick Aldis ; Zayn s’impose après un coup bas et un coup de ceinture."
-    }
-   ],
-   "s": "Wrestling Inc.",
-   "u": "https://www.wrestlinginc.com/2302585/wwe-smackdown-october-30-2026-results/"
-  },
   "WWE|Raw|2026-11-02": {
    "res": [
     "Ethan Page a battu Chad Gable et remporte le titre Intercontinental.",
@@ -214,40 +109,6 @@
    ],
    "s": "Fightful",
    "u": "https://www.fightful.com/wrestling/njpw-power-struggle-results-11-3-kenny-omega-yota-tsuji-jon-moxley-compete/"
-  },
-  "WWE|PLE|2026-10-31": {
-   "res": [
-    "Myles Borne a battu Tavion Heights dans un match Weapons Wild.",
-    "Izzi Dame a battu Zaria.",
-    "Zilla Fatu a battu Charlie Dempsey dans un match « Very Nice Very Evil » (Falls Count Anywhere).",
-    "Kelani Jordan a battu Wren Sinclair et conserve le titre féminin de la NXT.",
-    "Shiloh Hill a battu Naraku.",
-    "Grayson Waller a battu Tony D'Angelo et conserve le titre de la NXT."
-   ],
-   "seg": [
-    {
-     "k": "Autre",
-     "t": "NXT Halloween Havoc au Performance Center d'Orlando, animé par Danhausen."
-    },
-    {
-     "k": "Annonce",
-     "t": "La roue (Spin the Wheel) désigne un match « Very Nice Very Evil » pour Zilla Fatu contre Charlie Dempsey."
-    },
-    {
-     "k": "Annonce",
-     "t": "Michael Chandler sera l'arbitre du match sans règles entre Cruz Montana et Dion Lennox le mercredi suivant."
-    },
-    {
-     "k": "Attaque",
-     "t": "EK Prosper s'en prend à Kam Hendrix pendant un segment avec Danhausen."
-    },
-    {
-     "k": "Promo",
-     "t": "Après le main event, CM Punk apparaît à l'écran et réclame un match pour le titre de la NXT dès le mercredi suivant."
-    }
-   ],
-   "s": "PWTorch",
-   "u": "https://www.pwtorch.com/site/2026/10/31/nxt-halloween-havoc-results-10-31-grayson-waller-vs-tony-dangelo-kelani-jordan-vs-wren-sinclair-two-spin-the-wheel-matches-more/"
   },
   "WWE|NXT|2026-11-04": {
    "res": [
@@ -1618,6 +1479,87 @@
    ],
    "s": "TNA Wrestling",
    "u": "https://tnawrestling.com/news/tna-thursday-night-impact-on-amc-thanksgiving-special-results-november-26-2026"
+  },
+  "WWE|PLE|2026-11-28": {
+   "res": [
+    "Charlotte Flair, Alexa Bliss, Tatum Paxley, Bayley et Stephanie Vaquer ont battu Jade Cargill, Michin, Jacy Jayne, Fallon Henley et Lainey Reid dans le WarGames féminin (Vaquer Inferno de Vaquer sur Cargill)",
+    "L'équipe Mexique (Penta, Rey Mysterio, Rey Fenix, Dragon Lee et El Grande Americano) a battu l'équipe USA (Cody Rhodes, CM Punk, Seth Rollins, Je'Von Evans et LA Knight) dans le match traditionnel de Survivor Series ; Penta est le dernier survivant",
+    "Liv Morgan a battu Becky Lynch et conserve le titre mondial féminin",
+    "The Bloodline (Roman Reigns, Jey Uso, Jimmy Uso, Solo Sikoa et Jacob Fatu) ont battu The 946 (Royce Keys, Lucien Price, Bronco Nima, Carmelo Hayes et Cruz Montana) dans le WarGames masculin"
+   ],
+   "seg": [
+    {
+     "k": "Blessure",
+     "t": "Pendant le WarGames féminin, Alexa Bliss quitte la cage blessée : l'équipe de Charlotte Flair doit continuer à quatre un moment."
+    },
+    {
+     "k": "Annonce",
+     "t": "John Cena, très applaudi, annonce Kevin Owens comme dernier participant de la John Cena Classic."
+    },
+    {
+     "k": "Autre",
+     "t": "Dans le match à 5 contre 5, Baron Corbin frappe Cody Rhodes avec une planche, et Dominik Mysterio et JD McDonagh s'en mêlent. Penta dédie sa prestation à Bronson Reed."
+    },
+    {
+     "k": "Attaque",
+     "t": "Avant la cloche, Liv Morgan attaque Becky Lynch ; Raquel Rodriguez et Roxanne Perez interviennent pendant le match."
+    },
+    {
+     "k": "Célébration",
+     "t": "Pour les 30 ans de ses débuts à la WWE, The Rock revient sur sa carrière et laisse son micro et ses lunettes sur le ring."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le WarGames, The 946 menottent Roman Reigns à la cage et l'agressent avec sa ceinture ; Jaida Parker verrouille la porte. Reigns leur répond ensuite en vidéo."
+    }
+   ],
+   "s": "WWE.com",
+   "u": "https://www.wwe.com/shows/survivor-series-wargames/2026/results"
+  },
+  "WWE|Raw|2026-11-30": {
+   "res": [
+    "Penta et Je'Von Evans ont battu Los Americanos (Bravo et Rayo Americano) et conservent le titre World Tag Team",
+    "Chad Gable a battu Big Cass",
+    "Bronco Nima et Lucien Price ont battu Otis et Akira Tozawa",
+    "IYO SKY a battu Sol Ruca et conserve le titre Women's Intercontinental",
+    "Seth Rollins et LA Knight ont battu Dominik Mysterio et JD McDonagh"
+   ],
+   "seg": [
+    {
+     "k": "Annonce",
+     "t": "Entouré de l'équipe Mexique, Rey Mysterio annonce que sa tournée d'adieu commencera au premier Raw de 2027 à San Antonio ; Penta prend aussi la parole."
+    },
+    {
+     "k": "Promo",
+     "t": "Liv Morgan se vante de sa victoire sur Becky Lynch ; Bayley et Stephanie Vaquer l'interrompent pour réclamer un match pour le titre, puis repoussent Raquel Rodriguez et Roxanne Perez."
+    },
+    {
+     "k": "Backstage",
+     "t": "Becky Lynch questionne Roxanne Perez sur sa place dans The Judgment Day ; Lyra Valkyria s'en prend à Sol Ruca."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le match pour le titre, Lyra Valkyria attaque IYO SKY et Sol Ruca et étrangle SKY jusqu'à ce que Ruca vienne l'aider."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "LA Knight et Seth Rollins se disputent sur la défaite de l'équipe USA ; Adam Pearce leur impose un match par équipe contre Dominik Mysterio et JD McDonagh."
+    },
+    {
+     "k": "Annonce",
+     "t": "Après une dispute en coulisses, Adam Pearce annonce Ethan Page contre Chad Gable pour le titre Intercontinental à WrestlePalooza."
+    },
+    {
+     "k": "Promo",
+     "t": "Otis s'en prend à The 946 et rend hommage à Bronson Reed ; après le match, Jaida Parker et OTM s'acharnent sur Akira Tozawa."
+    },
+    {
+     "k": "Attaque",
+     "t": "Roman Reigns surprend The 946 avec sa ceinture, mais Royce Keys et son groupe le dominent, le passent à travers la table des commentateurs et Keys le frappe avec une chaise avant de repartir avec la ceinture sur l'épaule."
+    }
+   ],
+   "s": "eWrestling",
+   "u": "https://ewrestling.com/article/wwe-raw-results-november-30-2026-little-rock-ar"
   }
  }
 }
