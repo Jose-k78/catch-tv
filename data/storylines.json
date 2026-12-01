@@ -1,7 +1,39 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "cole-steen-pwg-2012",
+   "d": "2026-12-01",
+   "type": "Rivalité",
+   "t": "Adam Cole contre Kevin Steen : la guerre de Reseda",
+   "k": "ROH",
+   "years": "2012",
+   "hook": "Le 1er décembre 2012, dans une petite salle de Californie, un jeune loup a détrôné le roi le plus détesté (et le plus aimé) des indés : Kevin Steen, futur Kevin Owens.",
+   "txt": [
+    "En 2012, Kevin Steen est l'homme fort du circuit indépendant américain. Le Québécois, brutal, drôle et provocateur, règne sur Pro Wrestling Guerrilla (PWG), la petite fédération culte de Reseda, en Californie, et il devient aussi champion du monde de la Ring of Honor au printemps de la même année.",
+    "En face, Adam Cole n'a que 23 ans. Formé en Pennsylvanie, il s'est fait un nom à la ROH et à la PWG, notamment en équipe avec Kyle O'Reilly. Le 1er septembre 2012, il remporte la Battle of Los Angeles, le grand tournoi annuel de la PWG, et gagne ainsi le droit de défier le champion.",
+    "Le choc a lieu le 1er décembre 2012 à Mystery Vortex, dans l'American Legion Post de Reseda. Le match est un « Guerrilla Warfare », la version PWG du match sans disqualification ni décompte à l'extérieur : tout est permis, et les deux hommes ne s'en privent pas devant un public entassé au bord du ring.",
+    "Au terme d'un combat violent et plein de rebondissements, Adam Cole bat Kevin Steen et devient champion du monde de la PWG. C'est le passage de flambeau d'une génération à l'autre : le jeune challenger s'impose comme l'une des futures têtes d'affiche du catch indépendant.",
+    "La suite donne raison à cette soirée. Cole deviendra champion du monde de la ROH en 2013, puis brillera à la WWE (NXT, Undisputed Era) avant de rejoindre AEW. Steen, lui, signe à la WWE en 2014 sous le nom de Kevin Owens et devient champion Universel. Deux trajectoires de premier plan qui se sont croisées un soir de décembre à Reseda."
+   ],
+   "key": "Adam Cole bat Kevin Steen dans un match Guerrilla Warfare et devient champion du monde de la PWG.",
+   "v": [],
+   "q": [
+    "Adam Cole vs Kevin Steen PWG Mystery Vortex 2012",
+    "Kevin Steen Adam Cole rivalry"
+   ],
+   "src": [
+    {
+     "n": "Wikipédia (en) — PWG Mystery Vortex",
+     "u": "https://en.wikipedia.org/wiki/PWG_Mystery_Vortex"
+    },
+    {
+     "n": "TJR Wrestling — December 1st",
+     "u": "https://tjrwrestling.net/wrestling-history/december-1/"
+    }
+   ]
+  },
   {
    "id": "magnum-tully-iquit-1985",
    "d": "2026-11-28",
