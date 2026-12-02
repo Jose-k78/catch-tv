@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
   "WWE|Raw|2026-11-02": {
@@ -1560,6 +1560,54 @@
    ],
    "s": "eWrestling",
    "u": "https://ewrestling.com/article/wwe-raw-results-november-30-2026-little-rock-ar"
+  },
+  "WWE|NXT|2026-12-01": {
+   "res": [
+    "Dion Lennox a battu Lexus King et Daga dans un match à trois",
+    "Thea Hail a battu Nikkita Lyons par soumission (Kimura Lock)",
+    "Saquon Shugars a battu Sean Legacy",
+    "Zilla Fatu a battu Kam Hendrix, EK Prosper et Tristen Angels et devient aspirant n°1 au titre North American"
+   ],
+   "seg": [
+    {
+     "k": "Promo",
+     "t": "Izzi Dame, championne Women's North American, ouvre le show en se moquant de The Culling et affirme avoir brisé Zaria physiquement et mentalement."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Lizzy Rain, Kali Armstrong puis Wren Sinclair viennent réclamer un match de championnat contre Izzi Dame."
+    },
+    {
+     "k": "Annonce",
+     "t": "Le GM Robert Stone annonce un Five-Way Tables Elimination Match pour le titre de Dame à TLC ; Zaria, 5e participante, attaque Dame par derrière et déclenche une bagarre générale."
+    },
+    {
+     "k": "Promo",
+     "t": "Le champion de NXT Grayson Waller rend hommage à Bronson Reed et promet de porter le flambeau du catch australien, puis échange des piques avec Mason Rook."
+    },
+    {
+     "k": "Annonce",
+     "t": "Robert Stone annonce un Triple Threat pour les titres par équipe de Vanity Project à TLC, face à Hank & Tank et Dar & Moreno."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après la victoire de Thea Hail, Chantel Monroe l'attaque, lui place le Picture Perfect et lui jette des mèches de cheveux ; Blake Howard officialise Monroe contre Hail à TLC."
+    },
+    {
+     "k": "Annonce",
+     "t": "Kelani Jordan défendra son titre contre Kendal Grey à TLC et accuse Robert Stone de saboter sa carrière."
+    },
+    {
+     "k": "Annonce",
+     "t": "Dark State affrontera BirthRight la semaine prochaine : les vainqueurs défieront Los Perros del Mal, champions AAA World Trios."
+    },
+    {
+     "k": "Backstage",
+     "t": "Tony D'Angelo et Myles Borne se retrouvent face à face : Borne veut se servir du palmarès de D'Angelo pour grimper, D'Angelo dit passer à plus grand."
+    }
+   ],
+   "s": "Slam Wrestling",
+   "u": "https://slamwrestling.net/news/nxt-results-december-1st-2026/"
   }
  }
 }
