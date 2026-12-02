@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -354,12 +354,51 @@
    "hist": [
     {
      "c": "Raquel Rodriguez",
-     "who": [
-      "Raquel Rodriguez"
-     ],
      "d": "2026-07-27",
-     "ev": "",
+     "ev": "Raw",
      "j": 112
+    },
+    {
+     "c": "Sol Ruca",
+     "d": "2026-05-31",
+     "ev": "Clash in Italy",
+     "j": 57
+    },
+    {
+     "c": "Becky Lynch",
+     "d": "2026-04-18",
+     "ev": "WrestleMania 42",
+     "j": 43
+    },
+    {
+     "c": "AJ Lee",
+     "d": "2026-02-28",
+     "ev": "Elimination Chamber",
+     "j": 49
+    },
+    {
+     "c": "Becky Lynch",
+     "d": "2026-01-05",
+     "ev": "Raw",
+     "j": 54
+    },
+    {
+     "c": "Maxxine Dupri",
+     "d": "2025-11-17",
+     "ev": "Raw",
+     "j": 49
+    },
+    {
+     "c": "Becky Lynch",
+     "d": "2025-06-07",
+     "ev": "Money in the Bank",
+     "j": 163
+    },
+    {
+     "c": "Lyra Valkyria",
+     "d": "2025-01-13",
+     "ev": "Raw",
+     "j": 145
     }
    ],
    "src": "Wrestling Inc.",
@@ -514,7 +553,44 @@
    ],
    "since": "2026-08-14",
    "ev": "",
-   "hist": [],
+   "hist": [
+    {
+     "c": "Tiffany Stratton",
+     "d": "2026-04-24",
+     "ev": "SmackDown",
+     "j": 112
+    },
+    {
+     "c": "Giulia",
+     "d": "2026-01-02",
+     "ev": "SmackDown",
+     "j": 112
+    },
+    {
+     "c": "Chelsea Green",
+     "d": "2025-11-07",
+     "ev": "SmackDown",
+     "j": 56
+    },
+    {
+     "c": "Giulia",
+     "d": "2025-06-27",
+     "ev": "SmackDown",
+     "j": 133
+    },
+    {
+     "c": "Zelina Vega",
+     "d": "2025-04-25",
+     "ev": "SmackDown",
+     "j": 63
+    },
+    {
+     "c": "Chelsea Green",
+     "d": "2024-12-14",
+     "ev": "Saturday Night's Main Event",
+     "j": 132
+    }
+   ],
    "src": "The SmackDown Hotel",
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
    "defs": [],
