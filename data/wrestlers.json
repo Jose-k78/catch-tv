@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2269,6 +2269,39 @@
      "ev": "DragonMania VI, 2011"
     }
    ]
+  },
+  "Hechicero": {
+   "k": "CMLL · AEW",
+   "al": "heel",
+   "alD": "2001-02-15",
+   "nick": "El Alquimista del Ring, The Mad Scientist",
+   "from": "Monterrey (Nuevo León, Mexique)",
+   "ht": "1,76 m",
+   "wt": "94 kg",
+   "debut": "2001",
+   "fin": "El Conjuro, Mad Scientist Bomb",
+   "teams": "Don Callis Family, Los Infernales",
+   "txt": "Rudo technicien de Monterrey, Hechicero lutte au CMLL depuis 2014 et a signé un double contrat AEW / CMLL en 2025, où il a rejoint la Don Callis Family.",
+   "ref": []
+  },
+  "Mason Rook": {
+   "k": "WWE",
+   "sh": [
+    "NXT"
+   ],
+   "a": [
+    "Will Kroos"
+   ],
+   "al": "face",
+   "alD": "2026-05-19",
+   "nick": "The Headline",
+   "from": "Worksop (Angleterre)",
+   "ht": "1,93 m",
+   "wt": "185 kg",
+   "fin": "Kroosification, Turkish Dishwasher, Kroos Control",
+   "teams": "KxRxV (avec Rampage Brown), Project Kroos (avec Martin Kirby)",
+   "txt": "Le Britannique Will Kroos, passé par la scène indépendante anglaise, est arrivé à NXT en 2026 sous le nom de Mason Rook ; revenu de blessure en novembre, il vise le titre de NXT.",
+   "ref": []
   }
  }
 }
