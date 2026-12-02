@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "promotions": {
   "WWE": {
    "c": [
@@ -76,7 +76,10 @@
      "nf": "82135686",
      "card": [
       "Titre Intercontinental : Ethan Page contre Chad Gable"
-     ]
+     ],
+     "h": "06:00",
+     "tz": "America/New_York",
+     "dur": 180
     },
     {
      "t": "NXT Deadline",
@@ -265,6 +268,8 @@
      "dur": 240,
      "card": [
       "Ladder match, titre mondial de la AEW : Will Ospreay contre MJF",
+      "Demi-finale du Continental Classic : vainqueur du bloc Gold contre 2e du bloc Blue (à déterminer)",
+      "Demi-finale du Continental Classic : vainqueur du bloc Blue contre 2e du bloc Gold (à déterminer)",
       "Finale du Continental Classic : vainqueurs des demi-finales (à déterminer)"
      ]
     }
@@ -378,7 +383,7 @@
      "w": "San Antonio (Texas)",
      "v": "Boeing Center",
      "card": [
-      "Titre mondial de la ROH (Survival of the Fittest à 6) : Bandido contre Mark Davis (4 autres participants à annoncer)",
+      "Titre mondial de la ROH (Survival of the Fittest à 6) : Bandido contre Hechicero contre Mark Davis contre Matt Sydal (2 autres participants à annoncer)",
       "Titre mondial féminin de la ROH : Athena contre Hyan",
       "Titre Television de la ROH : Action Andretti contre ELP contre Adam Priest",
       "Titre Pure féminin de la ROH (règles Pure) : Deonna Purrazzo contre Emi Sakura",
