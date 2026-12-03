@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -848,13 +848,20 @@
    "k": "AEW",
    "show": "",
    "n": "AEW World Championship",
-   "c": "Will Ospreay",
-   "who": [
-    "Will Ospreay"
-   ],
-   "since": "2026-08-30",
-   "ev": "All In",
+   "c": "Titre vacant",
+   "who": [],
+   "since": "2026-12-02",
+   "ev": "Dynamite",
    "hist": [
+    {
+     "c": "Will Ospreay",
+     "who": [
+      "Will Ospreay"
+     ],
+     "d": "2026-08-30",
+     "ev": "All In",
+     "j": 94
+    },
     {
      "c": "Kenny Omega",
      "d": "2026-07-08",
@@ -881,16 +888,10 @@
      "ev": "Full Gear"
     }
    ],
-   "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_All_Elite_Wrestling",
-   "defs": [
-    {
-     "d": "2026-11-14",
-     "ev": "Full Gear",
-     "vs": "Kyle Fletcher"
-    }
-   ],
-   "def": 1
+   "src": "Sports Illustrated",
+   "u": "https://www.si.com/fannation/wrestling/aew/aew-dynamite-results-dec2",
+   "defs": [],
+   "def": 0
   },
   {
    "id": "aew-women",
@@ -914,12 +915,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_All_Elite_Wrestling",
    "defs": [
     {
+     "d": "2026-12-02",
+     "ev": "Dynamite",
+     "vs": "Marina Shafir"
+    },
+    {
      "d": "2026-11-14",
      "ev": "Full Gear",
      "vs": "Marina Shafir"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "aew-intl",
