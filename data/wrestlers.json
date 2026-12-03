@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2302,6 +2302,55 @@
    "teams": "KxRxV (avec Rampage Brown), Project Kroos (avec Martin Kirby)",
    "txt": "Le Britannique Will Kroos, passé par la scène indépendante anglaise, est arrivé à NXT en 2026 sous le nom de Mason Rook ; revenu de blessure en novembre, il vise le titre de NXT.",
    "ref": []
+  },
+  "Kendal Grey": {
+   "k": "WWE",
+   "sh": [
+    "NXT"
+   ],
+   "a": [
+    "Peyton Prussin"
+   ],
+   "era": "depuis 2023",
+   "al": "face",
+   "alD": "2024-03-29",
+   "from": "Las Vegas (Nevada)",
+   "ht": "1,63 m",
+   "wt": "59 kg",
+   "fin": "Shades of Grey (Jumping Reverse STO), Shades of Grey II",
+   "teams": "WrenQCC (avec Wren Sinclair), No Quarter Catch Crew, Carlee Bright et Kendal Grey"
+  },
+  "Zilla Fatu": {
+   "k": "WWE",
+   "sh": [
+    "NXT"
+   ],
+   "era": "depuis 2023",
+   "al": "face",
+   "alD": "2026-08-11",
+   "nick": "The Main One",
+   "from": "Houston (Texas)",
+   "ht": "1,91 m",
+   "wt": "113 kg",
+   "debut": "2023",
+   "fin": "Samoan Spike, Triple Z (Running Samoan Spike)",
+   "teams": "Jacob et Zilla Fatu"
+  },
+  "Jackson Drake": {
+   "k": "WWE",
+   "sh": [
+    "NXT"
+   ],
+   "era": "depuis 2017",
+   "al": "heel",
+   "alD": "2025-04-23",
+   "nick": "Carolina Reaper, Heartbreak Drake, The Prodigy",
+   "from": "Greensboro (Caroline du Nord)",
+   "ht": "1,83 m",
+   "wt": "78 kg",
+   "debut": "2017",
+   "fin": "The Un-Aliving (Running Knee Strike), Drake's Landing (Swanton Bomb), 450° Splash",
+   "teams": "The Vanity Project, The Kidz (avec Alexander Lev), The Wrestling Prodigies (avec Jay Malachi)"
   }
  }
 }
