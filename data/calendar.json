@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "promotions": {
   "WWE": {
    "c": [
@@ -98,7 +98,12 @@
      "dur": 180,
      "card": [
       "Titre de NXT : Grayson Waller contre Mason Rook",
-      "Titre féminin de NXT (match Tables, Ladders & Chairs) : Kelani Jordan contre Kendal Grey"
+      "Titre féminin de NXT (match Tables, Ladders & Chairs) : Kelani Jordan contre Kendal Grey",
+      "Titre North American de NXT : Jackson Drake contre Zilla Fatu",
+      "Titre North American féminin de NXT (élimination à 5, match de tables) : Izzi Dame contre Zaria contre Wren Sinclair contre Kali Armstrong contre Lizzy Rain",
+      "Titres par équipe de NXT (Tables, Ladders & Chairs à trois équipes) : The Vanity Project (Brad Baylor et Ricky Smokes) contre Noam Dar et Romeo Moreno contre Hank Walker et Tank Ledger",
+      "Thea Hail contre Chantel Monroe",
+      "Titres AAA World Trios : Los Perros del Mal (Daga, Angel et Berto) contre Darkstate (Dion Lennox, Osiris Griffin et Cutler James) contre BirthRight (Lexis King, Charlie Dempsey, Channing Lorenzo et Uriah Connors)"
      ]
     }
    ],
@@ -773,7 +778,16 @@
      "t": "Wrestle Kingdom 21",
      "d": "2027-01-04",
      "w": "Tokyo Dome",
-     "v": "Tokyo Dome"
+     "v": "Tokyo Dome",
+     "card": [
+      "Titre IWGP Heavyweight : Yota Tsuji contre Kenny Omega",
+      "Titre IWGP Global Heavyweight : Gabe Kidd contre Yuya Uemura",
+      "Titre mondial poids lourd du CMLL : Zack Sabre Jr. contre Hechicero",
+      "Titre IWGP Junior Heavyweight : YOH contre SHO (le perdant quitte NJPW ou House of Torture)",
+      "Will Ospreay contre Callum Newman",
+      "Unbound Deathmatch : Shingo Takagi contre Jon Moxley",
+      "Ryohei Oiwa contre MJF"
+     ]
     },
     {
      "t": "New Year Dash!!",
