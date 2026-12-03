@@ -1,47 +1,7 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "WWE|Raw|2026-11-02": {
-   "res": [
-    "Ethan Page a battu Chad Gable et remporte le titre Intercontinental.",
-    "Liv Morgan, Raquel Rodriguez et Roxanne Perez ont battu Chelsea Green, IYO SKY et Tiffany Stratton.",
-    "Bronson Reed, Austin Theory et Bron Breakker ont battu Penta, Je’Von Evans et Dragon Lee.",
-    "Solo Sikoa a battu Royce Keys par disqualification."
-   ],
-   "seg": [
-    {
-     "k": "Face-à-face",
-     "t": "Roman Reigns ouvre le show, Sami Zayn l’interrompt : échange d’insultes, Reigns promet de faire reconnaître Zayn à Crown Jewel."
-    },
-    {
-     "k": "Promo",
-     "t": "Joe Hendry promet de remonter tout en haut."
-    },
-    {
-     "k": "Annonce",
-     "t": "John Cena annonce le John Cena Classic au Raw spécial du 14 décembre à Disney World, avec Cody Rhodes comme premier participant."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Randy Orton interrompt Cody Rhodes et menace de mettre fin à sa carrière comme il l’avait fait avec Dusty Rhodes."
-    },
-    {
-     "k": "Attaque",
-     "t": "Bayley dit à Adam Pearce ne pas respecter Jade Cargill, Michin et B-Fab, qui l’attaquent ensuite en coulisses."
-    },
-    {
-     "k": "Débuts",
-     "t": "Après le main event, bagarre entre The 946 et The Bloodline : un homme encapuchonné, Cruz Montana, stoppe Roman Reigns d’un lariat et rejoint The 946."
-    },
-    {
-     "k": "Attaque",
-     "t": "Sami Zayn achève la soirée en frappant Roman Reigns d’un Helluva Kick."
-    }
-   ],
-   "s": "Fightful",
-   "u": "https://www.fightful.com/wrestling/wwe-raw-results-11-2-2026-solo-sikoa-vs-royce-keys-john-cena-roman-reigns-more/"
-  },
   "NJPW|PLE|2026-11-03": {
    "res": [
     "Aaron Wolf, Master Wato et KUUKAI ont battu Francesco Akira, Jakob Austin Young et Zane Jay.",
@@ -1608,6 +1568,47 @@
    ],
    "s": "Slam Wrestling",
    "u": "https://slamwrestling.net/news/nxt-results-december-1st-2026/"
+  },
+  "AEW|Dynamite|2026-12-02": {
+   "res": [
+    "Tommaso Ciampa a battu Jon Moxley (Continental Classic, Gold League)",
+    "Brody King a battu Jay White (Continental Classic, Blue League)",
+    "Hangman Adam Page a battu Konosuke Takeshita par tombé roulé (Continental Classic, Blue League)",
+    "Kyle Fletcher a battu Mark Davis et Místico dans un match à trois et affrontera MJF en match à l'échelle pour le titre mondial AEW à Worlds End",
+    "Mercedes Moné a battu Marina Shafir dans un match No Holds Barred et conserve le titre féminin mondial AEW"
+   ],
+   "seg": [
+    {
+     "k": "Annonce",
+     "t": "AEW annonce que Revolution se tiendra au SoFi Stadium de Los Angeles le 10 avril 2027."
+    },
+    {
+     "k": "Promo",
+     "t": "Will Ospreay ouvre le show (Dynamite et Collision spécial à Laredo, Texas), rend hommage à Bronson Reed et explique qu'il n'a pas été autorisé médicalement à combattre après les attaques de MJF à Full Gear : il rend le titre mondial AEW et promet de revenir."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "MJF arrive avec sa propre ceinture, se proclame le seul vrai champion et fait face à Ospreay, qui promet de le faire souffrir à son retour."
+    },
+    {
+     "k": "Annonce",
+     "t": "Tony Schiavone rappelle à MJF qu'il n'est pas champion : il disputera un match à l'échelle pour le titre vacant à Worlds End, contre le vainqueur d'un match de qualification le soir même ; Kyle Fletcher, puis Místico et Mark Davis (amené par Don Callis) se présentent."
+    },
+    {
+     "k": "Autre",
+     "t": "Excalibur rend hommage à Bronson Reed avec une vidéo de sa carrière et des témoignages de Kyle Fletcher, Rocky Romero et d'autres."
+    },
+    {
+     "k": "Interview",
+     "t": "L'interview des Brawling Birds et de Statlander et Cameron par Renee Paquette tourne à la bagarre ; les deux équipes s'affronteront dans un Falls Count Anywhere pour les titres féminins par équipe AEW à Worlds End."
+    },
+    {
+     "k": "Backstage",
+     "t": "Les Young Bucks et les Motor City Machine Guns se chamaillent avant leur match à huit, puis se réconcilient ; Dangerous New Level réclame des adversaires de l'Elite pour ses titres trios."
+    }
+   ],
+   "s": "Sports Illustrated",
+   "u": "https://www.si.com/fannation/wrestling/aew/aew-dynamite-results-dec2"
   }
  }
 }
