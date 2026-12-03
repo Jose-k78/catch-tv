@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-03",
  "items": {
   "saki-akai": {
    "f": "saki-akai.webp",
@@ -10389,12 +10389,13 @@
    ]
   },
   "seth-rollins": {
-   "f": "seth-rollins-v4.webp",
+   "f": "seth-rollins-v3.webp",
    "n": [
     "Seth Rollins",
     "Tyler Black"
    ],
    "v": [
+    "seth-rollins-v4.webp",
     "seth-rollins.webp",
     "seth-rollins-v2.webp"
    ]
