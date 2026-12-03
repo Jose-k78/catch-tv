@@ -4085,7 +4085,18 @@
    "medalOf": "Dani Luna"
   },
   "seth-rollins": {
-   "buff": 5
+   "buff": 5,
+   "k": "WWE",
+   "r": "SR",
+   "max": "UR",
+   "arch": "Technician",
+   "al": "",
+   "fin": {
+    "n": "Curb Stomp",
+    "e": "Révélation"
+   },
+   "gimmick": "",
+   "medalOf": "Roman Reigns"
   }
  },
  "bgm": {
