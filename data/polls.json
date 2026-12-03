@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "id": "p-20261203-aew-hof",
+      "d": "2026-12-03",
+      "type": "",
+      "k": "AEW",
+      "q": "Tony Khan pense à un Hall of Fame de l'AEW : qui doit y entrer en premier ?",
+      "opts": [
+        "Sting",
+        "Bryan Danielson",
+        "Kenny Omega"
+      ],
+      "other": true,
+      "end": ""
+    },
+    {
+      "id": "p-20261203-charlotte-izzi",
+      "d": "2026-12-03",
+      "type": "",
+      "k": "WWE",
+      "q": "Charlotte Flair a répondu au message d'Izzi Dame : tu veux voir un match entre elles ?",
+      "opts": [
+        "Oui, vite !",
+        "Pas maintenant, plus tard",
+        "Non"
+      ],
+      "other": false,
+      "end": ""
+    },
+    {
+      "id": "p-20261203-asuka-star",
+      "d": "2026-12-03",
+      "type": "",
+      "k": "WWE",
+      "q": "Selon Asuka, il est plus difficile de devenir une star à la WWE aujourd'hui : tu es d'accord ?",
+      "opts": [
+        "Oui, c'est plus dur qu'avant",
+        "Non, c'est plus facile",
+        "C'est pareil"
+      ],
+      "other": false,
+      "end": ""
+    },
+    {
+      "id": "p-20261203-toyota-mone",
+      "d": "2026-12-03",
+      "type": "match",
+      "k": "",
+      "q": "Dream match : Manami Toyota contre Mercedes Moné, qui gagne ?",
+      "opts": [
+        "Manami Toyota",
+        "Mercedes Moné"
+      ],
+      "other": false,
+      "end": "2026-12-06"
+    },
     {
       "id": "p-20261202-cena-classic",
       "d": "2026-12-02",
@@ -366,32 +421,6 @@
       "end": ""
     },
     {
-      "id": "p-20261120-rock-rumble",
-      "d": "2026-11-20",
-      "type": "",
-      "k": "WWE",
-      "q": "Charlotte Flair espère voir The Rock dans le Royal Rumble 2027 : il y sera ?",
-      "opts": [
-        "Oui, il entrera dans le Rumble",
-        "Non, pas de Rumble pour lui"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261120-jeff-hardy",
-      "d": "2026-11-20",
-      "type": "",
-      "k": "WWE",
-      "q": "Le retour de Jeff Hardy à la WWE serait inévitable : comment doit-il revenir ?",
-      "opts": [
-        "En équipe avec Matt Hardy",
-        "En solo"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
       "id": "p-20261120-babies",
       "d": "2026-11-20",
       "type": "babies",
@@ -403,33 +432,6 @@
       ],
       "other": false,
       "end": "2026-11-22"
-    },
-    {
-      "id": "p-20261119-rock-ss",
-      "d": "2026-11-19",
-      "type": "",
-      "k": "WWE",
-      "q": "The Rock annonce son retour aux Survivor Series : que va-t-il faire ?",
-      "opts": [
-        "Aider Roman Reigns",
-        "Attaquer Roman Reigns",
-        "Juste un discours au micro"
-      ],
-      "other": true,
-      "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261119-mjf-ospreay",
-      "d": "2026-11-19",
-      "type": "",
-      "k": "AEW",
-      "q": "MJF défie Will Ospreay pour AEW Worlds End : qui gagnerait ce match ?",
-      "opts": [
-        "MJF",
-        "Will Ospreay"
-      ],
-      "other": false,
-      "end": "2026-12-19"
     },
     {
       "id": "p-20261118-babies",
