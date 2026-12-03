@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Membres tenus à jour par la mise à jour du soir (19 h 23).",
  "items": {
   "946": {
@@ -2012,7 +2012,7 @@
   "rascalz": {
    "n": "The Rascalz",
    "lg": "Rascalz",
-   "k": "TNA",
+   "k": "TNA · ROH",
    "y": "2019–2021, depuis 2026",
    "on": 1,
    "m": [
@@ -3825,6 +3825,44 @@
    "m": [
     "Dexter Doom",
     "HADDY"
+   ]
+  },
+  "lethal-twist": {
+   "n": "The Lethal Twist",
+   "lg": "",
+   "k": "ROH",
+   "y": "",
+   "on": 1,
+   "m": [
+    "Jay Lethal",
+    "Blake Christian",
+    "Lee Johnson"
+   ],
+   "a": [
+    "Lethal Twist"
+   ]
+  },
+  "triangle-of-madness": {
+   "n": "Triangle of Madness",
+   "lg": "",
+   "k": "AEW · ROH",
+   "y": "",
+   "on": 1,
+   "m": [
+    "Thekla",
+    "Julia Hart",
+    "Skye Blue"
+   ]
+  },
+  "el-sky-team": {
+   "n": "El Sky Team",
+   "lg": "",
+   "k": "CMLL · AEW · ROH",
+   "y": "",
+   "on": 1,
+   "m": [
+    "Místico",
+    "Máscara Dorada"
    ]
   }
  }
