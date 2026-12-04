@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T01:23:40.370Z",
+ "at": "2026-12-04T13:36:03.337Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/international/resultats/61480-resultats-de-cmll-x-nfl-noche-de-cascos-y-mascaras": "2026-11-20",
@@ -367,68 +367,20 @@
   "c:NJPW:2027-01-04:9dqn3w": "2026-12-04",
   "c:NJPW:2027-01-04:yc4lxr": "2026-12-04",
   "c:NJPW:2027-01-04:1itk506": "2026-12-04",
-  "c:NJPW:2027-01-04:yjwte5": "2026-12-04"
+  "c:NJPW:2027-01-04:yjwte5": "2026-12-04",
+  "a:https://www.catch-newz.com/wwe/newz/61840-preview-aaa-lucha-libre-5-decembre-2026": "2026-12-04",
+  "a:https://www.catch-newz.com/wwe/newz/61841-alexa-bliss-fait-un-appel-au-calme-apres-sa-blessure-aux-survivor-series": "2026-12-04",
+  "a:https://www.catch-newz.com/wwe/newz/61838-preview-wwe-smackdown-4-decembre-2026": "2026-12-04",
+  "a:https://www.catch-arena.com/steve-austin-revient-sur-le-moment-ou-il-a-porte-un-stunner-a-donald-trump/": "2026-12-04",
+  "a:https://www.catch-newz.com/international/resultats/61839-tna-impact-3-decembre-2026": "2026-12-04",
+  "t:tna-intl:2026-12-03:dv1d5kw": "2026-12-04",
+  "ple:ROH:2026-12-04": "2026-12-04",
+  "ple:NJPW:2026-12-04": "2026-12-04",
+  "poll:p-20261204-aew-titre": "2026-12-04",
+  "poll:p-20261204-lyra-iyo": "2026-12-04",
+  "poll:p-20261204-revolution": "2026-12-04",
+  "poll:p-20261204-babies": "2026-12-04",
+  "story:vikingo-mega-2021": "2026-12-04"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 17 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "17 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 16 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "16 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "🙈 2 défenses de titre à WWE Raw",
-    "body": "Show du 30 nov. — ouvre pour voir (spoiler)",
-    "url": "#/hl/WWE/Raw/2026-11-30",
-    "tag": "def-WWE Raw|2026-11-30",
-    "short": "🙈 Défense de titre à WWE Raw"
-   },
-   {
-    "cat": "info",
-    "title": "📰 21 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "21 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 25 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "25 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "🙈 2 défenses de titre à AEW Dynamite",
-    "body": "Show du 2 déc. — ouvre pour voir (spoiler)",
-    "url": "#/hl/AEW/Dynamite/2026-12-02",
-    "tag": "def-AEW Dynamite|2026-12-02",
-    "short": "🙈 Défense de titre à AEW Dynamite"
-   }
-  ],
-  "gYOlkXsJc3WedSykoBNyeWg2ELx1": [
-   {
-    "cat": "fav",
-    "title": "⭐ Kenny Omega annoncé à Wrestle Kingdom 21",
-    "body": "Titre IWGP Heavyweight : Yota Tsuji contre Kenny Omega",
-    "url": "#/ev/NJPW/PLE/2027-01-04",
-    "tag": "fav-NJPW2027-01-04",
-    "short": "⭐ Kenny Omega à Wrestle Kingdom 21"
-   }
-  ]
- }
+ "pend": {}
 }
