@@ -1,75 +1,7 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "NJPW|PLE|2026-11-03": {
-   "res": [
-    "Aaron Wolf, Master Wato et KUUKAI ont battu Francesco Akira, Jakob Austin Young et Zane Jay.",
-    "Mistico, KUSHIDA et Masatora Yasuda ont battu Titan, Gedo et Daiki Nagai.",
-    "Ryohei Oiwa et Hartley Jackson ont battu Lee Johnson et Blake Christian.",
-    "Yuya Uemura, Toru Yano, Ryusuke Taguchi et Kazuma Sumi ont battu Ren Narita, Shun Skywalker, DOUKI et Yoshinobu Kanemaru.",
-    "YOH, Hyo et Shota Umino ont battu SHO, Dick Togo et Yujiro Takahashi.",
-    "Shingo Takagi et Jeff Cobb ont battu Jon Moxley et Wheeler Yuta.",
-    "Yuto-Ice et OSKAR ont battu Callum Newman et Will Ospreay par disqualification et conservent le titre IWGP par équipe.",
-    "Kenny Omega a battu Yota Tsuji et Boltin Oleg.",
-    "Taiji Ishimori et Robbie X ont battu Robbie Eagles et Kosei Fujita en finale de la Super Jr. Tag League.",
-    "Gabe Kidd a battu Taichi et conserve le titre IWGP Global."
-   ],
-   "m": [
-    {
-     "t": "Aaron Wolf, Master Wato et KUUKAI contre United Empire",
-     "r": "Aaron Wolf, Master Wato et KUUKAI l’emportent."
-    },
-    {
-     "t": "Mistico, KUSHIDA et Masatora Yasuda contre Unbound Co.",
-     "r": "Mistico, KUSHIDA et Masatora Yasuda l’emportent."
-    },
-    {
-     "t": "TMDK (Ryohei Oiwa et Hartley Jackson) contre The Swirl",
-     "r": "TMDK gagne ; MJF défie ensuite Oiwa en vidéo pour Wrestle Kingdom 21, défi accepté."
-    },
-    {
-     "t": "Uemura, Yano, Taguchi et Sumi contre HOUSE OF TORTURE",
-     "r": "Yuya Uemura, Toru Yano, Ryusuke Taguchi et Kazuma Sumi l’emportent."
-    },
-    {
-     "t": "YOH, Hyo et Shota Umino contre HOUSE OF TORTURE",
-     "r": "Victoire de YOH, Hyo et Umino ; SHO, démasqué, défie YOH pour le titre IWGP Junior à Wrestle Kingdom, avec départ de NJPW ou retour de Roppongi 3K en jeu."
-    },
-    {
-     "t": "Shingo Takagi et Jeff Cobb contre Jon Moxley et Wheeler Yuta",
-     "r": "Takagi et Cobb gagnent ; Takagi défie Moxley pour Wrestle Kingdom 21."
-    },
-    {
-     "t": "Titres IWGP par équipe : Knockout Bros. contre Callum Newman et Will Ospreay",
-     "r": "Les Knockout Bros. conservent les titres par disqualification ; Newman se retourne contre Ospreay et le défie pour Wrestle Kingdom 21."
-    },
-    {
-     "t": "Kenny Omega contre Yota Tsuji contre Boltin Oleg",
-     "r": "Kenny Omega gagne et donne rendez-vous à Tsuji au Tokyo Dome."
-    },
-    {
-     "t": "Finale de la Super Jr. Tag League : Taiji Ishimori et Robbie X contre Robbie Eagles et Kosei Fujita",
-     "r": "Ishimori et Robbie X remportent le tournoi ; les titres IWGP Junior par équipe sont déclarés vacants (blessure d’El Desperado)."
-    },
-    {
-     "t": "Titre IWGP Global : Gabe Kidd contre Taichi",
-     "r": "Gabe Kidd conserve le titre ; il attaque ensuite Hiroshi Tanahashi, et Jon Moxley se joint à lui pour semer le chaos."
-    }
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "Mistico annonce que les titres IWGP Junior par équipe sont vacants à cause de la blessure d’El Desperado ; Ishimori propose un match à trois pour les nouveaux champions."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le main event, Gabe Kidd frappe Tanahashi d’un piledriver ; Uemura et Takagi interviennent, mais Kidd et Moxley les mettent au sol et donnent rendez-vous au Tokyo Dome."
-    }
-   ],
-   "s": "Fightful",
-   "u": "https://www.fightful.com/wrestling/njpw-power-struggle-results-11-3-kenny-omega-yota-tsuji-jon-moxley-compete/"
-  },
   "WWE|NXT|2026-11-04": {
    "res": [
     "Chad Gable, Rey Fenix et Dragon Lee ont battu The Vanity Project.",
@@ -1609,6 +1541,79 @@
    ],
    "s": "Sports Illustrated",
    "u": "https://www.si.com/fannation/wrestling/aew/aew-dynamite-results-dec2"
+  },
+  "TNA|Impact|2026-12-03": {
+   "res": [
+    "Gabby Forza a battu Zoey Serrano par disqualification après une intervention de Shayna Baszler",
+    "Jason Hotch a battu Fabian Aichner et conserve le titre International TNA",
+    "Rich Swann a remporté le Triple Threat Revolver Match (avec Zero, Moose, Frankie Kazarian, Matt Hardy, Eddie Edwards, Brian Myers, TJP et Joe Alonzo) en faisant tomber Zero en dernier, et devient l'aspirant n°1 au titre mondial TNA de Leon Slater"
+   ],
+   "seg": [
+    {
+     "k": "Autre",
+     "t": "Le show, à Calgary, s'ouvre sur un hommage à Bronson Reed, avec quelques mots de Tom Hannifan."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le match, Shayna Baszler et Zoey Serrano s'en prennent à Gabby Forza ; Indi Hartwell vient l'aider mais se fait mettre au tapis à son tour."
+    },
+    {
+     "k": "Interview",
+     "t": "Fabian Aichner affirme avoir déjà fait tomber Jason Hotch et espère une poignée de main après leur match."
+    },
+    {
+     "k": "Trahison",
+     "t": "Heather By Elegance dévoile une affiche qui la met en vedette à la place de M By Elegance, la frappe avec et l'arrose de champagne : « Heather Reckless » est de retour."
+    },
+    {
+     "k": "Annonce",
+     "t": "Elijah reproche à Nic Nemeth de lui avoir coûté une chance pour le titre mondial : les deux s'affronteront dans un match « Walk With Elijah » la semaine prochaine."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après leur match, Hotch et Aichner se serrent la main et s'enlacent, puis Aichner attaque Hotch et s'acharne sur son genou avec une chaise."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Nic et Ryan Nemeth conseillent à John Skyler, qui a perdu son groupe et sa compagne, de rentrer chez lui ; il s'en va."
+    },
+    {
+     "k": "Attaque",
+     "t": "Pendant le Revolver Match, Frankie Kazarian attaque Mustafa Ali pendant son entrée ; Leon Slater rejoint les commentateurs."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Après le match, Rich Swann et le champion Leon Slater se font face et se serrent la main."
+    }
+   ],
+   "s": "PWTorch",
+   "u": "https://www.pwtorch.com/site/2026/12/03/tna-impact-tv-results-12-3-triple-threat-revolver-match-hotch-vs-aichner-elegance-brand-poster-reveal/"
+  },
+  "CMLL|Viernes Espectacular|2026-11-27": {
+   "res": [
+    "Astral, Alexius et Péndulo (Hijos del Olimpo) ont battu Infarto, Cerebro Negro Jr. et Disturbio par disqualification",
+    "Brillante Jr. a remporté la Gran Alternativa face à Dragón Rojo Jr., Pólvora, Euforia, Esfinge, Star Jr., Coyote et Dragón Legendario",
+    "Último Guerrero et Gran Guerrero ont battu Templario et Francesco Akira",
+    "Persephone a battu Marina Shafir et conserve le titre mondial féminin CMLL",
+    "Místico et Máscara Dorada ont battu Volador Jr. et Rocky Romero et conservent le titre par équipe ROH",
+    "Hechicero a battu Bárbaro Cavernario et remporte le tournoi Leyenda Azul 2026"
+   ],
+   "m": [
+    {
+     "t": "Leyenda Azul (finale) : Hechicero contre Bárbaro Cavernario",
+     "r": "Hechicero s'impose et remporte la Leyenda Azul 2026."
+    },
+    {
+     "t": "Titre par équipe ROH : Místico et Máscara Dorada contre Volador Jr. et Rocky Romero",
+     "r": "Le Sky Team conserve ses ceintures."
+    },
+    {
+     "t": "Titre mondial féminin CMLL : Persephone contre Marina Shafir",
+     "r": "Persephone conserve son titre."
+    }
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/?p=341167"
   }
  }
 }
