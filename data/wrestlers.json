@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2369,6 +2369,21 @@
    "teams": "Giant Baba et Jumbo Tsuruta, Kakuryu (avec Genichiro Tenryu), Olympics (avec Yoshiaki Yatsu), Tsuruta-gun",
    "txt": "Pilier de l’All Japan Pro Wrestling de 1973 à 1999, Jumbo Tsuruta a été le premier Japonais champion du monde de l’AWA et trois fois champion Triple Crown. Il est mort en 2000, à 49 ans.",
    "ref": []
+  },
+  "Kelani Jordan": {
+   "k": "WWE",
+   "sh": [
+    "NXT"
+   ],
+   "a": [
+    "Lea Simone Mitchell"
+   ],
+   "al": "heel",
+   "alD": "2025-10-28",
+   "from": "Boynton Beach (Floride)",
+   "ht": "1,65 m",
+   "fin": "One of a Kind Moonsault, Sitout Jawbreaker",
+   "teams": "Dana Brooke et Kelani Jordan (2023)"
   }
  }
 }
