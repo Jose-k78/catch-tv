@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "id": "p-20261204-aew-titre",
+      "d": "2026-12-04",
+      "type": "",
+      "k": "AEW",
+      "q": "Will Ospreay a rendu le titre mondial de l'AEW à cause d'une blessure : qui doit le récupérer ?",
+      "opts": [
+        "MJF",
+        "Hangman Page",
+        "Kenny Omega"
+      ],
+      "other": true,
+      "end": ""
+    },
+    {
+      "id": "p-20261204-lyra-iyo",
+      "d": "2026-12-04",
+      "type": "",
+      "k": "WWE",
+      "q": "Lyra Valkyria a attaqué Iyo Sky à Raw : doit-elle lui prendre le titre Intercontinental féminin ?",
+      "opts": [
+        "Oui, Lyra championne",
+        "Non, Iyo garde le titre"
+      ],
+      "other": false,
+      "end": ""
+    },
+    {
+      "id": "p-20261204-revolution",
+      "d": "2026-12-04",
+      "type": "",
+      "k": "AEW",
+      "q": "AEW vise 30 000 à 40 000 fans pour Revolution 2027 à Los Angeles : pari réussi ?",
+      "opts": [
+        "Oui, ce sera plein",
+        "Non, c'est trop ambitieux"
+      ],
+      "other": false,
+      "end": ""
+    },
+    {
+      "id": "p-20261204-babies",
+      "d": "2026-12-04",
+      "type": "babies",
+      "k": "",
+      "q": "Qui est la meilleure babies entre Tiffany Stratton et Toni Storm ?",
+      "opts": [
+        "Tiffany Stratton",
+        "Toni Storm"
+      ],
+      "other": false,
+      "end": "2026-12-06"
+    },
     {
       "id": "p-20261203-aew-hof",
       "d": "2026-12-03",
@@ -378,47 +431,6 @@
       ],
       "other": true,
       "end": "2026-11-28"
-    },
-    {
-      "id": "p-20261121-rich-swann",
-      "d": "2026-11-21",
-      "type": "",
-      "k": "TNA",
-      "q": "Rich Swann va quitter la TNA : où doit-il signer ?",
-      "opts": [
-        "AEW",
-        "WWE",
-        "Rester indépendant"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261121-equipe-fem",
-      "d": "2026-11-21",
-      "type": "",
-      "k": "",
-      "q": "Quelle est la plus grande équipe féminine de l'histoire ?",
-      "opts": [
-        "Crush Gals",
-        "Jumping Bomb Angels",
-        "The Kabuki Warriors"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261120-cody-heel",
-      "d": "2026-11-20",
-      "type": "",
-      "k": "WWE",
-      "q": "Plusieurs voix s’opposent à un heel turn de Cody Rhodes : et toi, tu en veux un ?",
-      "opts": [
-        "Oui, il est temps",
-        "Non, il doit rester face"
-      ],
-      "other": false,
-      "end": ""
     },
     {
       "id": "p-20261120-babies",
