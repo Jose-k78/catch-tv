@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -1289,12 +1289,17 @@
    "u": "https://chaseyoursport.com/pro-wrestling/tna-bound-for-glory-2026-results/13629",
    "defs": [
     {
+     "d": "2026-12-03",
+     "ev": "Impact",
+     "vs": "Fabian Aichner"
+    },
+    {
      "d": "2026-10-22",
      "ev": "Impact",
      "vs": "Mustafa Ali"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "tna-ko",
@@ -1625,12 +1630,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL",
    "defs": [
     {
+     "d": "2026-11-27",
+     "ev": "Viernes Espectacular",
+     "vs": "Marina Shafir"
+    },
+    {
      "d": "2026-09-18",
      "ev": "93 Aniversario",
      "vs": "Tessa Blanchard, Mina Shirakawa et Starlight Kid"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "cmll-japan-women",
@@ -2331,12 +2341,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
    "defs": [
     {
+     "d": "2026-11-27",
+     "ev": "Viernes Espectacular",
+     "vs": "Volador Jr. et Rocky Romero"
+    },
+    {
      "d": "2026-11-11",
      "ev": "Collision",
      "vs": "The Swirl (Lee Johnson et Blake Christian)"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "roh-six",
