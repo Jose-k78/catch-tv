@@ -1,7 +1,44 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "vikingo-mega-2021",
+   "d": "2026-12-04",
+   "type": "Grande histoire",
+   "t": "El Hijo del Vikingo devient Megacampeón de la AAA",
+   "k": "AAA",
+   "years": "2021-2023",
+   "hook": "Le 4 décembre 2021 à Monterrey, le voltigeur le plus spectaculaire du Mexique devait affronter Kenny Omega… il a finalement conquis la ceinture sans lui.",
+   "txt": [
+    "Fin 2021, le titre le plus prestigieux de la Lucha Libre AAA, le Megacampeonato, est autour de la taille de Kenny Omega, la star de l'AEW. Pour Triplemanía Regia II, le grand show de fin d'année à Monterrey, la AAA annonce un défi de taille : Omega doit défendre sa ceinture face à El Hijo del Vikingo, jeune voltigeur mexicain réputé pour ses acrobaties presque irréelles.",
+    "Mais Omega accumule les blessures et doit passer par plusieurs opérations. À la mi-novembre, la presse spécialisée annonce qu'il ne sera pas là. Le 22 novembre 2021, la AAA le confirme officiellement : le match est annulé et le titre est déclaré vacant.",
+    "Pour remplacer le duel prévu, la AAA organise un match à cinq pour la ceinture libre. Le 4 décembre 2021, à l'Estadio de Béisbol de Monterrey, El Hijo del Vikingo affronte Bandido, Samuray del Sol et deux catcheurs venus des États-Unis, Jay Lethal et Bobby Fish.",
+    "En un peu plus de 14 minutes de voltige, Vikingo s'impose et devient Megacampeón. Pour la AAA, c'est un choix fort : la ceinture principale revient à un catcheur formé au Mexique, symbole d'une nouvelle génération de luchadores aériens.",
+    "Le duel manqué avec Kenny Omega finit par avoir lieu. En mars 2023, Omega bat Vikingo à AEW Dynamite. Le 15 juillet 2023, à Triplemanía XXXI à Tijuana, la revanche se joue avec le Megacampeonato en jeu : Vikingo l'emporte avec un poisonrana depuis le coin puis un 630 senton, et garde son titre.",
+    "Cette soirée de Monterrey a donc lancé l'un des règnes marquants de la AAA moderne et fait de Vikingo une tête d'affiche reconnue bien au-delà du Mexique."
+   ],
+   "key": "Le 4 décembre 2021, El Hijo del Vikingo remporte le match à cinq de Triplemanía Regia II et devient Megacampeón de la AAA.",
+   "v": [],
+   "q": [
+    "El Hijo del Vikingo Triplemanía Regia 2021 Mega Championship",
+    "El Hijo del Vikingo vs Kenny Omega Triplemanía XXXI"
+   ],
+   "src": [
+    {
+     "n": "Wikipedia – Triplemanía Regia II",
+     "u": "https://en.wikipedia.org/wiki/Tripleman%C3%ADa_Regia_II"
+    },
+    {
+     "n": "F4W Online",
+     "u": "https://www.f4wonline.com/mexico/hijo-del-vikingo-wins-aaa-mega-title-triplemania-regia-361671"
+    },
+    {
+     "n": "F4W Online – Triplemanía Tijuana",
+     "u": "https://www.f4wonline.com/news/other-wrestling/el-hijo-del-vikingo-defeats-kenny-omega-at-aaa-triplemania-tijuana"
+    }
+   ]
+  },
   {
    "id": "december-to-dismember-2006",
    "d": "2026-12-03",
