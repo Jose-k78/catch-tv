@@ -1,25 +1,6 @@
 {
- "at": "2026-12-04T13:36:03.284Z",
+ "at": "2026-12-04T21:36:45.653Z",
  "items": [
-  {
-   "t": "Preview : AAA Lucha Libre du 5 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/61840-preview-aaa-lucha-libre-5-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "WWE",
-    "AAA"
-   ]
-  },
-  {
-   "t": "Alexa Bliss fait un appel au calme après sa blessure aux Survivor Series",
-   "u": "https://www.catch-newz.com/wwe/newz/61841-alexa-bliss-fait-un-appel-au-calme-apres-sa-blessure-aux-survivor-series",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "WWE"
-   ]
-  },
   {
    "t": "Preview : WWE SmackDown du 4 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/61838-preview-wwe-smackdown-4-decembre-2026",
@@ -31,21 +12,105 @@
    ]
   },
   {
-   "t": "Preview : AEW Collision du 5 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/newz/61823-preview-aew-collision-5-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "AEW",
-    "Collision"
-   ]
-  },
-  {
-   "t": "Des prises de catch dans GTA 6",
-   "u": "https://www.catch-newz.com/culture/gaming/61498-des-prises-de-catch-dans-gta-6",
+   "t": "Alexa Bliss aura un rôle dans le film ''Fuggedaboudit!''",
+   "u": "https://www.catch-newz.com/culture/cineserie/61847-alexa-bliss-aura-un-role-dans-le-film-fuggedaboudit",
    "s": "Catch-Newz",
    "d": "2026-12-04",
    "tags": []
+  },
+  {
+   "t": "La WWE bientôt de retour à Montréal en 2027",
+   "u": "https://www.catch-newz.com/wwe/newz/61849-la-wwe-bientot-de-retour-a-montreal-en-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Des nouvelles sur l'absence de Reina Volcan à WWE NXT",
+   "u": "https://www.catch-newz.com/wwe/newz/61845-des-nouvelles-sur-labsence-de-reina-volcan-a-wwe-nxt",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE",
+    "NXT"
+   ]
+  },
+  {
+   "t": "Tony Khan espère revoir Will Ospreay pour AEW Revolution 2027",
+   "u": "https://www.catch-newz.com/aew/newz/61846-tony-khan-espere-revoir-will-ospreay-pour-aew-revolution-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "La WWE a annulé ses plans pour Grayson Waller à Wrestlepalooza",
+   "u": "https://www.catch-newz.com/wwe/newz/61844-la-wwe-a-annule-ses-plans-pour-grayson-waller-a-wrestlepalooza",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Les Hardy Boyz veulent rester à la TNA en 2027",
+   "u": "https://www.catch-newz.com/international/newz/61843-les-hardy-boyz-veulent-rester-a-la-tna-en-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "TNA"
+   ]
+  },
+  {
+   "t": "La TNA annonce Genesis 2027 comme premier show de l'année",
+   "u": "https://www.catch-newz.com/international/newz/61842-la-tna-annonce-genesis-2027-comme-premier-show-de-lannee",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "TNA"
+   ]
+  },
+  {
+   "t": "Preview : AAA Lucha Libre du 5 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/61840-preview-aaa-lucha-libre-5-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE",
+    "AAA"
+   ]
+  },
+  {
+   "t": "WWE préparerait des stratégies pour concurrencer AEW Revolution en 2027",
+   "u": "https://www.catch-arena.com/wwe-preparerait-des-strategies-pour-concurrencer-aew-revolution-en-2027/",
+   "s": "Catch Arena",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE",
+    "AEW"
+   ]
+  },
+  {
+   "t": "Anthony Bowens révèle une réunion avortée entre Billy Gunn et Chuck Palumbo en AEW",
+   "u": "https://www.catch-arena.com/anthony-bowens-revele-une-reunion-avortee-entre-billy-gunn-et-chuck-palumbo-en-aew/",
+   "s": "Catch Arena",
+   "d": "2026-12-04",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Grayson Waller absent de Wrestlepalooza pour défendre son titre NXT à TLC",
+   "u": "https://www.catch-arena.com/grayson-waller-absent-de-wrestlepalooza-pour-defendre-son-titre-nxt-a-tlc/",
+   "s": "Catch Arena",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE",
+    "NXT"
+   ]
   },
   {
    "t": "Steve Austin revient sur le moment où il a porté un Stunner à Donald Trump",
@@ -64,6 +129,32 @@
    "tags": [
     "AEW"
    ]
+  },
+  {
+   "t": "Alexa Bliss fait un appel au calme après sa blessure aux Survivor Series",
+   "u": "https://www.catch-newz.com/wwe/newz/61841-alexa-bliss-fait-un-appel-au-calme-apres-sa-blessure-aux-survivor-series",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Preview : AEW Collision du 5 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/61823-preview-aew-collision-5-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": [
+    "AEW",
+    "Collision"
+   ]
+  },
+  {
+   "t": "Des prises de catch dans GTA 6",
+   "u": "https://www.catch-newz.com/culture/gaming/61498-des-prises-de-catch-dans-gta-6",
+   "s": "Catch-Newz",
+   "d": "2026-12-04",
+   "tags": []
   },
   {
    "t": "The Rock n'a pas terminé son aventure à la WWE après Survivor Series",
@@ -456,101 +547,6 @@
    "u": "https://www.catch-newz.com/wwe/newz/61776-triple-h-revient-sur-son-t-shirt-invisible-de-2005",
    "s": "Catch-Newz",
    "d": "2026-12-03",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Raj Dhesi retrouve officiellement son surnom du ''Maharaja''",
-   "u": "https://www.catch-newz.com/international/newz/61790-raj-dhesi-retrouve-officiellement-son-surnom-du-maharaja",
-   "s": "Catch-Newz",
-   "d": "2026-12-03",
-   "tags": []
-  },
-  {
-   "t": "Résultats du jour 8 de la NJPW World Tag League 2026",
-   "u": "https://www.catch-newz.com/international/resultats/61804-resultats-du-jour-8-de-la-njpw-world-tag-league-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-03",
-   "tags": [
-    "NJPW"
-   ]
-  },
-  {
-   "t": "Résultats de AEW Dynamite du 2 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/resultats/61807-aew-dynamite-2-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-02",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
-   "t": "Résultats et streaming de WWE Evolve du 2 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/61837-resultats-et-streaming-wwe-evolve-2-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-02",
-   "tags": [
-    "WWE",
-    "Evolve"
-   ]
-  },
-  {
-   "t": "Alors que WrestleMania aura lieu en Arabie saoudite, l’AEW annonce Revolution 2027 à Los Angeles",
-   "u": "https://www.voxcatch.fr/2026/12/02/aew-revolution-2027-date-los-angeles-wrestlemania-43/",
-   "s": "VOXcatch",
-   "d": "2026-12-02",
-   "tags": [
-    "WWE",
-    "AEW"
-   ]
-  },
-  {
-   "t": "WWE NXT du 1er décembre : Izzi Dame dans un TLC à 5, Zilla Fatu challenger de Jackson Drake",
-   "u": "https://www.voxcatch.fr/2026/12/02/resultats-wwe-nxt-1er-decembre-2026/",
-   "s": "VOXcatch",
-   "d": "2026-12-02",
-   "tags": [
-    "WWE",
-    "NXT"
-   ]
-  },
-  {
-   "t": "IYO Sky rassure les fans après son coupure lors de sa défense à WWE Raw",
-   "u": "https://www.catch-arena.com/iyo-sky-rassure-les-fans-apres-son-coupure-lors-de-sa-defense-a-wwe-raw/",
-   "s": "Catch Arena",
-   "d": "2026-12-02",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Thea Hail évoque le soutien d’un fan avec une pancarte « Thea, ma jumelle » à NXT",
-   "u": "https://www.catch-arena.com/thea-hail-evoque-le-soutien-dun-fan-avec-une-pancarte-thea-ma-jumelle-a-nxt/",
-   "s": "Catch Arena",
-   "d": "2026-12-02",
-   "tags": [
-    "WWE",
-    "NXT"
-   ]
-  },
-  {
-   "t": "Preview : AEW Dynamite du 2 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/newz/61683-preview-aew-dynamite-2-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-02",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
-   "t": "Doctor Doom fait une apparition surprise à WWE Survivor Series WarGames",
-   "u": "https://www.catch-arena.com/doctor-doom-fait-une-apparition-surprise-a-wwe-survivor-series-wargames/",
-   "s": "Catch Arena",
-   "d": "2026-12-02",
    "tags": [
     "WWE"
    ]
@@ -1490,12 +1486,19 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
-   "https://www.catch-newz.com/aew/resultats/61807-aew-dynamite-2-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61840-preview-aaa-lucha-libre-5-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61841-alexa-bliss-fait-un-appel-au-calme-apres-sa-blessure-aux-survivor-series",
    "https://www.catch-newz.com/wwe/newz/61838-preview-wwe-smackdown-4-decembre-2026",
+   "https://www.catch-newz.com/aew/resultats/61807-aew-dynamite-2-decembre-2026",
+   "https://www.catch-newz.com/culture/cineserie/61847-alexa-bliss-aura-un-role-dans-le-film-fuggedaboudit",
+   "https://www.catch-newz.com/wwe/newz/61849-la-wwe-bientot-de-retour-a-montreal-en-2027",
+   "https://www.catch-newz.com/wwe/newz/61845-des-nouvelles-sur-labsence-de-reina-volcan-a-wwe-nxt",
+   "https://www.catch-newz.com/aew/newz/61846-tony-khan-espere-revoir-will-ospreay-pour-aew-revolution-2027",
+   "https://www.catch-newz.com/wwe/newz/61844-la-wwe-a-annule-ses-plans-pour-grayson-waller-a-wrestlepalooza",
+   "https://www.catch-newz.com/international/newz/61843-les-hardy-boyz-veulent-rester-a-la-tna-en-2027",
+   "https://www.catch-newz.com/international/newz/61842-la-tna-annonce-genesis-2027-comme-premier-show-de-lannee",
+   "https://www.catch-newz.com/wwe/newz/61840-preview-aaa-lucha-libre-5-decembre-2026",
    "https://www.catch-newz.com/international/resultats/61839-tna-impact-3-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/61837-resultats-et-streaming-wwe-evolve-2-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/61841-alexa-bliss-fait-un-appel-au-calme-apres-sa-blessure-aux-survivor-series",
    "https://www.catch-newz.com/aew/newz/61823-preview-aew-collision-5-decembre-2026",
    "https://www.catch-newz.com/international/resultats/61835-resultats-de-hop-novembrawl-tour-du-21-novembre-2026",
    "https://www.catch-newz.com/culture/gaming/61498-des-prises-de-catch-dans-gta-6",
@@ -1782,18 +1785,11 @@
    "https://www.catch-newz.com/international/newz/61533-jake-hager-na-pas-retrouve-la-vision-a-100",
    "https://www.catch-newz.com/wwe/newz/61535-jeff-hardy-est-ouvert-a-une-ultime-rivalite-contre-cm-punk-a-la-wwe",
    "https://www.catch-newz.com/aew/newz/61532-brody-king-sexprime-apres-la-blessure-de-daniel-garcia",
-   "https://www.catch-newz.com/aew/newz/61531-une-programmation-speciale-pour-laew-et-la-tna-en-raison-de-thanksgiving",
-   "https://www.catch-newz.com/aew/newz/61458-preview-aew-collision-21-novembre-2026",
-   "https://www.catch-newz.com/international/resultats/61530-resultats-de-njpw-road-to-world-tag-league-2026",
-   "https://www.catch-newz.com/international/resultats/61529-resultats-de-njpw-bound-for-unbound",
-   "https://www.catch-newz.com/international/newz/61527-les-membres-didolatry-deviennent-les-premiers-champions-trio-de-khao",
-   "https://www.catch-newz.com/international/resultats/61510-resultats-de-khao-anarchie-du-21-novembre-2026",
-   "https://www.catch-newz.com/international/newz/61525-carte-du-jour-7-du-noah-junior-grand-prix-2-lethal-odyssey-tour-2026",
-   "https://www.catch-newz.com/international/newz/61526-carte-de-sendai-girls-pro-wrestling-20th-anniversary-tour-in-korakuen-hall"
+   "https://www.catch-newz.com/aew/newz/61531-une-programmation-speciale-pour-laew-et-la-tna-en-raison-de-thanksgiving"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
+  "Catch-Newz": "pas de flux RSS : 12 nouveaux articles lus sur la page d'accueil (12 liens)",
   "VOXcatch": "7 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
