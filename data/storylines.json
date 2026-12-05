@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "savage-turning-point-2004",
+   "d": "2026-12-05",
+   "type": "Anecdote",
+   "t": "Turning Point 2004 : le dernier match de Randy Savage",
+   "k": "TNA",
+   "years": "2004",
+   "hook": "Un soir de décembre 2004, dans une petite salle d'Orlando, « Macho Man » est monté sur un ring pour la toute dernière fois… sans que personne le sache vraiment.",
+   "txt": [
+    "À l'automne 2004, la TNA est encore une jeune fédération qui tourne dans l'Impact! Zone d'Orlando, en Floride. Lors de Victory Road, Kevin Nash et Scott Hall interviennent dans le match de Jeff Hardy contre Jeff Jarrett pour le titre mondial NWA. Les trois hommes s'allient sous le nom de « The Kings of Wrestling » et s'en prennent à Hardy.",
+    "C'est alors que surgit une légende qu'on n'attendait plus : Randy Savage. « Macho Man », qui n'était plus apparu sur un ring depuis plusieurs années, fait ses débuts en TNA en se rangeant du côté de Jeff Hardy et d'AJ Styles. À l'Impact! du 19 novembre, la TNA officialise un match à six : Savage, Hardy et Styles contre Jarrett, Nash et Hall, même si les Kings n'ont jamais accepté.",
+    "Le 5 décembre 2004, jour de Turning Point, environ 700 fans remplissent l'Impact! Zone. Avant le match, les Kings enferment Savage dans le coffre d'une limousine pour l'écarter. Mais Macho Man finit par revenir, et c'est lui qui conclut le combat : un coup de poing à la mâchoire de Jeff Jarrett, et le tombé pour son équipe.",
+    "La même soirée est restée dans les mémoires pour une autre raison : dans la cage « Six Sides of Steel », Elix Skipper réalise une acrobatie folle en marchant sur le haut de la cage avant de projeter Chris Harris. America's Most Wanted gagne et Triple X, l'équipe perdante, doit se séparer.",
+    "Randy Savage quitte la TNA juste après l'événement. Turning Point 2004 sera le dernier match télévisé de sa carrière : il ne remontera plus jamais sur un ring. Il est mort le 20 mai 2011, et ce six-man tag d'Orlando reste le point final discret d'une carrière immense."
+   ],
+   "key": "Randy Savage fait le tombé sur Jeff Jarrett d'un coup de poing à la mâchoire : son tout dernier match.",
+   "v": [],
+   "q": [
+    "Randy Savage TNA Turning Point 2004",
+    "Randy Savage AJ Styles Jeff Hardy vs Jarrett Nash Hall"
+   ],
+   "src": [
+    {
+     "n": "Wikipédia (anglais) – TNA Turning Point (2004)",
+     "u": "https://en.wikipedia.org/wiki/TNA_Turning_Point_(2004)"
+    },
+    {
+     "n": "F4W – Daily Pro Wrestling History (12/05)",
+     "u": "https://www.f4wonline.com/news/other-wrestling/daily-pro-wrestling-history-1205-randy-savages-last-match-298856"
+    },
+    {
+     "n": "PWInsider – This Day in History",
+     "u": "https://www.pwinsider.com/article/14848/this-day-in-history-tna-turning-point-sees-savage-return-and-skipper-steal-the-show.html?p=1"
+    }
+   ]
+  },
   {
    "id": "vikingo-mega-2021",
    "d": "2026-12-04",
