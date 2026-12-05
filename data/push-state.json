@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T03:01:43.330Z",
+ "at": "2026-12-05T11:42:47.528Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61499-keanu-carver-place-en-garde-preventive-dans-lattente-de-son-proces": "2026-11-21",
@@ -371,18 +371,23 @@
   "fd:ROH:2026-12-04": "2026-12-04",
   "fr:2026-12-04": "2026-12-04",
   "a:https://www.catch-newz.com/wwe/newz/61860-wwe-smackdown-chelsea-green-rive-les-epaules-de-tiffany-stratton-et-pourra-se-venger-a-wrestlepalooza": "2026-12-05",
-  "a:https://www.catch-newz.com/wwe/resultats/61848-wwe-smackdown-4-decembre-2026": "2026-12-05"
+  "a:https://www.catch-newz.com/wwe/resultats/61848-wwe-smackdown-4-decembre-2026": "2026-12-05",
+  "a:https://www.catch-newz.com/aew/resultats/61862-resultats-de-roh-final-battle-2026": "2026-12-05",
+  "a:https://www.catch-newz.com/wwe/newz/61861-trois-matchs-officialises-pour-wrestlepalooza-en-australie-le-12-decembre-2026": "2026-12-05",
+  "a:https://www.catch-newz.com/wwe/newz/61874-alexa-bliss-absente-pour-une-duree-indeterminee-charlotte-flair-la-remplace-en-tant-que-championne-par-equipe": "2026-12-05",
+  "a:https://www.catch-newz.com/aew/newz/61864-mark-davis-sempare-du-titre-de-champion-du-monde-de-la-roh": "2026-12-05",
+  "a:https://www.catch-newz.com/aew/newz/61866-red-velvet-rend-son-titre-tv-vacant-et-fait-une-grande-annonce": "2026-12-05",
+  "a:https://www.catch-newz.com/aew/newz/61865-steve-maclin-debarque-a-la-roh": "2026-12-05",
+  "a:https://www.catch-newz.com/international/newz/61868-carte-de-cmll-sabado-de-coliseo-du-5-decembre-2026": "2026-12-05",
+  "a:https://www.catch-arena.com/sami-zayn-affrontera-kevin-owens-en-main-event-a-wrestlepalooza-perth/": "2026-12-05",
+  "a:https://www.catch-arena.com/adam-priest-remporte-le-roh-world-television-championship-a-final-battle-2026/": "2026-12-05",
+  "a:https://www.catch-newz.com/international/resultats/61867-resultats-de-cmll-viernes-espectacular-du-4-decembre-2026": "2026-12-05",
+  "t:wwe-wus:2026-12-04:druqm1v": "2026-12-05",
+  "ple:NJPW:2026-12-05": "2026-12-05",
+  "ple:Marigold:2026-12-05": "2026-12-05",
+  "poll:p-20261205-chelsea-tiffany": "2026-12-05",
+  "poll:p-20261205-rock-2027": "2026-12-05",
+  "story:savage-turning-point-2004": "2026-12-05"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 2 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "2 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
