@@ -1,78 +1,7 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "WWE|NXT|2026-11-04": {
-   "res": [
-    "Chad Gable, Rey Fenix et Dragon Lee ont battu The Vanity Project.",
-    "Kelani Jordan a battu Paige et conserve le titre féminin de la NXT.",
-    "Romeo Moreno et Noam Dar ont battu Hank et Tank en finale du Dusty Rhodes Tag Team Classic.",
-    "Cruz Montana a battu Dion Lennox dans un match sans règles.",
-    "Grayson Waller a battu CM Punk et conserve le titre de la NXT."
-   ],
-   "seg": [
-    {
-     "k": "Backstage",
-     "t": "CM Punk promet à Shiloh Hill la première chance au titre une fois champion de la NXT."
-    },
-    {
-     "k": "Retour",
-     "t": "Paige fait son retour comme challenger mystère de Kelani Jordan pour le titre féminin."
-    },
-    {
-     "k": "Célébration",
-     "t": "Cody Rhodes, aux commentaires de la finale, remet la Dusty Cup ; les vainqueurs obtiennent un match pour les titres par équipe de la NXT la semaine suivante."
-    },
-    {
-     "k": "Attaque",
-     "t": "Pendant le match sans règles, Royce Keys et The 946 s'en prennent à Osiris Griffin et Cutler James venus interférer."
-    },
-    {
-     "k": "Annonce",
-     "t": "John Cena invite Zilla Fatu au John Cena Classic du 14 décembre, en hommage à son père Umaga, et refuse la demande de Kam Hendrix."
-    },
-    {
-     "k": "Attaque",
-     "t": "Kevin Owens tente de rejoindre le ring pendant le main event, retenu par la sécurité : sa présence distrait CM Punk."
-    }
-   ],
-   "s": "Sports Illustrated",
-   "u": "https://www.si.com/fannation/wrestling/wwe/wwe-nxt-results-john-cena-hands-out-new-invite-waller-shocks-punk-nov4"
-  },
-  "AEW|Dynamite|2026-11-04": {
-   "res": [
-    "Queen Aminata, Willow Nightingale, The Brawling Birds et WrathLander ont battu Divine Dominion, Persephone et Triangle of Madness dans un match Blood & Guts.",
-    "La Don Callis Family a battu Will Ospreay, Adam Copeland, Darby Allin, Steven Borden et The Young Bucks dans un match Blood & Guts."
-   ],
-   "seg": [
-    {
-     "k": "Autre",
-     "t": "Dynamite spécial Blood & Guts au VyStar Veterans Memorial Arena de Jacksonville."
-    },
-    {
-     "k": "Interview",
-     "t": "Don Callis et son clan, puis l'équipe d'Ospreay avec Mick Foley, présentent le Blood & Guts ; Ospreay met en garde Kyle Fletcher."
-    },
-    {
-     "k": "Promo",
-     "t": "Andrade parle de son match pour le titre National contre Tommaso Ciampa à Collision et de sa future chance au titre mondial."
-    },
-    {
-     "k": "Backstage",
-     "t": "Une dispute entre Swerve Strickland, Austin Creed, Bandido et Kofi tourne à la bagarre ; Bandido réclame un Texas Death match."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Mercedes Moné appelle Marina Shafir : l'échange tourne à la bagarre, séparée par la sécurité."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après la victoire, Kyle Fletcher promet d'en finir à Full Gear ; Wardlow envoie Darby Allin à travers une pile de tables."
-    }
-   ],
-   "s": "Slam Wrestling",
-   "u": "https://slamwrestling.net/news/aew-dynamite-blood-and-guts-results-november-4th-2026/"
-  },
   "TNA|Impact|2026-11-05": {
    "res": [
     "Frankie Kazarian et Avery Styles ont battu Hunter James et Alexander Lev (Spiral Tap de Styles).",
@@ -1614,6 +1543,62 @@
    ],
    "s": "Fightful",
    "u": "https://www.fightful.com/?p=341167"
+  },
+  "WWE|SmackDown|2026-12-04": {
+   "res": [
+    "Chelsea Green et Paige ont battu Tiffany Stratton et Blake Monroe",
+    "Jacy Jayne a battu Tatum Paxley et conserve le titre féminin des États-Unis de la WWE",
+    "Rey Fenix a battu Damian Priest par disqualification",
+    "Penta et Cody Rhodes ont battu Sami Zayn et Johnny Gargano"
+   ],
+   "seg": [
+    {
+     "k": "Promo",
+     "t": "À Grand Rapids, Cody Rhodes revient sur la défaite de Team USA aux Survivor Series et présente Penta, seul survivant du match."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "CM Punk reproche à Cody d'avoir fêté la victoire avec Team Mexico ; le ton monte jusqu'à un face-à-face que Cody tente de calmer."
+    },
+    {
+     "k": "Attaque",
+     "t": "Gunther insulte Finn Bálor et les deux se battent en coulisses."
+    },
+    {
+     "k": "Annonce",
+     "t": "Tiffany Stratton défendra le titre féminin de la WWE contre Chelsea Green à Wrestlepalooza, à Perth."
+    },
+    {
+     "k": "Promo",
+     "t": "Rey Fenix évoque l'annonce de la retraite de Rey Mysterio et défie Damian Priest."
+    },
+    {
+     "k": "Annonce",
+     "t": "Sami Zayn se dispute avec Kevin Owens : Nick Aldis officialise Zayn contre Owens pour le titre de la WWE à Wrestlepalooza, et Zayn frappe Owens avec la ceinture."
+    },
+    {
+     "k": "Blessure",
+     "t": "Charlotte Flair annonce qu'Alexa Bliss est blessée pour une durée indéterminée ; Nick Aldis accepte qu'elle la remplace comme championne par équipe aux côtés de Tatum Paxley."
+    },
+    {
+     "k": "Backstage",
+     "t": "Sami Zayn accuse Penta de vouloir encaisser sa mallette Money in the Bank sur lui ; Cody le défend et lance le match par équipe de la soirée."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le match pour le titre, Nia Jax et Lash Legend s'en prennent aux catcheuses."
+    },
+    {
+     "k": "Annonce",
+     "t": "Nick Aldis officialise Gunther contre Finn Bálor à Wrestlepalooza ; Gunther affirme qu'une 3e victoire lui vaudra un match de championnat, et Bálor laisse entendre que « le Démon » sera là."
+    },
+    {
+     "k": "Attaque",
+     "t": "Damian Priest attaque Rey Fenix après le match ; Lil Yachty le frappe avec le Trick Stick, que Priest brise avant de le poursuivre en coulisses."
+    }
+   ],
+   "s": "PWTorch",
+   "u": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-corbridges-report-on-cody-rhodes-addressing-survivor-series-fallout-jayne-vs-paxley-for-u-s-title-green-paige-vs-stratton-monroe/"
   }
  }
 }
