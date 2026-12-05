@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -593,8 +593,14 @@
    ],
    "src": "The SmackDown Hotel",
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-12-04",
+     "ev": "SmackDown",
+     "vs": "Tatum Paxley"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "wwe-tt",
