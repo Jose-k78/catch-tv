@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "promotions": {
   "WWE": {
    "c": [
@@ -272,7 +272,9 @@
      "tz": "America/New_York",
      "dur": 240,
      "card": [
-      "Ladder match, titre mondial de la AEW : Will Ospreay contre MJF",
+      "Ladder match, titre mondial de la AEW : Kyle Fletcher contre MJF",
+      "Titres mondiaux par équipe de la AEW : The Young Bucks (Matt Jackson et Nick Jackson) contre Motor City Machine Guns (Alex Shelley et Chris Sabin)",
+      "Titres mondiaux féminins par équipe de la AEW (Falls Count Anywhere) : Wrathlander (Kris Statlander et Harley Cameron) contre The Brawling Birds (Jamie Hayter et Alex Windsor)",
       "Demi-finale du Continental Classic : vainqueur du bloc Gold contre 2e du bloc Blue (à déterminer)",
       "Demi-finale du Continental Classic : vainqueur du bloc Blue contre 2e du bloc Gold (à déterminer)",
       "Finale du Continental Classic : vainqueurs des demi-finales (à déterminer)"
@@ -339,7 +341,10 @@
      "t": "Guerra de Titanes",
      "d": "2026-12-19",
      "w": "Guadalajara",
-     "v": "Arena Guadalajara"
+     "v": "Arena Guadalajara",
+     "h": "19:00",
+     "tz": "America/Mexico_City",
+     "dur": 180
     }
    ],
    "s": {
