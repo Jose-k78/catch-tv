@@ -1,30 +1,7 @@
 {
- "at": "2026-12-04T21:36:45.709Z",
+ "at": "2026-12-05T03:01:43.330Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/international/resultats/61480-resultats-de-cmll-x-nfl-noche-de-cascos-y-mascaras": "2026-11-20",
-  "a:https://www.catch-newz.com/aew/newz/61446-preview-roh-du-19-novembre-2026": "2026-11-20",
-  "a:https://www.catch-newz.com/international/resultats/61486-tna-impact-19-novembre-2026": "2026-11-20",
-  "poll:p-20261120-cody-heel": "2026-11-20",
-  "poll:p-20261120-rock-rumble": "2026-11-20",
-  "poll:p-20261120-jeff-hardy": "2026-11-20",
-  "poll:p-20261120-babies": "2026-11-20",
-  "story:ss-2011-rock-punk": "2026-11-20",
-  "t:aew-tbs:2026-11-18:d7tt7ya": "2026-11-20",
-  "a:https://www.catch-newz.com/international/resultats/61479-resultats-de-njpw-tanahashi-jam-2": "2026-11-20",
-  "a:https://www.catch-newz.com/international/newz/61406-carte-du-jour-5-de-la-njpw-world-tag-league-2026": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61488-jade-cargill-etait-une-trop-grande-star-pour-faire-ses-debuts-a-nxt-avant-le-roster-principal": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61428-lonni-sur-la-route-de-la-wwe-apres-finalslam": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61490-elayna-black-ex-cora-jade-revele-le-plus-gros-conseil-que-lui-a-donne-cm-punk": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61489-pas-de-retraite-prevue-pour-jeff-hardy": "2026-11-20",
-  "a:https://www.catch-newz.com/international/newz/61476-carte-de-njpw-road-to-world-tag-league-2026": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61491-preview-wwe-smackdown-20-novembre-2026": "2026-11-20",
-  "a:https://www.catch-newz.com/international/newz/61497-rich-swann-va-quitter-la-tna": "2026-11-20",
-  "a:https://www.catch-newz.com/aew/newz/61494-laew-va-devoiler-les-videos-de-toni-storm": "2026-11-20",
-  "a:https://www.catch-newz.com/international/newz/61484-carte-de-cmll-viernes-espectacular-du-20-novembre-2026": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61499-keanu-carver-place-en-garde-preventive-pendant-lattente-de-son-proces": "2026-11-20",
-  "a:https://www.catch-newz.com/wwe/newz/61496-preview-aaa-lucha-libre-21-novembre-2026": "2026-11-20",
-  "fr:2026-11-20": "2026-11-20",
   "a:https://www.catch-newz.com/wwe/newz/61499-keanu-carver-place-en-garde-preventive-dans-lattente-de-son-proces": "2026-11-21",
   "a:https://www.catch-newz.com/wwe/resultats/61495-wwe-smackdown-20-novembre-2026": "2026-11-21",
   "a:https://www.catch-newz.com/wwe/newz/61502-hacksaw-jim-duggan-cinquieme-membre-de-la-team-usa-pour-les-survivor-series": "2026-11-21",
@@ -392,7 +369,20 @@
   "a:https://www.catch-arena.com/grayson-waller-absent-de-wrestlepalooza-pour-defendre-son-titre-nxt-a-tlc/": "2026-12-04",
   "pick:ROH:2026-12-04": "2026-12-04",
   "fd:ROH:2026-12-04": "2026-12-04",
-  "fr:2026-12-04": "2026-12-04"
+  "fr:2026-12-04": "2026-12-04",
+  "a:https://www.catch-newz.com/wwe/newz/61860-wwe-smackdown-chelsea-green-rive-les-epaules-de-tiffany-stratton-et-pourra-se-venger-a-wrestlepalooza": "2026-12-05",
+  "a:https://www.catch-newz.com/wwe/resultats/61848-wwe-smackdown-4-decembre-2026": "2026-12-05"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 2 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "2 nouvelles infos"
+   }
+  ]
+ }
 }
