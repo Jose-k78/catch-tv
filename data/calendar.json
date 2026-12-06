@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "promotions": {
   "WWE": {
    "c": [
@@ -75,7 +75,10 @@
      "v": "RAC Arena Perth",
      "nf": "82135686",
      "card": [
-      "Titre Intercontinental : Ethan Page contre Chad Gable"
+      "Titre incontesté de la WWE : Sami Zayn contre Kevin Owens",
+      "Titre féminin de la WWE : Tiffany Stratton contre Chelsea Green",
+      "Titre Intercontinental : Ethan Page contre Chad Gable",
+      "Finn Bálor contre Gunther (« The Demon » Finn Bálor)"
      ],
      "h": "06:00",
      "tz": "America/New_York",
@@ -344,7 +347,11 @@
      "v": "Arena Guadalajara",
      "h": "19:00",
      "tz": "America/Mexico_City",
-     "dur": 180
+     "dur": 180,
+     "card": [
+      "Lumberjack match, titre Mega de la AAA : El Grande Americano contre Dominik Mysterio",
+      "Finale à quatre, aspirant n°1 au titre mondial Cruiserweight de la AAA : Jack Cartwheel contre Decibel contre Takuma contre à déterminer"
+     ]
     }
    ],
    "s": {
