@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "trish-lita-raw-2004",
+   "d": "2026-12-06",
+   "type": "Fait marquant",
+   "t": "6 décembre 2004 : Trish Stratus et Lita en main event de Raw",
+   "k": "WWE",
+   "years": "2004-2005",
+   "hook": "Un soir de décembre en Caroline du Nord, deux femmes ont fermé Raw pour la première fois depuis des années, et le vestiaire s'est levé pour les applaudir.",
+   "txt": [
+    "À l'automne 2004, Trish Stratus est la championne des femmes de la WWE et joue la méchante. Face à elle, Lita sort d'une storyline très dure avec Kane, et Trish n'hésite pas à s'en moquer : le 25 octobre à Raw, elle lui lance en coulisses qu'elle a pris du poids pendant sa grossesse. Lita lui saute dessus, et un match de championnat est fixé pour Survivor Series.",
+    "Aux Survivor Series 2004, Trish garde son titre par disqualification, après un coup de chaise de Lita. Le 22 novembre à Raw, elle le conserve encore dans un match à trois contre Lita et Molly Holly, mais Lita l'attaque après le match et lui laisse le nez en sang. La rivalité devient l'une des plus chaudes de l'époque.",
+    "Le 6 décembre 2004, Raw se tient à la Cricket Arena de Charlotte, en Caroline du Nord, la région de Lita et des Hardy Boyz. Surprise : le match pour le titre des femmes est placé en main event. Trish racontera plus tard qu'elles ont d'abord cru à une blague des collègues, jusqu'à voir leurs noms en tête de la liste.",
+    "Le match est court mais intense. Lita plonge à l'extérieur du ring sur Trish sous une énorme clameur, puis l'emporte avec un moonsault pour devenir championne devant son public. Au retour dans la Gorilla Position, Vince McMahon et tous les catcheurs et catcheuses les accueillent par une ovation debout.",
+    "La suite est plus amère : à New Year's Revolution, le 9 janvier 2005, Trish reprend le titre avec un Chick Kick, mais Lita se déchire le ligament croisé du genou gauche pendant le match, ce qui met fin à la rivalité. Ce main event restera longtemps presque unique, avant la « Women's Revolution » des années 2010 : Trish dira que des catcheuses comme Charlotte Flair ou Natalya ont été inspirées par ce soir-là."
+   ],
+   "key": "Lita bat Trish Stratus avec un moonsault et devient championne des femmes, en main event de Raw devant son public de Caroline du Nord.",
+   "v": [],
+   "q": [
+    "Trish Stratus vs Lita Raw December 6 2004",
+    "Trish Stratus Lita main event Raw 2004 full match"
+   ],
+   "src": [
+    {
+     "n": "Wikipedia — New Year's Revolution (2005)",
+     "u": "https://en.wikipedia.org/wiki/New_Year%27s_Revolution_(2005)"
+    },
+    {
+     "n": "TV Insider",
+     "u": "https://www.tvinsider.com/1165110/wwe-raw-trish-stratus-lita-rhea-ripley"
+    },
+    {
+     "n": "POST Wrestling",
+     "u": "https://www.postwrestling.com/2024/09/19/rewind-a-wai-165-trish-vs-lita-wwe-raw-dec-6-2004/"
+    }
+   ]
+  },
   {
    "id": "savage-turning-point-2004",
    "d": "2026-12-05",
