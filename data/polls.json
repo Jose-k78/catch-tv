@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "id": "p-20261206-zayn-owens",
+   "d": "2026-12-06",
+   "type": "",
+   "k": "WWE",
+   "q": "Sami Zayn contre Kevin Owens en main event de WrestlePalooza : qui l'emporte ?",
+   "opts": [
+    "Sami Zayn",
+    "Kevin Owens"
+   ],
+   "other": false,
+   "end": "2026-12-12"
+  },
+  {
+   "id": "p-20261206-mark-davis",
+   "d": "2026-12-06",
+   "type": "",
+   "k": "ROH",
+   "q": "Mark Davis est le nouveau champion du monde de la ROH : combien de temps va durer son règne ?",
+   "opts": [
+    "Moins de 3 mois",
+    "Entre 3 et 6 mois",
+    "Plus de 6 mois"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261206-femmes-main",
+   "d": "2026-12-06",
+   "type": "",
+   "k": "",
+   "q": "Quel est le plus grand main event féminin de l'histoire ?",
+   "opts": [
+    "Trish Stratus contre Lita (Raw 2004)",
+    "Becky, Charlotte et Ronda (WrestleMania 35)",
+    "Mayu Iwatani contre Io Shirai (Stardom)"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261206-babies",
+   "d": "2026-12-06",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre Rhea Ripley et Kris Statlander ?",
+   "opts": [
+    "Rhea Ripley",
+    "Kris Statlander"
+   ],
+   "other": false,
+   "end": "2026-12-08"
+  },
   {
    "id": "p-20261205-chelsea-tiffany",
    "d": "2026-12-05",
@@ -388,46 +442,6 @@
    "opts": [
     "Bret Hart",
     "Shawn Michaels"
-   ],
-   "other": false,
-   "end": ""
-  },
-  {
-   "id": "p-20261125-montreal",
-   "d": "2026-11-25",
-   "type": "",
-   "k": "WWE",
-   "q": "Montreal Screwjob : qui est le plus responsable selon toi ?",
-   "opts": [
-    "Vince McMahon",
-    "Shawn Michaels",
-    "Bret Hart"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261122-gunther-ko",
-   "d": "2026-11-22",
-   "type": "",
-   "k": "WWE",
-   "q": "Gunther perd pour la première fois un match simple sans titre en jeu face à Kevin Owens : que doit-il faire ?",
-   "opts": [
-    "Exiger une revanche",
-    "Passer à autre chose"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261122-gable-ic",
-   "d": "2026-11-22",
-   "type": "",
-   "k": "WWE",
-   "q": "Chad Gable veut récupérer le titre Intercontinental : il y arrivera ?",
-   "opts": [
-    "Oui, bientôt",
-    "Non, pas cette fois"
    ],
    "other": false,
    "end": ""
