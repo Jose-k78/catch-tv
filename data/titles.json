@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -2269,38 +2269,54 @@
    "k": "ROH",
    "show": "",
    "n": "ROH World Championship",
-   "c": "Bandido",
+   "c": "Mark Davis",
    "who": [
-    "Bandido"
+    "Mark Davis"
    ],
-   "since": "2025-04-06",
-   "ev": "AEW Dynasty",
-   "hist": [],
-   "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
-   "defs": [
+   "since": "2026-12-04",
+   "ev": "Final Battle",
+   "hist": [
     {
-     "d": "2026-11-12",
-     "ev": "ROH TV",
-     "vs": "Bishop Kaun"
+     "c": "Bandido",
+     "who": [
+      "Bandido"
+     ],
+     "d": "2025-04-06",
+     "ev": "AEW Dynasty",
+     "j": 607
     }
    ],
-   "def": 1
+   "src": "Fightful",
+   "u": "https://www.fightful.com/wrestling/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more/",
+   "defs": [],
+   "def": 0
   },
   {
    "id": "roh-tv",
    "k": "ROH",
    "show": "",
    "n": "ROH World Television Championship",
-   "c": "Action Andretti",
+   "c": "Adam Priest",
    "who": [
-    "Action Andretti"
+    "Adam Priest"
    ],
-   "since": "2026-08-21",
-   "ev": "Death Before Dishonor",
-   "hist": [],
-   "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor"
+   "since": "2026-12-04",
+   "ev": "Final Battle",
+   "hist": [
+    {
+     "c": "Action Andretti",
+     "who": [
+      "Action Andretti"
+     ],
+     "d": "2026-08-21",
+     "ev": "Death Before Dishonor",
+     "j": 105
+    }
+   ],
+   "src": "Fightful",
+   "u": "https://www.fightful.com/wrestling/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more/",
+   "def": 0,
+   "defs": []
   },
   {
    "id": "roh-pure",
@@ -2318,6 +2334,11 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
    "defs": [
     {
+     "d": "2026-12-04",
+     "ev": "Final Battle",
+     "vs": "Wheeler Yuta"
+    },
+    {
      "d": "2026-11-12",
      "ev": "ROH TV",
      "vs": "A.R. Fox"
@@ -2328,7 +2349,7 @@
      "vs": "AR Fox"
     }
    ],
-   "def": 2
+   "def": 3
   },
   {
    "id": "roh-tag",
@@ -2347,6 +2368,11 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
    "defs": [
     {
+     "d": "2026-12-04",
+     "ev": "Final Battle",
+     "vs": "Don Callis Family (Brian Cage et El Clon)"
+    },
+    {
      "d": "2026-11-27",
      "ev": "Viernes Espectacular",
      "vs": "Volador Jr. et Rocky Romero"
@@ -2357,7 +2383,7 @@
      "vs": "The Swirl (Lee Johnson et Blake Christian)"
     }
    ],
-   "def": 2
+   "def": 3
   },
   {
    "id": "roh-six",
@@ -2374,7 +2400,15 @@
    "ev": "Death Before Dishonor",
    "hist": [],
    "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor"
+   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
+   "defs": [
+    {
+     "d": "2026-12-04",
+     "ev": "Final Battle",
+     "vs": "The Rascalz (Dezmond Xavier, Zachary Wentz et Myron Reed)"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "roh-women",
@@ -2389,22 +2423,42 @@
    "ev": "Final Battle",
    "hist": [],
    "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor"
+   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
+   "defs": [
+    {
+     "d": "2026-12-04",
+     "ev": "Final Battle",
+     "vs": "Hyan"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "roh-women-tv",
    "k": "ROH",
    "show": "",
    "n": "ROH Women's World Television Championship",
-   "c": "Red Velvet",
+   "c": "Mina Shirakawa",
    "who": [
-    "Red Velvet"
+    "Mina Shirakawa"
    ],
-   "since": "2025-12-05",
+   "since": "2026-12-04",
    "ev": "Final Battle",
-   "hist": [],
-   "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor"
+   "hist": [
+    {
+     "c": "Red Velvet",
+     "who": [
+      "Red Velvet"
+     ],
+     "d": "2025-12-05",
+     "ev": "Final Battle",
+     "j": 364
+    }
+   ],
+   "src": "Fightful",
+   "u": "https://www.fightful.com/wrestling/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more/",
+   "def": 0,
+   "defs": []
   },
   {
    "id": "roh-women-pure",
@@ -2422,12 +2476,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
    "defs": [
     {
+     "d": "2026-12-04",
+     "ev": "Final Battle",
+     "vs": "Emi Sakura"
+    },
+    {
      "d": "2026-11-05",
      "ev": "ROH TV",
      "vs": "Jody Threat"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "stardom-world",
@@ -2586,8 +2645,14 @@
    ],
    "src": "Wikipédia",
    "u": "https://en.wikipedia.org/wiki/Artist_of_Stardom_Championship",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-12-04",
+     "ev": "Final Battle",
+     "vs": "AZM, Miyu Amasaki et Marina Shafir"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "stardom-future",
