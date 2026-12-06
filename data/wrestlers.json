@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2384,6 +2384,34 @@
    "ht": "1,65 m",
    "fin": "One of a Kind Moonsault, Sitout Jawbreaker",
    "teams": "Dana Brooke et Kelani Jordan (2023)"
+  },
+  "Kevin Owens": {
+   "k": "WWE",
+   "sh": [
+    "SmackDown"
+   ],
+   "a": [
+    "Kevin Steen"
+   ],
+   "era": "depuis 2000",
+   "txt": "Catcheur québécois révélé sous le nom de Kevin Steen à la ROH et à la PWG, puis devenu champion universel à la WWE ; il défie Sami Zayn pour le titre incontesté de la WWE à Wrestlepalooza 2026.",
+   "debut": "2000-05-07",
+   "trainer": "Serge Jodoin, Jacques Rougeau, Terry Taylor",
+   "fin": "Package piledriver, Stunner",
+   "teams": "S.C.U.M. (ROH), Kevin Owens et Sami Zayn"
+  },
+  "Chad Gable": {
+   "k": "WWE",
+   "sh": [
+    "Raw"
+   ],
+   "a": [
+    "Shorty G"
+   ],
+   "era": "depuis 2014",
+   "txt": "Ancien lutteur amateur de haut niveau devenu catcheur à la WWE, d'abord en équipe (American Alpha, Alpha Academy) puis à la tête d'American Made ; il défie Ethan Page pour le titre Intercontinental à Wrestlepalooza 2026.",
+   "debut": "2014-09-05",
+   "teams": "American Alpha (avec Jason Jordan), Alpha Academy, American Made"
   }
  }
 }
