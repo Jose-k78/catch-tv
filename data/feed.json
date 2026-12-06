@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T01:51:46.513Z",
+ "at": "2026-12-06T10:09:45.160Z",
  "items": [
   {
    "t": "Trois matchs officialisés pour WrestlePalooza en Australie, le 12 décembre 2026",
@@ -8,6 +8,34 @@
    "d": "2026-12-06",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Tommaso Ciampa retiré du Continental Classic pour blessure",
+   "u": "https://www.catch-newz.com/aew/newz/61885-tommaso-ciampa-retire-du-continental-classic-pour-blessure",
+   "s": "Catch-Newz",
+   "d": "2026-12-06",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Plus de 300 000 $ récoltés pour la famille de Bronson Reed grâce à la WWE",
+   "u": "https://www.catch-arena.com/plus-de-300-000-recoltes-pour-la-famille-de-bronson-reed-grace-a-la-wwe/",
+   "s": "Catch Arena",
+   "d": "2026-12-06",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Adam Copeland absent lors d’AEW Collision, Darby Allin répond à la mise en retrait",
+   "u": "https://www.catch-arena.com/adam-copeland-absent-lors-daew-collision-darby-allin-repond-a-la-mise-en-retrait/",
+   "s": "Catch Arena",
+   "d": "2026-12-06",
+   "tags": [
+    "AEW",
+    "Collision"
    ]
   },
   {
@@ -26,6 +54,26 @@
    "d": "2026-12-06",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Résultats de AEW Collision du 5 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/resultats/61883-aew-collision-5-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-05",
+   "tags": [
+    "AEW",
+    "Collision"
+   ]
+  },
+  {
+   "t": "Résultats et streaming de AAA Lucha Libre du 5 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/61884-resultats-et-streaming-aaa-lucha-libre-5-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-05",
+   "tags": [
+    "WWE",
+    "AAA"
    ]
   },
   {
@@ -488,52 +536,6 @@
    "d": "2026-12-04",
    "tags": [
     "AEW"
-   ]
-  },
-  {
-   "t": "Qui pourrait être le dernier adversaire de Rey Mysterio ?",
-   "u": "https://www.catch-newz.com/wwe/newz/61826-qui-pourrait-etre-le-dernier-adversaire-de-rey-mysterio",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "WWE NXT présente ses recrues de décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/61821-wwe-nxt-presente-ses-recrues-de-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "WWE",
-    "NXT"
-   ]
-  },
-  {
-   "t": "Raj Dhesi : « Chad Gable est d’un tout autre niveau »",
-   "u": "https://www.catch-newz.com/wwe/newz/61822-raj-dhesi-chad-gable-est-dun-tout-autre-niveau",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Un hommage à Bronson Reed chez l'AEW au nom de la compétition ?",
-   "u": "https://www.catch-newz.com/aew/newz/61820-un-hommage-a-bronson-reed-chez-laew-au-nom-de-la-competition",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Pas de réunion avec Enzo Amore prévue, Big Cass se focalise sur sa carrière solo à la WWE",
-   "u": "https://www.catch-newz.com/wwe/newz/61818-pas-de-reunion-avec-enzo-amore-prevue-big-cass-se-focalise-sur-sa-carriere-solo-a-la-wwe",
-   "s": "Catch-Newz",
-   "d": "2026-12-04",
-   "tags": [
-    "WWE"
    ]
   }
  ],
@@ -1485,6 +1487,38 @@
     "id": "a8uHxwDrR6o",
     "t": "Jon Moxley contre Tommaso Ciampa"
    }
+  ],
+  "AAA|Lucha Libre AAA|2026-12-05": [
+   {
+    "id": "BMUPMe1tCQE",
+    "t": "Team Mexico cleans up Triple Threat Tag Team Street Fight: Lucha Libre AAA highlights, Dec. 5, 2026"
+   },
+   {
+    "id": "ARMVtSdVB_I",
+    "t": "Decibel advances in Rey Fenix Cruiserweight tournament: Lucha Libre AAA highlights, Dec. 5, 2026"
+   },
+   {
+    "id": "b47vTX_lRsQ",
+    "t": "Dominik Mysterio crashes Team Mexico’s celebration: Lucha Libre AAA highlights, Dec. 5, 2026"
+   }
+  ],
+  "AEW|Collision|2026-12-05": [
+   {
+    "id": "-Di9bFwunn4",
+    "t": "Nick Wayne contre The Jet"
+   },
+   {
+    "id": "xLMlMqaVscs",
+    "t": "Mercedes Moné contre AZM"
+   },
+   {
+    "id": "P8kVufRGj5I",
+    "t": "Ricochet contre Bandido"
+   },
+   {
+    "id": "U8r2h23f5Ag",
+    "t": "Jon Moxley contre Mike Bailey"
+   }
   ]
  },
  "rss": {
@@ -1496,14 +1530,17 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/aew/resultats/61883-aew-collision-5-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/61861-trois-matchs-officialises-pour-wrestlepalooza-en-australie-le-12-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/61848-wwe-smackdown-4-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61882-pour-matt-riddle-la-wwe-est-responsable-a-100-du-deces-de-bronson-reed",
-   "https://www.catch-newz.com/wwe/newz/61878-candice-lerae-confirme-son-nouveau-role-de-productrice-a-la-wwe",
+   "https://www.catch-newz.com/aew/newz/61885-tommaso-ciampa-retire-du-continental-classic-pour-blessure",
+   "https://www.catch-newz.com/wwe/resultats/61884-resultats-et-streaming-aaa-lucha-libre-5-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/61881-wwe-holiday-tour-a-rockford-3-decembre-2026",
    "https://www.catch-newz.com/aew/newz/61823-preview-aew-collision-5-decembre-2026",
-   "https://www.catch-newz.com/aew/resultats/61863-resultats-de-roh-du-3-decembre-2026",
    "https://www.catch-newz.com/international/newz/61868-carte-de-cmll-sabado-de-coliseo-du-5-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/61882-pour-matt-riddle-la-wwe-est-responsable-a-100-du-deces-de-bronson-reed",
+   "https://www.catch-newz.com/wwe/newz/61878-candice-lerae-confirme-son-nouveau-role-de-productrice-a-la-wwe",
+   "https://www.catch-newz.com/aew/resultats/61863-resultats-de-roh-du-3-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/61880-une-levee-de-fonds-pour-la-famille-de-bronson-reed",
    "https://www.catch-newz.com/aew/newz/61877-les-fans-de-laew-seront-des-sickochella-a-revolution-2027",
    "https://www.catch-newz.com/wwe/newz/61875-des-nouvelles-de-eugene-suite-a-son-hospitalisation",
@@ -1792,18 +1829,15 @@
    "https://www.catch-newz.com/international/resultats/61555-resultats-de-sup-fear-trembling",
    "https://www.catch-newz.com/international/newz/61517-carte-de-cmll-lunes-clasico-du-23-novembre-2026",
    "https://www.catch-newz.com/wwe/newz/61562-le-retour-de-rhea-ripley-a-la-wwe-sapproche",
-   "https://www.catch-newz.com/international/newz/61563-le-nom-mid-south-wrestling-fera-son-retour-en-2027",
-   "https://www.catch-newz.com/wwe/newz/61561-trick-williams-reve-daffronter-cody-rhodes-dans-un-main-event-de-wrestlemania",
-   "https://www.catch-newz.com/international/resultats/61528-resultats-de-iwrg-aaa-du-19-novembre-2026",
-   "https://www.catch-newz.com/international/resultats/61554-resultats-de-beyond-wrestling-rent-free"
+   "https://www.catch-newz.com/international/newz/61563-le-nom-mid-south-wrestling-fera-son-retour-en-2027"
   ]
  },
  "diag": {
   "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
   "VOXcatch": "6 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "0 nouvelles vidéos",
-  "YouTube AEW": "0 nouvelles vidéos",
+  "YouTube WWE": "3 nouvelles vidéos",
+  "YouTube AEW": "4 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
