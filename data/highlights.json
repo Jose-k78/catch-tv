@@ -1,71 +1,7 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "TNA|Impact|2026-11-05": {
-   "res": [
-    "Frankie Kazarian et Avery Styles ont battu Hunter James et Alexander Lev (Spiral Tap de Styles).",
-    "Eddie Edwards a battu Bear Bronson et garde le contrôle de The System.",
-    "Shotzi et Allie ont battu Fire N Flava (Tasha Steelz et Kiera Hogan).",
-    "Nic et Ryan Nemeth ont battu Leon Slater et Amazing Red et conservent le titre TNA World Tag Team (Danger Zone de Nic Nemeth sur Red)."
-   ],
-   "seg": [
-    {
-     "k": "Promo",
-     "t": "Moose défie Syx, qui l'avait attaqué ; Joseph Sawyer et Samul Shaw s'en prennent à lui, puis Matt Hardy arrive avec un tuyau et Syx s'enfuit."
-    },
-    {
-     "k": "Backstage",
-     "t": "Trey Miguel serre la main de Leon Slater et Amazing Red, puis se dispute avec Slater et annonce qu'il commentera le main event."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Indi Hartwell et Daria Rae se font face en coulisses ; Brian Johnson retient Daria."
-    },
-    {
-     "k": "Attaque",
-     "t": "Mustafa Ali, aux commentaires, monte sur le ring après le premier match et se fait sortir d'un coup de poing par Frankie Kazarian."
-    },
-    {
-     "k": "Backstage",
-     "t": "Alisha Edwards reproche à Cedric Alexander et Brian Myers d'avoir laissé The System se faire attaquer."
-    },
-    {
-     "k": "Célébration",
-     "t": "Après le match, Alexander et Myers rejoignent Eddie Edwards et Bear Bronson : les quatre lèvent les bras ensemble."
-    },
-    {
-     "k": "Blessure",
-     "t": "Rapport médical : Jeff Hardy (traumatisme à la tête après l'attaque de la semaine passée), Avery Styles et BDE."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après leur défaite, Fire N Flava attaquent Shotzi et Allie."
-    },
-    {
-     "k": "Backstage",
-     "t": "Elayna Black dit à Heather que M se sert d'elle ; Heather la défie pour un match la semaine prochaine."
-    },
-    {
-     "k": "Trahison",
-     "t": "Pendant l'initiation de Harley Hudson chez The Righteous, Xia Brookside l'attaque d'un DDT puis repart avec le groupe."
-    },
-    {
-     "k": "Annonce",
-     "t": "Matt Hardy et Moose jurent de se venger de Syx : ils l'affronteront à Destination X."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le main event, Elijah descend avec sa guitare et les Nemeth s'enfuient."
-    },
-    {
-     "k": "Autre",
-     "t": "Harley Hudson regrette d'avoir rejoint The Righteous ; elle trouve une maison de poupée et Taryn Terrell l'accueille dans « la Doll House »."
-    }
-   ],
-   "s": "PWTorch",
-   "u": "https://www.pwtorch.com/site/2026/11/05/tna-impact-tv-results-11-5-nemeths-vs-slater-red-blackheart-allie-vs-steelz-hogan-edwards-vs-bronson/"
-  },
   "WWE|SmackDown|2026-11-06": {
    "res": [
     "Shinsuke Nakamura a battu Tama Tonga.",
@@ -151,42 +87,6 @@
    ],
    "s": "PWTorch",
    "u": "https://www.pwtorch.com/site/2026/11/07/aew-collision-results-11-7-andrade-vs-ciampa-for-the-national-title-persephone-vs-mina-shirakawa-ftr-vs-mcmg-death-riders-jericho-and-nick-wayne-in-action/"
-  },
-  "ROH|ROH TV|2026-11-05": {
-   "res": [
-    "Lee Moriarty et AR Fox font match nul à la limite de temps de 10 minutes ; Lee Moriarty conserve le titre Pure de ROH.",
-    "Robyn Renegade a battu Rachael Ellering.",
-    "Adam Priest et El Phantasmo ont battu Dante Casanova et Kiran Grey.",
-    "Shane Taylor Promotions ont battu TJ Crawford, Ori Gold, Hadar Horvitz et Sean Maluta.",
-    "Mark Davis a battu Marcus Mathers.",
-    "Darius Martin a battu QT Marshall.",
-    "Deonna Purrazzo a battu Jody Threat et conserve le titre Women’s Pure de ROH.",
-    "Eddie Kingston et Ortiz ont battu RPG Vice (Rocky Romero et Trent Beretta)."
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "AR Fox, grâce au match nul du Proving Ground, obtient un match pour le titre Pure."
-    },
-    {
-     "k": "Attaque",
-     "t": "Action Andretti frappe Adam Priest avec la ceinture de champion TV de ROH, El Phantasmo le fait fuir."
-    },
-    {
-     "k": "Débuts",
-     "t": "Marcus Mathers fait ses débuts à ROH et raconte qu’il allait voir les shows de ROH à Philadelphie enfant."
-    },
-    {
-     "k": "Annonce",
-     "t": "En coulisses, Athena reproche à Diamanté et Billie Starkz de l’avoir lâchée, annonce que Hyan rejoint son groupe et aura un match pour le titre mondial féminin à Final Battle."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le match de Darius Martin, Bryan Keith, The Grizzled Young Veterans, RPG Vice et The Kingdom attaquent, avant d’être repoussés par Big Boom AJ, Scorpio Sky, Matt Sydal et Bustah & The Brain."
-    }
-   ],
-   "s": "Solowrestling",
-   "u": "https://solowrestling.com/us/new/150878-results-roh-ring-of-honor-november-5-2026"
   },
   "CMLL|Viernes Espectacular|2026-11-06": {
    "res": [
@@ -1599,6 +1499,36 @@
    ],
    "s": "PWTorch",
    "u": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-corbridges-report-on-cody-rhodes-addressing-survivor-series-fallout-jayne-vs-paxley-for-u-s-title-green-paige-vs-stratton-monroe/"
+  },
+  "ROH|PLE|2026-12-04": {
+   "res": [
+    "Skadi et Thunder Rosa ont battu Candela et Olympia (Zero Hour)",
+    "Shane Taylor Promotions (Carlie Bravo, Shane Taylor et Shawn Dean) ont battu Jak Calloway, Oli Summers et TY Shane (Zero Hour)",
+    "Bishop Kaun a battu Soleil (Zero Hour)",
+    "Preston Vance a battu Mansoor (Zero Hour)",
+    "Dark Order (Alex Reynolds, Evil Uno et John Silver) a battu BEEF et The Premier Athletes (Zero Hour)",
+    "Adam Priest a battu Action Andretti et ELP et remporte le titre Television de la ROH",
+    "Deonna Purrazzo a battu Emi Sakura et conserve le titre Pure féminin de la ROH",
+    "Lee Moriarty a battu Wheeler Yuta et conserve le titre Pure de la ROH",
+    "Triangle of Madness (Thekla, Julia Hart et Skye Blue) a battu AZM, Miyu Amasaki et Marina Shafir et conserve le titre Artist of Stardom",
+    "Mina Shirakawa a battu Zayda Steel en finale du tournoi et remporte le titre Television féminin de la ROH, laissé vacant",
+    "Lethal Twist (Blake Christian, Jay Lethal et Lee Johnson) a battu The Rascalz (Dezmond Xavier, Zachary Wentz et Myron Reed) et conserve les titres par équipe à six de la ROH",
+    "El Sky Team (Místico et Máscara Dorada) a battu la Don Callis Family (Brian Cage et El Clon) et conserve les titres par équipe de la ROH",
+    "Athena a battu Hyan et conserve le titre mondial féminin de la ROH",
+    "Mark Davis a battu Bandido, Hechicero, Matt Sydal, Marcus Mathers et The Beast Mortos dans le Survival of the Fittest et remporte le titre mondial de la ROH"
+   ],
+   "seg": [
+    {
+     "k": "Débuts",
+     "t": "Steve Maclin fait ses débuts à la ROH et s'allie à Dalton Castle et aux Outrunners."
+    },
+    {
+     "k": "Annonce",
+     "t": "Red Velvet annonce qu'elle laisse vacant le titre Television féminin de la ROH car elle est enceinte ; le titre se joue dans la finale du tournoi le soir même."
+    }
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more/"
   }
  }
 }
