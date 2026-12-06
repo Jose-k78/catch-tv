@@ -1,28 +1,7 @@
 {
- "at": "2026-12-05T20:14:52.999Z",
+ "at": "2026-12-06T01:51:46.556Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/61499-keanu-carver-place-en-garde-preventive-dans-lattente-de-son-proces": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/resultats/61495-wwe-smackdown-20-novembre-2026": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/newz/61502-hacksaw-jim-duggan-cinquieme-membre-de-la-team-usa-pour-les-survivor-series": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/newz/61503-gunther-subit-sa-premiere-defaite-en-match-simple-sans-titre-en-jeu-a-la-wwe": "2026-11-21",
-  "poll:p-20261121-team-usa": "2026-11-21",
-  "poll:p-20261121-rich-swann": "2026-11-21",
-  "poll:p-20261121-equipe-fem": "2026-11-21",
-  "story:crush-gals": "2026-11-21",
-  "t:tna-world:2026-11-19:d1gpjsyo": "2026-11-21",
-  "ple:Stardom:2026-11-21": "2026-11-21",
-  "ple:Marigold:2026-11-21": "2026-11-21",
-  "a:https://www.catch-newz.com/international/newz/61407-carte-du-jour-6-de-la-njpw-world-tag-league-2026": "2026-11-21",
-  "a:https://www.voxcatch.fr/2026/11/21/resultats-wwe-smackdown-20-novembre-2026/": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/newz/61508-the-rock-je-serai-aux-survivor-series-pour-dire-merci": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/newz/61506-the-rock-fait-passer-pat-mcafee-a-travers-dune-table-avant-survivor-series": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/newz/61515-chad-gable-veut-recuperer-son-titre-intercontinental": "2026-11-21",
-  "a:https://www.catch-newz.com/wwe/newz/61507-le-dernier-membre-de-team-usa-sera-annonce-a-wwe-raw-le-23-novembre": "2026-11-21",
-  "a:https://www.catch-newz.com/international/resultats/61513-resultats-de-cmll-viernes-espectacular-du-20-novembre-2026": "2026-11-21",
-  "c:ROH:2026-12-04:g9h3vm": "2026-11-21",
-  "a:https://www.catch-newz.com/international/newz/61514-carte-de-cmll-sabado-de-coliseo-du-21-novembre-2026": "2026-11-21",
-  "fr:2026-11-21": "2026-11-21",
   "a:https://www.catch-newz.com/wwe/newz/61524-la-wwe-trouve-un-nouveau-roster-pour-kiana-james": "2026-11-22",
   "a:https://www.catch-newz.com/aew/newz/61523-aew-collision-daniel-garcia-blesse-pendant-le-continental-classic": "2026-11-22",
   "a:https://www.catch-newz.com/wwe/resultats/61505-resultats-et-streaming-aaa-lucha-libre-21-novembre-2026": "2026-11-22",
@@ -399,7 +378,20 @@
   "c:AEW:2026-12-19:12zemod": "2026-12-05",
   "c:AEW:2026-12-19:f1b8hj": "2026-12-05",
   "c:AEW:2026-12-19:3kmh6s": "2026-12-05",
-  "fr:2026-12-05": "2026-12-05"
+  "fr:2026-12-05": "2026-12-05",
+  "a:https://www.catch-newz.com/wwe/newz/61882-pour-matt-riddle-la-wwe-est-responsable-a-100-du-deces-de-bronson-reed": "2026-12-06",
+  "a:https://www.catch-newz.com/wwe/newz/61878-candice-lerae-confirme-son-nouveau-role-de-productrice-a-la-wwe": "2026-12-06"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 2 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "2 nouvelles infos"
+   }
+  ]
+ }
 }
