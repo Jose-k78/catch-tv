@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -921,6 +921,11 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_All_Elite_Wrestling",
    "defs": [
     {
+     "d": "2026-12-05",
+     "ev": "Collision",
+     "vs": "AZM"
+    },
+    {
      "d": "2026-12-02",
      "ev": "Dynamite",
      "vs": "Marina Shafir"
@@ -931,7 +936,7 @@
      "vs": "Marina Shafir"
     }
    ],
-   "def": 2
+   "def": 3
   },
   {
    "id": "aew-intl",
@@ -1699,15 +1704,33 @@
    "k": "CMLL",
    "show": "",
    "n": "Mexican National Light Heavyweight Championship",
-   "c": "Esfinge",
+   "c": "Vegas Depredador",
    "who": [
-    "Esfinge"
+    "Vegas Depredador"
    ],
-   "since": "2023-05-25",
-   "ev": "",
-   "hist": [],
-   "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL"
+   "since": "2026-09-25",
+   "ev": "Viernes Espectacular",
+   "hist": [
+    {
+     "c": "Esfinge",
+     "who": [
+      "Esfinge"
+     ],
+     "d": "2023-05-25",
+     "ev": "",
+     "j": 1219
+    }
+   ],
+   "src": "Luchawiki",
+   "u": "https://www.luchawiki.org/index.php/MEX_LH",
+   "defs": [
+    {
+     "d": "2026-12-04",
+     "ev": "Viernes Espectacular",
+     "vs": "Rugido"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "mex-middle",
