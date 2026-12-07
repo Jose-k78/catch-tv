@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "raven-sandman-1996",
+   "d": "2026-12-07",
+   "type": "Rivalité",
+   "t": "Raven contre The Sandman : la guerre la plus sombre de l'ECW",
+   "k": "ECW",
+   "years": "1996-1997",
+   "hook": "Une ceinture, une ex-femme et un petit garçon passés dans le camp de l'ennemi : à l'ECW, Raven a fait de la vie de The Sandman un cauchemar.",
+   "txt": [
+    "Fin 1995, The Sandman est la figure du public de l'ECW : bière à la main, cigarette aux lèvres et canne de kendo sur l'épaule. Le 9 décembre 1995, il reprend le titre de champion du monde de l'ECW à Mikey Whipwreck. Face à lui se dresse Raven, gourou ténébreux entouré de sa « Nest », qui lui prend la ceinture à l'ECW Arena de Philadelphie le 27 janvier 1996 et le bat encore lors de plusieurs revanches au printemps.",
+    "Battre Sandman sur le ring ne suffit pas à Raven : il veut briser l'homme. Au milieu de l'année 1996, il fait entrer dans son clan Lori, l'ex-femme de Sandman. Puis il révèle que Tyler, le jeune fils de Sandman, a lui aussi rejoint la Nest. L'enfant imite les gestes de Raven et tourne le dos à son père : une histoire de famille rare et dérangeante pour l'époque.",
+    "Le 5 octobre 1996, Sandman bat Stevie Richards et redevient champion, mais Lori gâche aussitôt la fête en annonçant qu'elle a passé des vacances en Europe avec Raven. Trois semaines plus tard, le 26 octobre, Tyler fait mine de revenir vers son père : c'est un piège, la Nest se jette sur Sandman et l'attache à une croix. Cette mise en scène choque les fans et sera longtemps citée comme l'un des moments où l'ECW est allée trop loin.",
+    "Sandman tient bon un temps : il conserve son titre contre Raven à November to Remember le 16 novembre 1996, puis dans un dog collar match le 23 novembre à Revere. Mais le 7 décembre 1996, à l'ECW Arena, lors du show Holiday Hell, Raven reprend la ceinture dans un match avec des cordes en barbelés, le point culminant de leur guerre.",
+    "La famille de Sandman se reforme enfin à Cyberslam 1997 : Lori prend ses distances avec Raven, qui la met au tapis d'un DDT, et c'est Tyler qui conduit Tommy Dreamer jusqu'au ring pour chasser la Nest avant de retomber dans les bras de son père. Peu après, Raven perd son titre face à Terry Funk et quitte l'ECW pour la WCW, laissant derrière lui une rivalité restée culte."
+   ],
+   "key": "Le 7 décembre 1996 à Philadelphie, Raven redevient champion de l'ECW en battant The Sandman dans un match aux cordes en barbelés.",
+   "v": [],
+   "q": [
+    "Raven vs Sandman barbed wire ECW Holiday Hell 1996",
+    "Raven Sandman ECW feud Tyler"
+   ],
+   "src": [
+    {
+     "n": "Wrestling Recaps – Reliving A Feud : Raven vs The Sandman",
+     "u": "https://wrestlingrecaps.com/2017/04/06/reliving-a-feud-36-raven-vs-the-sandman-in-ecw-96-97"
+    },
+    {
+     "n": "F4W Online – Daily pro wrestling history (12/07)",
+     "u": "https://www.f4wonline.com/other-wrestling/daily-pro-wrestling-history-1207-williams-gordy-win-all-japan-tag-team-titles-203121"
+    },
+    {
+     "n": "Cultaholic – When ECW Went Too Far",
+     "u": "https://cultaholic.com/posts/when-ecw-went-too-far-the-sandmans-crucifixion-at-high-incident"
+    }
+   ]
+  },
   {
    "id": "trish-lita-raw-2004",
    "d": "2026-12-06",
