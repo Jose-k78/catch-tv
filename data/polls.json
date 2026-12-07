@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "id": "p-20261207-dream-kobashi-gunther",
+   "d": "2026-12-07",
+   "type": "match",
+   "k": "",
+   "q": "Dream match : Kenta Kobashi contre Gunther, qui gagne ?",
+   "opts": [
+    "Kenta Kobashi",
+    "Gunther"
+   ],
+   "other": false,
+   "end": "2026-12-10"
+  },
+  {
+   "id": "p-20261207-ciampa",
+   "d": "2026-12-07",
+   "type": "",
+   "k": "AEW",
+   "q": "Tommaso Ciampa s'éloigne de l'AEW pour une durée indéterminée : quand va-t-il revenir ?",
+   "opts": [
+    "Avant la fin de l'hiver",
+    "Au printemps 2027",
+    "Pas avant l'été 2027"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261207-ecw-rivalite",
+   "d": "2026-12-07",
+   "type": "",
+   "k": "",
+   "q": "Quelle est la plus grande rivalité de l'histoire de l'ECW ?",
+   "opts": [
+    "Raven contre The Sandman",
+    "Raven contre Tommy Dreamer",
+    "Taz contre Sabu"
+   ],
+   "other": true,
+   "end": ""
+  },
   {
    "id": "p-20261206-zayn-owens",
    "d": "2026-12-06",
@@ -405,46 +446,6 @@
    ],
    "other": false,
    "end": "2026-11-28"
-  },
-  {
-   "id": "p-20261126-dream-bull-rhea",
-   "d": "2026-11-26",
-   "type": "match",
-   "k": "",
-   "q": "Dream match : Bull Nakano contre Rhea Ripley, qui gagne ?",
-   "opts": [
-    "Bull Nakano",
-    "Rhea Ripley"
-   ],
-   "other": false,
-   "end": "2026-11-29"
-  },
-  {
-   "id": "p-20261125-cc-vainqueur",
-   "d": "2026-11-25",
-   "type": "",
-   "k": "AEW",
-   "q": "Continental Classic 2026 : qui va remporter le tournoi ?",
-   "opts": [
-    "Jon Moxley",
-    "Adam Page",
-    "Bandido"
-   ],
-   "other": true,
-   "end": "2026-12-19"
-  },
-  {
-   "id": "p-20261125-bret-shawn",
-   "d": "2026-11-25",
-   "type": "",
-   "k": "WWE",
-   "q": "Bret Hart ou Shawn Michaels : qui était le meilleur catcheur ?",
-   "opts": [
-    "Bret Hart",
-    "Shawn Michaels"
-   ],
-   "other": false,
-   "end": ""
   },
   {
    "id": "p-20261120-babies",
