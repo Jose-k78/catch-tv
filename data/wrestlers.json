@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2412,6 +2412,35 @@
    "txt": "Ancien lutteur amateur de haut niveau devenu catcheur à la WWE, d'abord en équipe (American Alpha, Alpha Academy) puis à la tête d'American Made ; il défie Ethan Page pour le titre Intercontinental à Wrestlepalooza 2026.",
    "debut": "2014-09-05",
    "teams": "American Alpha (avec Jason Jordan), Alpha Academy, American Made"
+  },
+  "Gunther": {
+   "k": "WWE",
+   "sh": [
+    "SmackDown"
+   ],
+   "a": "WALTER",
+   "al": "heel",
+   "alD": "2007-04-08",
+   "nick": "The Ring General, Career Killer",
+   "from": "Vienne (Autriche)",
+   "ht": "1,93 m",
+   "wt": "113 kg",
+   "fin": "Symphonie des Schmerzes (folding powerbomb), The Soldier's Rest / Gojira Clutch (rear naked choke)",
+   "teams": "Imperium"
+  },
+  "Tiffany Stratton": {
+   "k": "WWE",
+   "sh": [
+    "SmackDown"
+   ],
+   "al": "heel",
+   "alD": "2026-11-07",
+   "nick": "The Center of the Universe, Daddy's Little Rich Girl, The Buff Barbie Doll",
+   "from": "Prior Lake (Minnesota)",
+   "ht": "1,70 m",
+   "wt": "65 kg",
+   "fin": "Prettiest Moonsault Ever (double jump moonsault)",
+   "teams": "Avec Nia Jax (2024)"
   }
  }
 }
