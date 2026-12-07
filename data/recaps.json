@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": {
   "WWE|Raw|2026-10-26": {
    "txt": "Depuis le Save Mart Center de Fresno. Becky Lynch et Stephanie Vaquer se disputent la place d’aspirante n°1 au titre mondial féminin. Bayley et Lyra Valkyria règlent leurs comptes dans un match sans disqualification, IYO SKY affronte la championne intercontinentale Raquel Rodriguez sans titre en jeu (avec une chance au titre en vue), et Chad Gable et Dragon Lee font équipe contre Big Cass et Ethan Page.",
@@ -30,11 +30,6 @@
    "txt": "Au LJVM Coliseum de Winston-Salem. Deuxième manche de la série au meilleur des cinq entre FTR et les Motor City Machine Guns. Aussi au programme : Swerve Strickland contre Myron Reed, Jay White contre Kyle O’Reilly, Divine Dominion contre Wrathlander et les Death Riders face à STP.",
    "s": "Fightful",
    "u": "https://www.fightful.com/wrestling/aew-collision-results-10-24-2026-mcmg-vs-ftr-divine-dominion-vs-wrathlander-jay-white-speak-swerve-strickalnd-more/"
-  },
-  "TNA|Impact|2026-10-22": {
-   "txt": "Jason Hotch défend le titre International contre Mustafa Ali dans un match au meilleur des trois tombés. Avery Styles fait ses débuts à Impact face à Joe Alonzo, quatre lutteurs se battent pour une chance au titre X-Division, et Daria Rae, de retour de suspension, ouvre l’émission. L’épisode prépare Destination X.",
-   "s": "Khel Now",
-   "u": "https://khelnow.com/pro-wrestling/tna-impact-preview-october-22-202610"
   },
   "AAA|PLE|2026-10-24": {
    "txt": "Au Gimnasio Olímpico Juan de la Barrera, à Mexico, et diffusé sur plusieurs semaines dans Lucha Libre AAA. Au programme notamment El Grande Americano face à Dominik Mysterio et un match pour le titre Mega de la AAA. La présidente Marisela Peña fait son entrée au Hall of Fame.",
@@ -230,6 +225,11 @@
    "txt": "Wrestlepalooza fait étape à la RAC Arena de Perth, en Australie. Pour l'instant, un seul match est officiel : Ethan Page met en jeu le titre Intercontinental face à Chad Gable. Le main event reste à annoncer et la carte doit se remplir pendant Raw et SmackDown cette semaine.",
    "s": "The SmackDown Hotel",
    "u": "https://www.thesmackdownhotel.com/events-results/ppv-special/wwe-wrestlepalooza-2026"
+  },
+  "WWE|NXT|2026-12-08": {
+   "txt": "Dernier NXT avant TLC, en direct du WWE Performance Center d'Orlando. DarkState et BirthRight s'affrontent pour devenir aspirants aux titres AAA par équipe de trois, détenus par Los Perros del Mal, avec un match à la clé à TLC. Dans le cadre du John Cena Classic, Kendal Grey et Wren Sinclair font équipe contre les championnes Kelani Jordan et Izzi Dame, avant leurs matchs pour les titres à TLC, et Tony D'Angelo et Myles Borne doivent régler leurs comptes.",
+   "s": "Khel Now",
+   "u": "https://khelnow.com/wwe/wwe-nxt-next-week-december-8-202612"
   }
  }
 }
