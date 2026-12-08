@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T23:42:43.069Z",
+ "at": "2026-12-08T10:38:51.318Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61582-wwe-raw-ethan-page-reussit-sa-premiere-defense-de-titre-en-battant-rey-fenix": "2026-11-24",
@@ -398,18 +398,19 @@
   "a:https://www.catch-newz.com/international/newz/61920-carte-de-cmll-lunes-clasico-du-7-decembre-2026": "2026-12-08",
   "a:https://www.catch-arena.com/rey-mysterio-devrait-affronter-dominik-pour-son-dernier-match-wwe-en-2027/": "2026-12-08",
   "a:https://www.catch-arena.com/aew-dynamite-a-laredo-depasse-les-4-heures-un-record-historique-pour-la-federation/": "2026-12-08",
-  "a:https://www.catch-arena.com/la-knight-critique-wwe-unreal-et-son-impact-sur-les-storylines-actuelles/": "2026-12-08"
+  "a:https://www.catch-arena.com/la-knight-critique-wwe-unreal-et-son-impact-sur-les-storylines-actuelles/": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61933-la-wwe-en-australie-pour-wrestlepalooza-raw-et-smackdown-un-horaire-chamboule": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61936-royce-keys-a-vole-le-championnat-world-heavyweight-a-wwe-raw": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61935-seth-rollins-sajoute-a-la-carte-de-wwe-wrestlepalooza": "2026-12-08",
+  "a:https://www.voxcatch.fr/2026/12/08/resultats-wwe-raw-7-decembre-2026/": "2026-12-08",
+  "a:https://www.catch-arena.com/gunther-evoque-la-possibilite-de-mettre-un-terme-aux-carrieres-de-the-rock-et-rey-mysterio/": "2026-12-08",
+  "a:https://www.catch-arena.com/cruz-montana-se-confie-avant-son-match-a-madison-square-garden-avec-la-946/": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/resultats/61930-wwe-raw-7-decembre-2026": "2026-12-08",
+  "ple:NJPW:2026-12-08": "2026-12-08",
+  "poll:p-20261208-rey-dominik": "2026-12-08",
+  "poll:p-20261208-paul-wight": "2026-12-08",
+  "poll:p-20261208-babies": "2026-12-08",
+  "story:tanahashi-ace": "2026-12-08"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 13 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "13 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
