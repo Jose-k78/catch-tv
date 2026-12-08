@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "tanahashi-ace",
+   "d": "2026-12-08",
+   "type": "Grande histoire",
+   "t": "Hiroshi Tanahashi, l'« Ace » qui a sauvé la New Japan",
+   "k": "NJPW",
+   "years": "1999-2026",
+   "hook": "Au milieu des années 2000, la NJPW se vide et perd ses fans ; un catcheur blond, souriant et infatigable va la remettre debout presque à lui seul.",
+   "txt": [
+    "Hiroshi Tanahashi débute à la New Japan Pro-Wrestling en octobre 1999. À l'époque, la fédération traverse une période difficile : départs de vedettes, mélange maladroit avec les arts martiaux mixtes, salles de moins en moins pleines. Le jeune Tanahashi, avec ses cheveux longs, son style flamboyant et ses airs de rock star, tranche avec l'image très dure du « strong style » d'alors.",
+    "En juillet 2006, alors que Brock Lesnar ne vient pas défendre son titre, la NJPW organise un tournoi pour couronner un nouveau champion poids lourd IWGP. Tanahashi l'emporte en finale contre Giant Bernard : c'est son premier titre mondial. Il remporte aussi le G1 Climax en 2007. Peu à peu, il se fait appeler « l'Ace », celui sur qui la compagnie repose.",
+    "Ses matchs, souvent longs et dramatiques, et sa High Fly Flow du haut de la troisième corde attirent un nouveau public, plus jeune et plus féminin. Quand Bushiroad rachète la NJPW au début de 2012, Tanahashi est la vitrine de la fédération. En février 2012, le jeune Kazuchika Okada, tout juste rentré des États-Unis, le bat pourtant par surprise pour le titre : c'est le début de leur grande rivalité, qui remplira le Tokyo Dome.",
+    "Tanahashi détient le record de règnes comme champion poids lourd IWGP et gagne encore le G1 Climax en 2015 et en 2018. Ses duels contre Okada, Shinsuke Nakamura, Kenny Omega ou Kota Ibushi marquent la décennie 2010, celle où la NJPW redevient la deuxième grande fédération du monde.",
+    "En décembre 2023, il devient président de la NJPW tout en continuant à catcher. Il annonce ensuite sa retraite sur le ring. Le 4 janvier 2026, à Wrestle Kingdom 20 au Tokyo Dome, il livre son dernier match face à son grand rival Kazuchika Okada, qui l'emporte. Le Tokyo Dome salue une dernière fois celui qui avait remis la New Japan sur pied."
+   ],
+   "key": "En 2012, la défaite surprise de Tanahashi contre le jeune Okada lance la rivalité qui a porté la renaissance de la NJPW.",
+   "v": [],
+   "q": [
+    "Hiroshi Tanahashi vs Kazuchika Okada NJPW full match",
+    "Hiroshi Tanahashi retirement Wrestle Kingdom 20"
+   ],
+   "src": [
+    {
+     "n": "Wikipédia — Hiroshi Tanahashi",
+     "u": "https://en.wikipedia.org/wiki/Hiroshi_Tanahashi"
+    },
+    {
+     "n": "Wikipédia — Wrestle Kingdom 20",
+     "u": "https://en.wikipedia.org/wiki/Wrestle_Kingdom_20"
+    },
+    {
+     "n": "POST Wrestling",
+     "u": "https://www.postwrestling.com/?p=127733"
+    }
+   ]
+  },
   {
    "id": "raven-sandman-1996",
    "d": "2026-12-07",
