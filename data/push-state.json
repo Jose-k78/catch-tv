@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T10:38:51.318Z",
+ "at": "2026-12-08T22:16:56.940Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61582-wwe-raw-ethan-page-reussit-sa-premiere-defense-de-titre-en-battant-rey-fenix": "2026-11-24",
@@ -410,7 +410,30 @@
   "poll:p-20261208-rey-dominik": "2026-12-08",
   "poll:p-20261208-paul-wight": "2026-12-08",
   "poll:p-20261208-babies": "2026-12-08",
-  "story:tanahashi-ace": "2026-12-08"
+  "story:tanahashi-ace": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61946-la-mort-de-bronson-reed-est-dorigine-accidentelle": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61943-al-snow-signe-un-contrat-de-legende-avec-la-wwe": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61942-la-wwe-va-organiser-plus-de-live-events-en-2027": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61941-la-wwe-confirme-le-nouveau-performance-center": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61940-deux-matchs-de-championnats-vont-ouvrir-wrestlepalooza-2026": "2026-12-08",
+  "a:https://www.catch-newz.com/wwe/newz/61939-la-floride-signe-un-nouveau-partenariat-pour-wrestlemania-et-royal-rumble": "2026-12-08",
+  "a:https://www.catch-newz.com/international/newz/61923-carte-du-jour-14-de-la-njpw-world-tag-league-2026": "2026-12-08",
+  "a:https://www.catch-newz.com/international/newz/61938-une-blessure-a-la-njpw": "2026-12-08",
+  "a:https://www.catch-arena.com/wwe-officialise-un-nouveau-performance-center-a-orlando-et-lavenir-de-nxt/": "2026-12-08",
+  "a:https://www.catch-arena.com/gunther-annonce-quil-pourrait-disparaitre-discretement-a-sa-retraite-wwe/": "2026-12-08",
+  "a:https://www.catch-newz.com/international/resultats/61947-resultats-de-cmll-lunes-clasico-du-7-decembre-2026": "2026-12-08",
+  "fr:2026-12-08": "2026-12-08"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 11 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "11 nouvelles infos"
+   }
+  ]
+ }
 }
