@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2441,6 +2441,41 @@
    "wt": "65 kg",
    "fin": "Prettiest Moonsault Ever (double jump moonsault)",
    "teams": "Avec Nia Jax (2024)"
+  },
+  "Akira Hokuto": {
+   "k": "All Japan Women / WCW / CMLL",
+   "era": "1985-2002",
+   "a": [
+    "Hisako Uno",
+    "Reina Jubuki"
+   ],
+   "txt": "Surnommée la « Dangerous Queen », pilier du catch féminin japonais des années 90 à la AJW ; son match contre Shinobu Kandori en 1993 reste l'un des plus célèbres de l'histoire du joshi.",
+   "ht": "1,68 m",
+   "debut": "1985-05-28",
+   "fin": "Northern Lights Bomb, Dangerous Queen Bomb, Bridging Northern Lights Suplex",
+   "ref": [
+    {
+     "t": "Akira Hokuto contre Shinobu Kandori",
+     "ev": "AJW, 2 avril 1993"
+    },
+    {
+     "t": "Akira Hokuto contre Manami Toyota",
+     "ev": "AJW, 1993"
+    },
+    {
+     "t": "Akira Hokuto contre Aja Kong",
+     "ev": "AJW, 20 novembre 1994"
+    },
+    {
+     "t": "Akira Hokuto contre Madusa",
+     "ev": "WCW, 29 décembre 1996"
+    },
+    {
+     "t": "Akira Hokuto et Meiko Satomura contre Chigusa Nagayo et Ayako Hamada",
+     "ev": "Match d'adieu, 7 avril 2002"
+    }
+   ],
+   "disc": true
   }
  }
 }
