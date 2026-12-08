@@ -1,90 +1,7 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "AEW|Collision|2026-11-07": {
-   "res": [
-    "Chris Jericho a battu Blake Christian.",
-    "FTR (Dax Harwood et Cash Wheeler) ont battu The Motor City Machine Guns (Chris Sabin et Alex Shelley) dans un match de leur série au meilleur des cinq.",
-    "Nick Wayne a battu Marcus Mathers.",
-    "The Death Riders (Jon Moxley, Gabe Kidd et Daniel Garcia) ont battu Shane Taylor Promotions (Shane Taylor, Shawn Dean et Carlie Bravo).",
-    "Persephone a battu Mina Shirakawa.",
-    "Tommaso Ciampa a battu Andrade El Idolo et remporte le titre National de la AEW."
-   ],
-   "seg": [
-    {
-     "k": "Promo",
-     "t": "Nick Wayne affirme qu’il va prendre le contrôle de la croisière de Jericho après l’avoir battu deux fois."
-    },
-    {
-     "k": "Promo",
-     "t": "The New Level (Kofi Kingston et Creed) avec Lexy annoncent que le problème de Bandido est désormais le leur et visent les titres trios la semaine prochaine."
-    },
-    {
-     "k": "Promo",
-     "t": "Après sa victoire, Nick Wayne se proclame capitaine du bateau et nargue le public."
-    },
-    {
-     "k": "Promo",
-     "t": "Jon Moxley prévient que Jay White et The Cut devront mériter leur victoire face aux Death Riders."
-    },
-    {
-     "k": "Promo",
-     "t": "Mercedes Moné demande où est Marina, l’accuse d’avoir quitté le navire et promet de l’humilier à Full Gear."
-    },
-    {
-     "k": "Attaque",
-     "t": "The Cut (Jay White, Mercedes Moné et leurs alliés) attaquent les Death Riders : Moné piétine Moxley et White place un Blade Runner."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après son match, Persephone s’acharne sur Mina Shirakawa, mais Queen Aminata accourt pour l’en empêcher."
-    },
-    {
-     "k": "Backstage",
-     "t": "Juice Robinson est transporté à l’hôpital ; Jay White accuse les Death Riders et promet de se venger."
-    },
-    {
-     "k": "Promo",
-     "t": "Davis et Doyle promettent de ramener les titres par équipe à la Don Callis Family."
-    },
-    {
-     "k": "Célébration",
-     "t": "Tommaso Ciampa fête son nouveau titre avec sa fille dans le public, tandis que Speedball vient voir Andrade."
-    }
-   ],
-   "s": "PWTorch",
-   "u": "https://www.pwtorch.com/site/2026/11/07/aew-collision-results-11-7-andrade-vs-ciampa-for-the-national-title-persephone-vs-mina-shirakawa-ftr-vs-mcmg-death-riders-jericho-and-nick-wayne-in-action/"
-  },
-  "WWE|PLE|2026-11-07": {
-   "res": [
-    "Cody Rhodes a battu Randy Orton dans un Last Man Standing match.",
-    "Penta et Je’Von Evans ont battu Bron Breakker et Austin Theory et remportent le titre mondial par équipe.",
-    "Chelsea Green a battu Liv Morgan dans un match champion contre championne et remporte le titre Crown Jewel féminin.",
-    "Tiffany Stratton a battu Chelsea Green en encaissant sa mallette Money in the Bank et remporte le titre féminin de la WWE.",
-    "Roman Reigns a battu Sami Zayn dans un match champion contre champion et remporte le titre Crown Jewel masculin."
-   ],
-   "seg": [
-    {
-     "k": "Attaque",
-     "t": "Pendant le match par équipe, Maxxine Dupri aide Theory et Bronson Reed attaque Evans et Penta, avant qu’Oba Femi ne surgisse et projette Reed de la scène à travers une table."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après la victoire de Chelsea Green, Liv Morgan l’attaque."
-    },
-    {
-     "k": "Trahison",
-     "t": "Tiffany Stratton frappe Chelsea Green avec la mallette Money in the Bank et encaisse aussitôt son contrat."
-    },
-    {
-     "k": "Célébration",
-     "t": "Après leur match, Roman Reigns et Sami Zayn se prennent dans les bras."
-    }
-   ],
-   "s": "WWE.com",
-   "u": "https://www.wwe.com/complete-crown-jewel-2026-results"
-  },
   "WWE|Raw|2026-11-09": {
    "res": [
     "Oba Femi a battu Bron Breakker par disqualification après l’intervention d’Austin Theory et Logan Paul.",
@@ -1513,6 +1430,50 @@
    ],
    "s": "WWE",
    "u": "https://www.wwe.com/videos/dominik-mysterio-crashes-team-mexico-s-celebration-lucha-libre-aaa-highlights-dec-5-2026"
+  },
+  "WWE|Raw|2026-12-07": {
+   "res": [
+    "Bayley et Stephanie Vaquer ont battu Roxanne Perez et Raquel Rodriguez (Judgment Day).",
+    "Lyra Valkyria a battu Sol Ruca par soumission.",
+    "Dominik Mysterio a battu LA Knight.",
+    "The 946 ont battu Team Mexico (avec Je'Von Evans) dans le match à 5 contre 5."
+   ],
+   "seg": [
+    {
+     "k": "Backstage",
+     "t": "Adam Pearce reproche à The 946 de se croire les patrons de Raw ; Royce Keys répond qu'ils joueront « à sa manière »."
+    },
+    {
+     "k": "Attaque",
+     "t": "The 946 tabassent Seth Rollins sur le ring et Royce Keys proclame qu'ils dirigent Raw. Rollins et un partenaire mystère affronteront deux membres de The 946 à Wrestlepalooza."
+    },
+    {
+     "k": "Promo",
+     "t": "Rey Mysterio parle de sa future retraite mais il est interrompu par The 946 ; Team Mexico vient le soutenir et une bagarre éclate. Adam Pearce annonce un match à 5 contre 5 en fin de soirée."
+    },
+    {
+     "k": "Attaque",
+     "t": "En coulisses, Carmelo Hayes met Dragon Lee hors de combat ; Penta fait appel à Je'Von Evans pour le remplacer."
+    },
+    {
+     "k": "Contrat",
+     "t": "La signature de contrat entre Ethan Page et Chad Gable dégénère : Page insulte la famille de Gable puis l'envoie contre le poteau et pose avec le titre Intercontinental."
+    },
+    {
+     "k": "Backstage",
+     "t": "Dans le parking, Liv Morgan laisse ses clés à Roxanne Perez ; Becky Lynch demande à Perez si le Judgment Day prendrait des coups pour elle comme elle le fait pour eux."
+    },
+    {
+     "k": "Attaque",
+     "t": "JD McDonagh provoque LA Knight en coulisses et intervient dans son match ; Knight le corrige ensuite."
+    },
+    {
+     "k": "Annonce",
+     "t": "Bayley et Stephanie Vaquer s'affronteront la semaine prochaine pour devenir aspirante n°1 au titre mondial féminin ; Liv Morgan, intervenue plusieurs fois, est expulsée du bord du ring."
+    }
+   ],
+   "s": "CBS Sports",
+   "u": "https://www.cbssports.com/wwe/news/wwe-raw-results-live-updates-match-grades-for-december-7/live/"
   }
  }
 }
