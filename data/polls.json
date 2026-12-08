@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
+  {
+   "id": "p-20261208-rey-dominik",
+   "d": "2026-12-08",
+   "type": "",
+   "k": "WWE",
+   "q": "Rey Mysterio devrait affronter Dominik pour son dernier match à la WWE en 2027 : qui doit gagner ?",
+   "opts": [
+    "Rey Mysterio",
+    "Dominik Mysterio"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261208-paul-wight",
+   "d": "2026-12-08",
+   "type": "",
+   "k": "AEW",
+   "q": "Paul Wight pourrait faire son retour à AEW Revolution 2027 : qu'est-ce que tu en penses ?",
+   "opts": [
+    "Bonne idée, j'ai hâte",
+    "Bof, ce n'est pas nécessaire",
+    "Seulement pour un moment, pas un match"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261208-babies",
+   "d": "2026-12-08",
+   "type": "babies",
+   "k": "",
+   "q": "Qui est la meilleure babies entre IYO SKY et Mercedes Moné ?",
+   "opts": [
+    "IYO SKY",
+    "Mercedes Moné"
+   ],
+   "other": false,
+   "end": "2026-12-10"
+  },
   {
    "id": "p-20261207-dream-kobashi-gunther",
    "d": "2026-12-07",
@@ -418,34 +458,6 @@
    ],
    "other": true,
    "end": ""
-  },
-  {
-   "id": "p-20261126-hardys",
-   "d": "2026-11-26",
-   "type": "",
-   "k": "TNA",
-   "q": "Les Hardy Boyz arrivent en fin de contrat avec la TNA : où doivent-ils aller en 2027 ?",
-   "opts": [
-    "Rester à la TNA",
-    "Revenir à la WWE",
-    "Retourner à l'AEW"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261126-keys-rock",
-   "d": "2026-11-26",
-   "type": "",
-   "k": "WWE",
-   "q": "Royce Keys menace The Rock avant les Survivor Series : tu veux voir un match entre eux ?",
-   "opts": [
-    "Oui, tout de suite",
-    "Oui, mais plus tard",
-    "Non"
-   ],
-   "other": false,
-   "end": "2026-11-28"
   },
   {
    "id": "p-20261120-babies",
