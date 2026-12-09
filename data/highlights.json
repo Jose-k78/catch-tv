@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
   "WWE|Raw|2026-11-09": {
@@ -1474,6 +1474,46 @@
    ],
    "s": "CBS Sports",
    "u": "https://www.cbssports.com/wwe/news/wwe-raw-results-live-updates-match-grades-for-december-7/live/"
+  },
+  "WWE|NXT|2026-12-08": {
+   "res": [
+    "Zilla Fatu et Shiloh Hill ont battu Noam Dar et Romeo Moreno (match de présentation du John Cena Classic)",
+    "Tony D'Angelo a battu Myles Borne",
+    "DarkState (Dion Lennox, Osiris Griffin et Cutler James) ont battu BirthRight (Lexis King, Uriah Connors et Channing Lorenzo) et deviennent aspirants n°1 aux titres AAA World Trios",
+    "Kendal Grey et Wren Sinclair ont battu Kelani Jordan et Izzi Dame (match de présentation du John Cena Classic)"
+   ],
+   "seg": [
+    {
+     "k": "Backstage",
+     "t": "Izzi Dame et Niko Vance parlent avec Kelani Jordan, qui affirme qu'elles remplaceront Charlotte Flair et Liv Morgan dans le John Cena Classic."
+    },
+    {
+     "k": "Retour",
+     "t": "Dorian Van Dux annonce à Sean Legacy qu'il a reçu le feu vert pour revenir et qu'il veut s'en prendre à BirthRight."
+    },
+    {
+     "k": "Interview",
+     "t": "Mason Rook assure qu'il deviendra champion de NXT samedi à TLC face à Grayson Waller."
+    },
+    {
+     "k": "Promo",
+     "t": "EK Prosper promet de remporter un titre en 2027 ; Jackson Drake l'interrompt pour se moquer de lui."
+    },
+    {
+     "k": "Attaque",
+     "t": "Tristan Angels nargue Prosper, qui l'attaque ; Zilla Fatu surgit ensuite, place un Samoan Drop sur Jackson Drake et brandit le titre North American avant leur match à TLC."
+    },
+    {
+     "k": "Backstage",
+     "t": "Grayson Waller jure qu'il n'est pas un champion de transition et promet de faire abandonner Mason Rook."
+    },
+    {
+     "k": "Attaque",
+     "t": "Pendant le dernier match, Kali Armstrong et Lizzy Rain se battent au bord du ring, puis Zaria les envoie toutes à travers une table d'un spear, avant leur élimination à 5 de TLC."
+    }
+   ],
+   "s": "Wrestling Inc.",
+   "u": "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results/"
   }
  }
 }
