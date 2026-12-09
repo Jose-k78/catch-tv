@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T07:02:00.741Z",
+ "at": "2026-12-09T22:15:44.505Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/international/newz/61605-carte-de-iwrg-cmll-llb-lucha-revolucion-2-0": "2026-11-25",
@@ -412,7 +412,44 @@
   "poll:p-20261209-gunther-retraite": "2026-12-09",
   "poll:p-20261209-asuka": "2026-12-09",
   "poll:p-20261209-rusev-retour": "2026-12-09",
-  "story:jericho-undisputed-2001": "2026-12-09"
+  "story:jericho-undisputed-2001": "2026-12-09",
+  "a:https://www.catch-newz.com/international/newz/61961-les-hardy-boyz-vont-rester-a-la-tna-en-2027": "2026-12-09",
+  "a:https://www.catch-newz.com/wwe/newz/61960-la-wwe-rend-hommage-a-bronson-reed-en-live-event-en-australie": "2026-12-09",
+  "a:https://www.catch-newz.com/international/newz/61964-preview-tna-impact-10-decembre-2026": "2026-12-09",
+  "a:https://www.catch-newz.com/wwe/resultats/61963-wwe-live-event-a-melbourne-australie-9-decembre-2026": "2026-12-09",
+  "a:https://www.catch-newz.com/aew/newz/61962-snoop-dogg-ne-sera-pas-a-aew-revolution-2027": "2026-12-09",
+  "a:https://www.catch-newz.com/culture/cineserie/61950-les-premieres-images-du-film-dynamite-kid": "2026-12-09",
+  "a:https://www.catch-newz.com/wwe/newz/61934-preview-wwe-smackdown-11-decembre-2026": "2026-12-09",
+  "a:https://www.catch-newz.com/wwe/newz/61952-john-cena-il-ny-a-pas-de-meilleur-moment-pour-etre-catcheur": "2026-12-09",
+  "a:https://www.catch-newz.com/international/resultats/61965-resultats-du-jour-2-de-marigold-true-victory-2026-mayu-iwatani-triumphant-return-celebration": "2026-12-09",
+  "a:https://www.voxcatch.fr/2026/12/09/resultats-wwe-nxt-8-decembre-2026/": "2026-12-09",
+  "a:https://www.catch-arena.com/liv-morgan-star-de-la-wwe-rejoint-le-casting-du-film-hooters/": "2026-12-09",
+  "a:https://www.catch-arena.com/wwe-retire-oba-femi-du-nouveau-spot-promotionnel-john-cena-classic/": "2026-12-09",
+  "a:https://www.catch-arena.com/aew-dynamite-du-25-novembre-en-baisse-a-619-000-telespectateurs-malgre-une-croissance-annuelle/": "2026-12-09",
+  "a:https://www.catch-arena.com/darkstate-decroche-un-match-pour-le-titre-aaa-trios-a-nxt-tlc/": "2026-12-09",
+  "a:https://www.catch-arena.com/aew-dynamite-rend-hommage-a-jim-ross-avec-sting-et-mick-foley-en-oklahoma/": "2026-12-09",
+  "a:https://www.catch-newz.com/international/resultats/61966-resultats-de-cmll-martes-de-glamour-du-8-decembre-2026": "2026-12-09",
+  "ple:NJPW:2026-12-09": "2026-12-09",
+  "fr:2026-12-09": "2026-12-09"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 16 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "16 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "⏳ World Tag League (NJPW) aujourd’hui",
+    "body": "Bon show !",
+    "url": "#/ev/NJPW/PLE/2026-12-09",
+    "tag": "ple",
+    "short": "⏳ World Tag League (NJPW) aujourd’hui"
+   }
+  ]
+ }
 }
