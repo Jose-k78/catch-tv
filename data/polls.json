@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
+  {
+   "id": "p-20261209-gunther-retraite",
+   "d": "2026-12-09",
+   "type": "",
+   "k": "WWE",
+   "q": "Gunther dit qu'il pourrait mettre fin à la carrière de The Rock ou de Rey Mysterio : lequel doit-il affronter ?",
+   "opts": [
+    "The Rock",
+    "Rey Mysterio"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261209-asuka",
+   "d": "2026-12-09",
+   "type": "",
+   "k": "WWE",
+   "q": "Asuka assure qu'elle est encore loin de la retraite : qu'est-ce qu'il lui reste à accomplir ?",
+   "opts": [
+    "Un dernier règne de championne du monde",
+    "Un grand match à WrestleMania",
+    "Former les jeunes catcheuses"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261209-rusev-retour",
+   "d": "2026-12-09",
+   "type": "",
+   "k": "WWE",
+   "q": "Rusev est revenu sur les rings lors d'un live event NXT : quelle suite pour lui ?",
+   "opts": [
+    "Une rivalité pour un titre à NXT",
+    "Un retour à Raw ou SmackDown",
+    "Rester une attraction des live events"
+   ],
+   "other": true,
+   "end": ""
+  },
   {
    "id": "p-20261208-rey-dominik",
    "d": "2026-12-08",
@@ -417,47 +458,6 @@
    ],
    "other": false,
    "end": "2026-11-28"
-  },
-  {
-   "id": "p-20261127-usa-mexique",
-   "d": "2026-11-27",
-   "type": "",
-   "k": "WWE",
-   "q": "Survivor Series : Team USA ou Team Mexico, quelle équipe l'emporte ?",
-   "opts": [
-    "Team USA",
-    "Team Mexico"
-   ],
-   "other": false,
-   "end": "2026-11-28"
-  },
-  {
-   "id": "p-20261127-meilleur-ss",
-   "d": "2026-11-27",
-   "type": "",
-   "k": "WWE",
-   "q": "Quelle est la plus grande soirée de l'histoire des Survivor Series ?",
-   "opts": [
-    "1991 : l'Undertaker bat Hulk Hogan",
-    "1997 : le Montreal Screwjob",
-    "2011 : le retour de The Rock"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261126-logan-paul",
-   "d": "2026-11-26",
-   "type": "",
-   "k": "WWE",
-   "q": "Le retour de Logan Paul à la WWE est annoncé pour décembre : face à qui doit-il revenir ?",
-   "opts": [
-    "Cody Rhodes",
-    "Jey Uso",
-    "Randy Orton"
-   ],
-   "other": true,
-   "end": ""
   },
   {
    "id": "p-20261120-babies",
