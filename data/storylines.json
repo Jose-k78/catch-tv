@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "jericho-undisputed-2001",
+   "d": "2026-12-09",
+   "type": "Fait marquant",
+   "t": "Vengeance 2001 : Chris Jericho, premier champion incontesté de l'histoire",
+   "k": "WWE",
+   "years": "2001-2002",
+   "hook": "Le 9 décembre 2001 à San Diego, un seul homme bat The Rock puis Stone Cold Steve Austin le même soir et réunit pour la première fois les deux plus grands titres du monde.",
+   "txt": [
+    "Fin 2001, la WWF a racheté la WCW et l'« Invasion » vient de se terminer aux Survivor Series de novembre. Il reste pourtant deux champions du monde : le titre de la WWF, détenu par Stone Cold Steve Austin, et l'ancien titre mondial de la WCW, détenu par The Rock. Vince McMahon annonce qu'ils seront réunis en une seule ceinture lors d'un nouveau pay-per-view, Vengeance, le 9 décembre 2001 à San Diego.",
+    "La formule est simple : quatre hommes, trois matchs. Chris Jericho affronte The Rock pour le titre de la WCW, Austin défend le titre de la WWF contre Kurt Angle, et les deux vainqueurs se retrouvent en fin de soirée pour un seul et unique champion. Jericho, souvent présenté comme celui qui « n'arrive jamais à gagner les grands matchs », part loin derrière les deux superstars.",
+    "Contre The Rock, le match bascule quand Vince McMahon s'approche du ring. The Rock s'occupe du patron et lui offre même un People's Elbow, mais Jericho en profite : coup bas, Rock Bottom de son adversaire retourné contre lui, et le tombé. De son côté, Austin conserve son titre face à Angle grâce à un Stunner, après un match intense rempli de suplexes.",
+    "La finale est un chaos total. Austin attaque Jericho, épuisé, avant même la cloche ; Angle revient avec une chaise ; The Rock fait payer Jericho avec un Rock Bottom ; Vince envoie un arbitre complice, Ric Flair le met dehors avant d'être attaqué par McMahon. Austin croit gagner quand Jericho abandonne dans sa propre prise, les Walls of Jericho, mais aucun arbitre ne le voit. Booker T frappe alors Austin avec la ceinture, et Jericho fait le tombé : il est le premier champion incontesté.",
+    "Jericho garde les deux ceintures pendant plus de trois mois, en battant notamment The Rock et Austin, avant de les perdre face à Triple H à WrestleMania X8 en mars 2002. Ce soir de San Diego reste son plus grand exploit et un moment unique de l'histoire du catch : jamais auparavant les titres de la WWF et de la WCW n'avaient appartenu au même homme."
+   ],
+   "key": "Booker T frappe Austin avec la ceinture et Jericho, qui venait de battre The Rock, fait le tombé pour devenir le premier champion incontesté.",
+   "v": [],
+   "q": [
+    "Chris Jericho vs Stone Cold Vengeance 2001",
+    "Chris Jericho vs The Rock Vengeance 2001"
+   ],
+   "src": [
+    {
+     "n": "PWInsider – This Day in History",
+     "u": "https://www.pwinsider.com/article/64055/129-this-day-in-history-y2j-becomes-the-first-ever-undisputed-wwf-champion.html?p=1"
+    },
+    {
+     "n": "TJR Wrestling – 9 décembre",
+     "u": "https://tjrwrestling.net/wrestling-history/december-9/"
+    }
+   ]
+  },
   {
    "id": "tanahashi-ace",
    "d": "2026-12-08",
