@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -1023,6 +1023,11 @@
    "u": "https://www.wrestleview.com/top-story/396143-aew-fright-night-dynamite-results-two-title-matches-10-28-26/",
    "defs": [
     {
+     "d": "2026-12-02",
+     "ev": "Dynamite",
+     "vs": "Billie Starkz"
+    },
+    {
      "d": "2026-11-18",
      "ev": "Dynamite",
      "vs": "AZM, Maya World et Mina Shirakawa"
@@ -1038,7 +1043,7 @@
      "vs": "Hyan et Skye Blue"
     }
    ],
-   "def": 3
+   "def": 4
   },
   {
    "id": "aew-cont",
