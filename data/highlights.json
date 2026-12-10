@@ -1,55 +1,7 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "WWE|Raw|2026-11-09": {
-   "res": [
-    "Oba Femi a battu Bron Breakker par disqualification après l’intervention d’Austin Theory et Logan Paul.",
-    "Rey Fenix a battu Chad Gable et Big Cass dans un match à trois et devient aspirant n°1 au titre Intercontinental.",
-    "Bayley a battu Michin.",
-    "IYO SKY et Becky Lynch ont battu Roxanne Perez et Raquel Rodriguez."
-   ],
-   "seg": [
-    {
-     "k": "Célébration",
-     "t": "Penta et Je’Von Evans, nouveaux champions du monde par équipe, fêtent leur titre ; Bron Breakker les attaque et appelle Oba Femi."
-    },
-    {
-     "k": "Promo",
-     "t": "Chad Gable, Big Cass et Rey Fenix réclament chacun une chance au titre Intercontinental ; Adam Pearce organise un match à trois."
-    },
-    {
-     "k": "Attaque",
-     "t": "The 946 attaquent Fenix, Cass et Gable ; Royce Keys exige que Roman Reigns le reconnaisse avant la fin de la soirée."
-    },
-    {
-     "k": "Annonce",
-     "t": "Cody Rhodes revient sur sa victoire en Last Man Standing contre Randy Orton et annonce un 5 contre 5 Team USA contre Team Mexico aux Survivor Series, avec Rey Mysterio capitaine de Team Mexico."
-    },
-    {
-     "k": "Autre",
-     "t": "Dominik Mysterio et JD McDonagh proposent leurs services à Team USA, Rhodes refuse ; CM Punk rejoint l’équipe et attaque Dominik et McDonagh avec Rhodes."
-    },
-    {
-     "k": "Backstage",
-     "t": "Rey Mysterio recrute Penta dans Team Mexico, alors que Je’Von Evans est invité dans Team USA : les deux partenaires seront adversaires."
-    },
-    {
-     "k": "Attaque",
-     "t": "Jade Cargill, B-Fab, Michin et Fatal Influence s’allient et attaquent Charlotte Flair, Tatum Paxley et Alexa Bliss."
-    },
-    {
-     "k": "Annonce",
-     "t": "Becky Lynch défie Liv Morgan : Lynch contre Morgan pour le titre mondial féminin aux Survivor Series, et Raquel Rodriguez contre IYO SKY pour le titre Intercontinental féminin la semaine prochaine."
-    },
-    {
-     "k": "Retour",
-     "t": "Face-à-face entre Roman Reigns et Royce Keys ; The Bloodline (les Usos, Solo Sikoa et Jacob Fatu, de retour) brûlent la caravane de The 946 et les attaquent, Fatu fait traverser la table des commentateurs à Carmelo Hayes. Reigns lance un défi pour un WarGames aux Survivor Series."
-    }
-   ],
-   "s": "Wrestling Inc.",
-   "u": "https://www.wrestlinginc.com/2310917/wwe-raw-november-9-2026-results/"
-  },
   "WWE|NXT|2026-11-10": {
    "res": [
     "EK Prosper a battu Kam Hendrix.",
@@ -1514,6 +1466,49 @@
    ],
    "s": "Wrestling Inc.",
    "u": "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results/"
+  },
+  "AEW|Dynamite|2026-12-09": {
+   "res": [
+    "Mercedes Moné et The Cut (Austin Gunn, Colten Gunn, David Finlay et Clark Connors) ont battu les Death Riders (Jon Moxley, Marina Shafir, Gabe Kidd, Wheeler Yuta et Claudio Castagnoli) dans un Mixed Mayhem sans disqualification.",
+    "Konosuke Takeshita a battu Jay White (Continental Classic, Blue League).",
+    "Bandido a battu Brody King (Continental Classic, Blue League).",
+    "Kevin Knight a battu Orange Cassidy (Continental Classic, Gold League).",
+    "Persephone a battu Johnnie Robbie (match sans titre en jeu).",
+    "Andrade El Ídolo a battu Rocky Romero.",
+    "Hangman Adam Page a battu Ricochet (Continental Classic, Blue League)."
+   ],
+   "seg": [
+    {
+     "k": "Interview",
+     "t": "En coulisses avec Renee Paquette, MJF est interpellé par sa sœur Alex sur la façon dont il a traité Will Ospreay ; il lui ordonne de l'attendre dans son vestiaire."
+    },
+    {
+     "k": "Promo",
+     "t": "Andrade El Ídolo dit son respect pour Ospreay et annonce qu'il défiera le champion du monde AEW après Worlds End."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "MJF et Kyle Fletcher se font face sur le ring avec un traducteur ; Fletcher se moque d'une supposée peur du vide de MJF, qui recule à mi-hauteur d'une échelle. Andrade s'invite et visera le vainqueur de leur ladder match."
+    },
+    {
+     "k": "Annonce",
+     "t": "Ilja Dragunov défie Josh Alexander pour un match pour le titre National à Collision."
+    },
+    {
+     "k": "Annonce",
+     "t": "Athena et Billie Starkz interrompent Wrathlander et les Brawling Birds : Kris Statlander accepte un match de titre à Collision et un match contre les Brawling Birds est prévu à Worlds End."
+    },
+    {
+     "k": "Promo",
+     "t": "Les champions Trios de la Dangerous New Level lancent un appel aux challengers pour Collision."
+    },
+    {
+     "k": "Backstage",
+     "t": "Après le main event, MJF et Kyle Fletcher tentent de se battre en coulisses avant d'être séparés par la sécurité."
+    }
+   ],
+   "s": "AEW (Winter Is Coming, Monterrey)",
+   "u": "https://www.allelitewrestling.com/news/aew-dynamite-winter-is-coming-results-december-9-2026"
   }
  }
 }
