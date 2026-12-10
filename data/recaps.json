@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": {
   "WWE|Raw|2026-10-26": {
    "txt": "Depuis le Save Mart Center de Fresno. Becky Lynch et Stephanie Vaquer se disputent la place d’aspirante n°1 au titre mondial féminin. Bayley et Lyra Valkyria règlent leurs comptes dans un match sans disqualification, IYO SKY affronte la championne intercontinentale Raquel Rodriguez sans titre en jeu (avec une chance au titre en vue), et Chad Gable et Dragon Lee font équipe contre Big Cass et Ethan Page.",
@@ -210,6 +210,11 @@
    "txt": "Dynamite pose ses valises à l'Arena Monterrey, au Mexique, pour l'épisode spécial Winter Is Coming. Kyle Fletcher et MJF prendront la parole à dix jours de leur ladder match pour le titre mondial à Worlds End, et les Death Riders affronteront The Cut de Mercedes Moné dans un « Mixed Mayhem in Mexico » à dix. Le Continental Classic continue avec Orange Cassidy contre Kevin Knight, Jay White contre Konosuke Takeshita et Brody King contre Bandido.",
    "s": "Fightful",
    "u": "https://www.fightful.com/wrestling/mixed-mayhem-in-mexico-mjf-and-kyle-fletcher-added-to-aew-dynamite-winter-is-coming/"
+  },
+  "WWE|SmackDown|2026-12-11": {
+   "txt": "SmackDown pose ses valises à la RAC Arena de Perth, en Australie, à la veille du grand événement du week-end. Le rappeur Lil Yachty passe sur le ring pour affronter Damian Priest en simple. The Miz et Kit Wilson, eux, attendent de découvrir l'identité de leurs adversaires mystères dans un match par équipe.",
+   "s": "Khel Now",
+   "u": "https://khelnow.com/wwe/wwe-smackdown-next-week-december-11-202612"
   }
  }
 }
