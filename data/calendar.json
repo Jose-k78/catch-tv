@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "promotions": {
   "WWE": {
    "c": [
@@ -473,6 +473,12 @@
      "h": "17:00",
      "tz": "America/Edmonton",
      "dur": 180
+    },
+    {
+     "t": "Genesis",
+     "d": "2027-02-04",
+     "w": "Garland (Texas)",
+     "v": "Curtis Culwell Center"
     }
    ],
    "s": {
