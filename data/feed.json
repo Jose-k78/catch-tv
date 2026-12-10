@@ -1,30 +1,49 @@
 {
- "at": "2026-12-09T22:15:44.465Z",
+ "at": "2026-12-10T10:42:50.158Z",
  "items": [
   {
-   "t": "Les Hardy Boyz vont rester à la TNA en 2027",
-   "u": "https://www.catch-newz.com/international/newz/61961-les-hardy-boyz-vont-rester-a-la-tna-en-2027",
+   "t": "Logan Paul : « Bronson était l’un des meilleurs d’entre nous »",
+   "u": "https://www.catch-newz.com/wwe/newz/61984-logan-paul-bronson-etait-lun-des-meilleurs-dentre-nous",
    "s": "Catch-Newz",
-   "d": "2026-12-09",
+   "d": "2026-12-10",
    "tags": [
-    "TNA"
+    "WWE"
    ]
   },
   {
-   "t": "Preview : AEW Dynamite spécial Winter is Coming du 9 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/newz/61889-preview-aew-dynamite-special-winter-is-coming-9-decembre-2026",
+   "t": "La rivalité Ethan Page - Chad Gable : une bouffée d'air frais ?",
+   "u": "https://www.catch-newz.com/wwe/newz/61983-la-rivalite-ethan-page-chad-gable-une-bouffee-dair-frais",
    "s": "Catch-Newz",
-   "d": "2026-12-09",
+   "d": "2026-12-10",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Preview : AEW Collision du 12 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/61982-preview-aew-collision-12-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
    "tags": [
     "AEW",
-    "Dynamite"
+    "Collision"
    ]
   },
   {
-   "t": "La WWE rend hommage à Bronson Reed en Live Event en Australie",
-   "u": "https://www.catch-newz.com/wwe/newz/61960-la-wwe-rend-hommage-a-bronson-reed-en-live-event-en-australie",
+   "t": "Cody Rhodes et Baron Corbin vont s'affronter à SmackDown d'Australie",
+   "u": "https://www.catch-newz.com/wwe/newz/61978-cody-rhodes-et-baron-corbin-vont-saffronter-a-smackdown-daustralie",
    "s": "Catch-Newz",
-   "d": "2026-12-09",
+   "d": "2026-12-10",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "WWE Wrestlepalooza 2026 : Heure et chaine pour regarder le show en direct",
+   "u": "https://www.catch-newz.com/wwe/newz/61976-wwe-wrestlepalooza-2026-heure-et-chaine-pour-regarder-le-show-en-direct",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
    "tags": [
     "WWE"
    ]
@@ -33,10 +52,115 @@
    "t": "Preview : TNA Impact du 10 décembre 2026",
    "u": "https://www.catch-newz.com/international/newz/61964-preview-tna-impact-10-decembre-2026",
    "s": "Catch-Newz",
-   "d": "2026-12-09",
+   "d": "2026-12-10",
    "tags": [
     "TNA",
     "Impact"
+   ]
+  },
+  {
+   "t": "Preview : WWE SmackDown du 11 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/61934-preview-wwe-smackdown-11-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "Résultats de BJW Shopping Street Pro Wrestling 2026",
+   "u": "https://www.catch-newz.com/international/resultats/61975-resultats-de-bjw-shopping-street-pro-wrestling-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
+   "tags": []
+  },
+  {
+   "t": "Résultats du jour 13 de la NJPW World Tag League 2026",
+   "u": "https://www.catch-newz.com/international/resultats/61968-resultats-du-jour-13-de-la-njpw-world-tag-league-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
+   "tags": [
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Résultats de NHB The Chains Volume 104",
+   "u": "https://www.catch-newz.com/international/resultats/61974-resultats-de-nhb-the-chains-volume-104",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
+   "tags": []
+  },
+  {
+   "t": "Résultats du jour 1 de la Goddesses Of Stardom Tag League 2026",
+   "u": "https://www.catch-newz.com/international/resultats/61973-resultats-du-jour-1-de-la-goddesses-of-stardom-tag-league-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
+   "tags": [
+    "Stardom"
+   ]
+  },
+  {
+   "t": "Résultats du jour 10 de DG The Gate Of Evolution 2026",
+   "u": "https://www.catch-newz.com/international/resultats/61972-resultats-du-jour-10-de-dg-the-gate-of-evolution-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-10",
+   "tags": []
+  },
+  {
+   "t": "AEW Dynamite Winter is Coming du 9 décembre : La peur de MJF, le Continental Classic continue",
+   "u": "https://www.voxcatch.fr/2026/12/10/resultats-aew-dynamite-winter-is-coming-9-decembre-2026/",
+   "s": "VOXcatch",
+   "d": "2026-12-10",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "L’ancien titre mondial de Seth Rollins, Jon Moxley et Bryan Danielson en jeu au Canada : à la découverte d’Island Pro Wrestling",
+   "u": "https://www.catch-arena.com/island-pro-wrestling-snow-mercy-fip-championship/",
+   "s": "Catch Arena",
+   "d": "2026-12-10",
+   "tags": []
+  },
+  {
+   "t": "Terri Runnels, ancienne star de la WWE, interrogée après la mort tragique de son petit-fils",
+   "u": "https://www.catch-arena.com/terri-runnels-ancienne-star-de-la-wwe-interrogee-apres-la-mort-tragique-de-son-petit-fils/",
+   "s": "Catch Arena",
+   "d": "2026-12-10",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "AEW Dynamite rend hommage à Jim Ross avec Sting et Mick Foley à OKC",
+   "u": "https://www.catch-arena.com/aew-dynamite-rend-hommage-a-jim-ross-avec-sting-et-mick-foley-a-okc/",
+   "s": "Catch Arena",
+   "d": "2026-12-10",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "Résultats d'AEW Dynamite spécial Winter is Coming du 9 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/resultats/61977-aew-dynamite-special-winter-is-coming-9-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "Résultats de WWE Main Event du 9 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/61981-wwe-main-event-9-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "WWE",
+    "Main Event"
    ]
   },
   {
@@ -49,53 +173,6 @@
    ]
   },
   {
-   "t": "Snoop Dogg ne sera pas à AEW Revolution 2027",
-   "u": "https://www.catch-newz.com/aew/newz/61962-snoop-dogg-ne-sera-pas-a-aew-revolution-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-09",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Les premières images du film ''Dynamite Kid''",
-   "u": "https://www.catch-newz.com/culture/cineserie/61950-les-premieres-images-du-film-dynamite-kid",
-   "s": "Catch-Newz",
-   "d": "2026-12-09",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
-   "t": "Preview : WWE SmackDown du 11 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/61934-preview-wwe-smackdown-11-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-09",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "John Cena : ''Il n'y a pas de meilleur moment pour être catcheur''",
-   "u": "https://www.catch-newz.com/wwe/newz/61952-john-cena-il-ny-a-pas-de-meilleur-moment-pour-etre-catcheur",
-   "s": "Catch-Newz",
-   "d": "2026-12-09",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Résultats du jour 2 de Marigold True Victory 2026/Mayu Iwatani Triumphant Return Celebration",
-   "u": "https://www.catch-newz.com/international/resultats/61965-resultats-du-jour-2-de-marigold-true-victory-2026-mayu-iwatani-triumphant-return-celebration",
-   "s": "Catch-Newz",
-   "d": "2026-12-09",
-   "tags": [
-    "Marigold"
-   ]
-  },
-  {
    "t": "WWE NXT du 8 décembre : Dernier show avant TLC, EK Prosper et Mason Rook se voient champions",
    "u": "https://www.voxcatch.fr/2026/12/09/resultats-wwe-nxt-8-decembre-2026/",
    "s": "VOXcatch",
@@ -103,6 +180,15 @@
    "tags": [
     "WWE",
     "NXT"
+   ]
+  },
+  {
+   "t": "Rhea Ripley dément avec humour les rumeurs de grossesse pendant sa convalescence",
+   "u": "https://www.catch-arena.com/rhea-ripley-dement-avec-humour-les-rumeurs-de-grossesse-pendant-sa-convalescence/",
+   "s": "Catch Arena",
+   "d": "2026-12-09",
+   "tags": [
+    "WWE"
    ]
   },
   {
@@ -163,6 +249,71 @@
    "tags": [
     "WWE",
     "Raw"
+   ]
+  },
+  {
+   "t": "Les Hardy Boyz vont rester à la TNA en 2027",
+   "u": "https://www.catch-newz.com/international/newz/61961-les-hardy-boyz-vont-rester-a-la-tna-en-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "TNA"
+   ]
+  },
+  {
+   "t": "Preview : AEW Dynamite spécial Winter is Coming du 9 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/61889-preview-aew-dynamite-special-winter-is-coming-9-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "La WWE rend hommage à Bronson Reed en Live Event en Australie",
+   "u": "https://www.catch-newz.com/wwe/newz/61960-la-wwe-rend-hommage-a-bronson-reed-en-live-event-en-australie",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Snoop Dogg ne sera pas à AEW Revolution 2027",
+   "u": "https://www.catch-newz.com/aew/newz/61962-snoop-dogg-ne-sera-pas-a-aew-revolution-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Les premières images du film ''Dynamite Kid''",
+   "u": "https://www.catch-newz.com/culture/cineserie/61950-les-premieres-images-du-film-dynamite-kid",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "John Cena : ''Il n'y a pas de meilleur moment pour être catcheur''",
+   "u": "https://www.catch-newz.com/wwe/newz/61952-john-cena-il-ny-a-pas-de-meilleur-moment-pour-etre-catcheur",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Résultats du jour 2 de Marigold True Victory 2026/Mayu Iwatani Triumphant Return Celebration",
+   "u": "https://www.catch-newz.com/international/resultats/61965-resultats-du-jour-2-de-marigold-true-victory-2026-mayu-iwatani-triumphant-return-celebration",
+   "s": "Catch-Newz",
+   "d": "2026-12-09",
+   "tags": [
+    "Marigold"
    ]
   },
   {
@@ -257,15 +408,6 @@
    ]
   },
   {
-   "t": "Résultats de CMLL Martes De Glamour du 8 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/61966-resultats-de-cmll-martes-de-glamour-du-8-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "CMLL"
-   ]
-  },
-  {
    "t": "WWE Raw du 7 décembre : Le 946 attaque, Ethan Page et Chad Gable signent leur match",
    "u": "https://www.voxcatch.fr/2026/12/08/resultats-wwe-raw-7-decembre-2026/",
    "s": "VOXcatch",
@@ -273,6 +415,15 @@
    "tags": [
     "WWE",
     "Raw"
+   ]
+  },
+  {
+   "t": "Résultats de CMLL Martes De Glamour du 8 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/61966-resultats-de-cmll-martes-de-glamour-du-8-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-08",
+   "tags": [
+    "CMLL"
    ]
   },
   {
@@ -403,195 +554,9 @@
    "tags": [
     "NJPW"
    ]
-  },
-  {
-   "t": "Carte de HOG Revelations 2026",
-   "u": "https://www.catch-newz.com/international/newz/61937-carte-de-hog-revelations-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": []
-  },
-  {
-   "t": "La WWE en Australie pour Wrestlepalooza, RAW et SmackDown : un horaire chamboulé",
-   "u": "https://www.catch-newz.com/wwe/newz/61933-la-wwe-en-australie-pour-wrestlepalooza-raw-et-smackdown-un-horaire-chamboule",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE",
-    "Raw",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "Royce Keys a volé le championnat World Heavyweight à WWE RAW",
-   "u": "https://www.catch-newz.com/wwe/newz/61936-royce-keys-a-vole-le-championnat-world-heavyweight-a-wwe-raw",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Seth Rollins s'ajoute à la carte de WWE Wrestlepalooza",
-   "u": "https://www.catch-newz.com/wwe/newz/61935-seth-rollins-sajoute-a-la-carte-de-wwe-wrestlepalooza",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Liv Morgan aura un rôle dans le film ''Hooters''",
-   "u": "https://www.catch-newz.com/culture/cineserie/61592-liv-morgan-aura-un-role-dans-le-film-hooters",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": []
-  },
-  {
-   "t": "Asuka toujours loin de la retraite",
-   "u": "https://www.catch-newz.com/wwe/newz/61898-asuka-toujours-loin-de-la-retraite",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "AEW Revolution 2027 pourrait marquer le retour de Paul Wight",
-   "u": "https://www.catch-newz.com/aew/newz/61897-aew-revolution-2027-serait-levenement-pour-un-retour-de-paul-wight",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Le WWE Shop lance une collaboration Doomsday",
-   "u": "https://www.catch-newz.com/wwe/newz/61932-le-wwe-shop-lance-une-collaboration-doomsday",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Le président de TKO remercie ses équipes pour leur travail en Arabie saoudite",
-   "u": "https://www.catch-newz.com/wwe/newz/61931-le-president-de-tko-remercie-ses-equipes-pour-leur-travail-en-arabie-saoudite",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "L'AEW va présenter un match au NCAA Holiday Bowl",
-   "u": "https://www.catch-newz.com/aew/newz/61928-laew-va-presenter-un-match-au-ncaa-holiday-bowl",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Les fans californiens étaient heureux de voir Rusev de retour sur les rings lors d'un live event NXT ce week-end",
-   "u": "https://www.catch-newz.com/wwe/newz/61918-les-fans-californiens-etaient-heureux-de-voir-rusev-de-retour-sur-les-rings-lors-dun-live-event-nxt-ce-week-end",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "WWE",
-    "NXT"
-   ]
-  },
-  {
-   "t": "Carte du jour 13 de la NJPW World Tag League 2026",
-   "u": "https://www.catch-newz.com/international/newz/61915-carte-du-jour-13-de-la-njpw-world-tag-league-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": [
-    "NJPW"
-   ]
-  },
-  {
-   "t": "Résultats de la Finale du NOAH Junior Grand Prix 2 - Legacy Rise 2026",
-   "u": "https://www.catch-newz.com/international/resultats/61924-resultats-de-la-finale-du-noah-junior-grand-prix-2-legacy-rise-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": []
-  },
-  {
-   "t": "Les premières images de Batista dans le film ''Road House 2''",
-   "u": "https://www.catch-newz.com/culture/cineserie/61929-les-premieres-images-de-batista-dans-le-film-road-house-2",
-   "s": "Catch-Newz",
-   "d": "2026-12-08",
-   "tags": []
-  },
-  {
-   "t": "Résultats de WWE RAW du 7 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/61930-wwe-raw-7-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-07",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Rey Mysterio devrait affronter Dominik pour son dernier match WWE en 2027",
-   "u": "https://www.catch-arena.com/rey-mysterio-devrait-affronter-dominik-pour-son-dernier-match-wwe-en-2027/",
-   "s": "Catch Arena",
-   "d": "2026-12-07",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "AEW Dynamite à Laredo dépasse les 4 heures, un record historique pour la fédération",
-   "u": "https://www.catch-arena.com/aew-dynamite-a-laredo-depasse-les-4-heures-un-record-historique-pour-la-federation/",
-   "s": "Catch Arena",
-   "d": "2026-12-07",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
   }
  ],
  "yt": {
-  "WWE|Raw|2026-11-09": [
-   {
-    "id": "8hP6V0Sl_gs",
-    "t": "The Bloodline challenge The 946 to WarGames: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "Z_YgnZSx_zo",
-    "t": "Je’Von Evans joins Team USA: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "SUlj7G6OgJM",
-    "t": "Becky Lynch challenges Liv Morgan for Women’s World Title: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "T1P_v8MZO04",
-    "t": "Fatal Influence, Jade Cargill and company combine forces: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "X1FYnEHTFJQ",
-    "t": "Bayley takes down Michin: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "Vi4yfh06Bcs",
-    "t": "Penta joins Rey Mysterio on Team Mexico: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "Bay3Ww0ZMBE",
-    "t": "CM Punk joins Cody Rhodes on Team USA: Raw highlights, Nov. 9, 2026"
-   },
-   {
-    "id": "uRvHU2BiSf4",
-    "t": "EXCLUSIVE: Lyra Valkyria lets loose on Sol Ruca: Raw highlights, Nov. 9, 2026"
-   }
-  ],
   "WWE|NXT|2026-11-10": [
    {
     "id": "QHWbcno0zWM",
@@ -1528,17 +1493,29 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/aew/resultats/61977-aew-dynamite-special-winter-is-coming-9-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/61957-wwe-nxt-8-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/61984-logan-paul-bronson-etait-lun-des-meilleurs-dentre-nous",
+   "https://www.catch-newz.com/wwe/newz/61983-la-rivalite-ethan-page-chad-gable-une-bouffee-dair-frais",
+   "https://www.catch-newz.com/aew/newz/61982-preview-aew-collision-12-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/61981-wwe-main-event-9-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/61978-cody-rhodes-et-baron-corbin-vont-saffronter-a-smackdown-daustralie",
+   "https://www.catch-newz.com/wwe/newz/61976-wwe-wrestlepalooza-2026-heure-et-chaine-pour-regarder-le-show-en-direct",
+   "https://www.catch-newz.com/international/newz/61964-preview-tna-impact-10-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/61963-wwe-live-event-a-melbourne-australie-9-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/61934-preview-wwe-smackdown-11-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/61954-resultats-de-wwe-nxt-live-event-du-4-et-5-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/61975-resultats-de-bjw-shopping-street-pro-wrestling-2026",
+   "https://www.catch-newz.com/international/resultats/61968-resultats-du-jour-13-de-la-njpw-world-tag-league-2026",
+   "https://www.catch-newz.com/international/resultats/61974-resultats-de-nhb-the-chains-volume-104",
+   "https://www.catch-newz.com/international/resultats/61973-resultats-du-jour-1-de-la-goddesses-of-stardom-tag-league-2026",
+   "https://www.catch-newz.com/international/resultats/61972-resultats-du-jour-10-de-dg-the-gate-of-evolution-2026",
    "https://www.catch-newz.com/international/newz/61961-les-hardy-boyz-vont-rester-a-la-tna-en-2027",
    "https://www.catch-newz.com/aew/newz/61889-preview-aew-dynamite-special-winter-is-coming-9-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/61960-la-wwe-rend-hommage-a-bronson-reed-en-live-event-en-australie",
-   "https://www.catch-newz.com/wwe/resultats/61957-wwe-nxt-8-decembre-2026",
-   "https://www.catch-newz.com/international/newz/61964-preview-tna-impact-10-decembre-2026",
-   "https://www.catch-newz.com/wwe/resultats/61963-wwe-live-event-a-melbourne-australie-9-decembre-2026",
    "https://www.catch-newz.com/aew/newz/61962-snoop-dogg-ne-sera-pas-a-aew-revolution-2027",
    "https://www.catch-newz.com/culture/cineserie/61950-les-premieres-images-du-film-dynamite-kid",
-   "https://www.catch-newz.com/wwe/newz/61934-preview-wwe-smackdown-11-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/61952-john-cena-il-ny-a-pas-de-meilleur-moment-pour-etre-catcheur",
-   "https://www.catch-newz.com/wwe/resultats/61954-resultats-de-wwe-nxt-live-event-du-4-et-5-decembre-2026",
    "https://www.catch-newz.com/international/resultats/61966-resultats-de-cmll-martes-de-glamour-du-8-decembre-2026",
    "https://www.catch-newz.com/international/resultats/61965-resultats-du-jour-2-de-marigold-true-victory-2026-mayu-iwatani-triumphant-return-celebration",
    "https://www.catch-newz.com/wwe/resultats/61930-wwe-raw-7-decembre-2026",
@@ -1815,28 +1792,16 @@
    "https://www.catch-newz.com/wwe/newz/61658-charlotte-flair-rhea-ripley-manque-a-toute-la-division",
    "https://www.catch-newz.com/aew/newz/61657-brian-cage-frustre-par-son-booking-a-laew",
    "https://www.catch-newz.com/wwe/newz/61653-la-promo-larmoyante-de-thea-hail-emeut-le-monde-du-catch",
-   "https://www.catch-newz.com/aew/newz/61581-carte-de-roh-final-battle-2026",
-   "https://www.catch-newz.com/wwe/newz/61651-avant-wwe-main-event-johnny-gargano-navait-pas-gagne-de-match-solo-depuis-14-mois",
-   "https://www.catch-newz.com/aew/newz/61636-preview-aew-collision-26-novembre-2026",
-   "https://www.catch-newz.com/international/newz/61649-raj-dhesi-sort-une-video-youtube-sur-final-slam",
-   "https://www.catch-newz.com/wwe/newz/61648-les-journalistes-americains-deja-fans-du-luchador-francais-elio-lefleur",
-   "https://www.catch-newz.com/wwe/newz/61647-giulia-remporte-son-premier-match-a-la-wwe-depuis-le-mois-de-juillet",
-   "https://www.catch-newz.com/international/newz/61646-braun-strowman-de-retour-sur-les-rings-aux-cotes-derik-rowan",
-   "https://www.catch-newz.com/wwe/newz/61645-robert-stone-avait-decele-le-potentiel-de-kendal-grey-des-ses-premiers-pas-au-performance-center",
-   "https://www.catch-newz.com/wwe/newz/61644-roxanne-perez-va-t-elle-tourner-le-dos-a-liv-morgan-ce-week-end-aux-survivor-series",
-   "https://www.catch-newz.com/wwe/newz/61643-cm-punk-au-cours-de-ces-trois-annees-jai-realise-le-meilleur-travail-de-toute-ma-carriere",
-   "https://www.catch-newz.com/wwe/newz/61642-stone-cold-steve-austin-bientot-de-retour-pour-placer-un-stunner",
-   "https://www.catch-newz.com/aew/newz/61537-preview-aew-dynamite-25-novembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61641-la-wwe-vient-sinterposer-dans-le-relancement-de-la-mid-south-wrestling"
+   "https://www.catch-newz.com/aew/newz/61581-carte-de-roh-final-battle-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 13 nouveaux articles lus sur la page d'accueil (13 liens)",
-  "VOXcatch": "6 articles (7 j)",
+  "Catch-Newz": "pas de flux RSS : 17 nouveaux articles lus sur la page d'accueil (17 liens)",
+  "VOXcatch": "5 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "1 nouvelles vidéos",
+  "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
-  "YouTube ROH": "1 nouvelles vidéos",
+  "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
   "YouTube NJPW": "0 nouvelles vidéos",
