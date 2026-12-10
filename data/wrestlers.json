@@ -2476,6 +2476,40 @@
     }
    ],
    "disc": true
+  },
+  "MJF": {
+   "k": "AEW",
+   "a": [
+    "Maxwell Jacob Friedman"
+   ],
+   "era": "depuis 2015",
+   "al": "heel",
+   "alD": "2024-07-03",
+   "txt": "Catcheur de Long Island, ancien champion du monde de la AEW et l'un des méchants les plus détestés de la compagnie ; il défie Kyle Fletcher pour le titre mondial dans un ladder match à Worlds End 2026.",
+   "nick": "Better than You, The Salt of the Earth, The Wolf of Wrestling",
+   "from": "Plainview, Long Island (New York)",
+   "ht": "1,80 m",
+   "wt": "98 kg",
+   "debut": "2015",
+   "fin": "Salt of the Earth (Fujiwara armbar), Heat Seeker (piledriver avec appui sur les cordes), Brainbuster",
+   "teams": "The Hurt Syndicate (2025)"
+  },
+  "Grayson Waller": {
+   "k": "WWE",
+   "sh": [
+    "NXT"
+   ],
+   "a": [
+    "Matty Wahlberg"
+   ],
+   "era": "depuis 2017",
+   "txt": "Catcheur australien, ancien champion par équipe de la WWE avec Austin Theory (A-Town Down Under) ; devenu le premier Australien champion de NXT en battant Tony D’Angelo à Heatwave le 30 août 2026.",
+   "from": "Sydney (Australie)",
+   "ht": "1,91 m",
+   "wt": "93 kg",
+   "debut": "2017",
+   "trainer": "Robbie Eagles, Madison Eagles",
+   "teams": "A-Town Down Under (avec Austin Theory), The BABES (avec Carter Dreams)"
   }
  }
 }
