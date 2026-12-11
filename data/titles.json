@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -1056,7 +1056,20 @@
    ],
    "since": "2025-12-27",
    "ev": "Worlds End",
-   "hist": [],
+   "hist": [
+    {
+     "c": "Kazuchika Okada",
+     "d": "2024-03-20",
+     "ev": "Dynamite",
+     "j": 647
+    },
+    {
+     "c": "Eddie Kingston",
+     "d": "2023-12-30",
+     "ev": "Worlds End",
+     "j": 81
+    }
+   ],
    "src": "Wikipédia",
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_All_Elite_Wrestling",
    "defs": [],
