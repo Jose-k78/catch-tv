@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2510,6 +2510,29 @@
    "debut": "2017",
    "trainer": "Robbie Eagles, Madison Eagles",
    "teams": "A-Town Down Under (avec Austin Theory), The BABES (avec Carter Dreams)"
+  },
+  "Steve Maclin": {
+   "k": "AEW · ROH",
+   "a": [
+    "Steve Cutler"
+   ],
+   "al": "face",
+   "alD": "2026-12-04",
+   "nick": "The Trademark",
+   "from": "Rutherford (New Jersey)",
+   "ht": "1,83 m",
+   "wt": "103 kg",
+   "fin": "K.I.A., Mayhem for All, Trademark Plex",
+   "txt": "Ancien de la WWE sous le nom de Steve Cutler, Steve Maclin s'est imposé à la TNA avant de signer à la AEW fin 2026 ; il a fait ses débuts à la ROH lors de Final Battle 2026.",
+   "news": [
+    {
+     "t": "Le point sur le contrat de Steve Maclin avec la AEW",
+     "u": "https://www.wrestlinginc.com/2337316/update-steve-maclin-aew-contract/",
+     "s": "Wrestling Inc.",
+     "d": "2026-12-06",
+     "tr": true
+    }
+   ]
   }
  }
 }
