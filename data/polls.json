@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "p-20261211-ripley-retour",
+      "d": "2026-12-11",
+      "type": "",
+      "k": "WWE",
+      "q": "Rhea Ripley a fait le point sur son retour : quel serait le moment idéal pour revenir ?",
+      "opts": [
+        "Au Royal Rumble 2027",
+        "Sur la route de WrestleMania",
+        "Le plus vite possible, à Raw"
+      ],
+      "other": true,
+      "end": ""
+    },
+    {
+      "id": "p-20261211-cruz-montana",
+      "d": "2026-12-11",
+      "type": "",
+      "k": "WWE",
+      "q": "Cruz Montana n'a subi aucun tombé depuis sa signature à la WWE : qui doit être le premier à le battre ?",
+      "opts": [
+        "Un grand champion",
+        "Une légende de passage",
+        "Personne, il doit rester invaincu"
+      ],
+      "other": true,
+      "end": ""
+    },
+    {
+      "id": "p-20261211-mania-2030",
+      "d": "2026-12-11",
+      "type": "",
+      "k": "WWE",
+      "q": "Orlando vise WrestleMania 46 en 2030 : où aimerais-tu voir ce WrestleMania ?",
+      "opts": [
+        "Orlando",
+        "En Europe",
+        "Au Japon"
+      ],
+      "other": true,
+      "end": ""
+    },
     {
       "id": "p-20261210-darkstate-trios",
       "d": "2026-12-10",
@@ -428,46 +470,6 @@
       "opts": [
         "Dominik Mysterio",
         "Penta"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261201-reigns-keys",
-      "d": "2026-12-01",
-      "type": "",
-      "k": "WWE",
-      "q": "Un duel pour le titre mondial se prépare entre Roman Reigns et Royce Keys : qui doit l'emporter ?",
-      "opts": [
-        "Roman Reigns",
-        "Royce Keys"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261201-rey-meilleur",
-      "d": "2026-12-01",
-      "type": "",
-      "k": "",
-      "q": "Quel est le plus grand match de la carrière de Rey Mysterio ?",
-      "opts": [
-        "Contre Eddie Guerrero à Halloween Havoc 1997",
-        "Le triple menace de WrestleMania 22"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261128-cody-clan",
-      "d": "2026-11-28",
-      "type": "",
-      "k": "WWE",
-      "q": "Cody Rhodes aimerait avoir son propre clan : avec qui doit-il le former ?",
-      "opts": [
-        "Jey Uso",
-        "Drew McIntyre",
-        "Sami Zayn"
       ],
       "other": true,
       "end": ""
