@@ -1,47 +1,7 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "WWE|NXT|2026-11-10": {
-   "res": [
-    "EK Prosper a battu Kam Hendrix.",
-    "Izzi Dame a battu Wren Sinclair.",
-    "Lizzy Rain a battu Chantel Monroe.",
-    "The Vanity Project (Brad Baylor et Ricky Smokes) ont battu Hank et Tank et conserve le titre NXT Tag Team."
-   ],
-   "seg": [
-    {
-     "k": "Promo",
-     "t": "Le champion NXT Grayson Waller se moque de CM Punk en entrant sur sa musique."
-    },
-    {
-     "k": "Retour",
-     "t": "Mason Rook fait son retour et attaque Grayson Waller, rejoint par Shiloh Hill."
-    },
-    {
-     "k": "Autre",
-     "t": "Après sa défaite, Kam Hendrix pète les plombs et jette des chaises dans le ring."
-    },
-    {
-     "k": "Attaque",
-     "t": "Zaria, championne North American féminine de NXT, attaque Izzi Dame après sa victoire."
-    },
-    {
-     "k": "Promo",
-     "t": "Kendal Grey défie la championne NXT Kelani Jordan pour un match de championnat."
-    },
-    {
-     "k": "Attaque",
-     "t": "Hank et Tank attaquent Ricky Smokes et Brad Baylor avant le match de championnat ; Noam Dar et Romeo Moreno interviennent ensuite, sans succès."
-    },
-    {
-     "k": "Attaque",
-     "t": "Los Perros del Mal, DarkState et BirthRight interrompent le discours de Zilla Fatu : énorme bagarre générale."
-    }
-   ],
-   "s": "WWE.com",
-   "u": "https://www.wwe.com/shows/wwenxt/2026-11-10"
-  },
   "AEW|Dynamite|2026-11-11": {
    "res": [
     "Brodido (Bandido et Brody King) et The New Level (Austin Creed et Kofi) ont fait double décompte à l’extérieur ; Brodido conserve le titre AEW World Trios.",
@@ -1509,6 +1469,59 @@
    ],
    "s": "AEW (Winter Is Coming, Monterrey)",
    "u": "https://www.allelitewrestling.com/news/aew-dynamite-winter-is-coming-results-december-9-2026"
+  },
+  "TNA|Impact|2026-12-10": {
+   "res": [
+    "AJ Francis a battu Ricky Sosa.",
+    "The Dollhouse (Harley Hudson et Mila Moore) ont battu Shazza McKenzie et Ava Lawless.",
+    "Syx (Joseph Sawyer et Samuel Shaw) ont battu Moose et Matt Hardy.",
+    "Shotzi Blackheart a battu Kiera Hogan dans un match sans disqualification.",
+    "Nic Nemeth a battu Elijah dans un « Walk With Elijah » match (attachés par une sangle de guitare)."
+   ],
+   "seg": [
+    {
+     "k": "Backstage",
+     "t": "The System se dispute à propos de son match de la semaine passée : Bear Bronson et Eddie Edwards manquent d'en venir aux mains."
+    },
+    {
+     "k": "Interview",
+     "t": "Gia Miller interroge Leon Slater sur son père avec qui il est brouillé ; Matt Hardy vient le soutenir."
+    },
+    {
+     "k": "Backstage",
+     "t": "John Skyler annonce à Santino Marella qu'il veut quitter la TNA ; Santino lui demande d'y réfléchir une semaine."
+    },
+    {
+     "k": "Autre",
+     "t": "Un reportage retrace le parcours de KC Navarro."
+    },
+    {
+     "k": "Promo",
+     "t": "Fabian Aichner revient sur son attaque contre Jason Hotch la semaine passée : il l'a fait « parce qu'il le peut » et se dit le vrai numéro un."
+    },
+    {
+     "k": "Attaque",
+     "t": "Heather Reckless prend le micro, Elayna Black l'interrompt et M by Elegance attaque Heather jusqu'à l'arrivée de la sécurité."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Leon Slater et Rich Swann se font face : Swann parle des doutes qu'il a surmontés, veut gagner le titre pour son fils et promet de battre le « plus jeune champion »."
+    },
+    {
+     "k": "Promo",
+     "t": "En coulisses, Mustafa Ali dit que Slater est un dur, mais pas « LE patron »."
+    },
+    {
+     "k": "Annonce",
+     "t": "Santino Marella annonce une « Championship Edition » la semaine prochaine : Elayna Black contre M by Elegance, AJ Francis contre Jason Hotch, Shayna Baszler contre Indi Hartwell, Rich Swann contre Leon Slater et les Nemeth contre Trey Miguel et TJP, tous avec un titre en jeu."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le main event, les Nemeth attaquent Elijah ; Trey Miguel et TJP viennent le secourir pour finir le show."
+    }
+   ],
+   "s": "PWTorch",
+   "u": "https://www.pwtorch.com/site/2026/12/10/tna-impact-tv-results-12-10-nemeth-vs-elijah-moose-hardy-vs-syx-shotzi-vs-hogan/"
   }
  }
 }
