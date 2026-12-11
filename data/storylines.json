@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
   "items": [
+    {
+      "id": "sting-flair",
+      "d": "2026-12-11",
+      "type": "Rivalité",
+      "t": "Sting contre Ric Flair",
+      "k": "WCW",
+      "years": "1988-2011",
+      "hook": "Le jeune surfeur peroxydé et le « Nature Boy » : pendant plus de vingt ans, Sting et Ric Flair ont été le premier et le dernier chapitre de l'histoire de la WCW.",
+      "txt": [
+        "En 1988, Ric Flair est le roi de la NWA : champion du monde, chef des Four Horsemen, maître du catch à l'ancienne qui fait durer ses matchs et ridiculise ses adversaires. En face, Sting n'est encore qu'un jeune catcheur prometteur, cheveux blonds en brosse et visage peint aux couleurs vives, adoré du public mais sans aucun titre majeur.",
+        "Le 27 mars 1988, lors du tout premier Clash of the Champions, diffusé gratuitement à la télévision pour faire concurrence à WrestleMania IV, Flair met son titre en jeu contre Sting. Personne n'imagine le challenger tenir la distance : il tient pourtant 45 minutes face au champion, jusqu'au match nul. Ce combat, élu meilleur match de l'année par le Wrestling Observer, fait de Sting une vedette du jour au lendemain.",
+        "Deux ans plus tard, le 7 juillet 1990 à la Great American Bash, Sting obtient enfin sa revanche : il renverse la prise du « Figure Four » de Flair en petit paquet et devient champion du monde NWA. Les deux hommes se croisent ensuite pendant toute la décennie, alliés ou ennemis selon les époques : Flair remporte la réunification des titres au Clash of the Champions de 1994, Sting le fait abandonner à World War III en 1995.",
+        "La rivalité devient alors le fil rouge de la WCW. Quand la compagnie, rachetée par la WWF, diffuse son tout dernier Nitro le 26 mars 2001, c'est tout naturellement Sting et Ric Flair qui ferment le rideau, dans un match d'adieu chargé d'émotion, tous les deux saluant le public à la fin comme deux vieux complices.",
+        "Leur histoire ne s'arrête pas là : les deux légendes se retrouvent à la TNA au début des années 2010, où leur dernier affrontement est aussi, pendant plus de dix ans, le dernier match de la carrière de Flair. De Clash of the Champions à la TNA, Sting et Flair ont traversé trois compagnies et plus de deux décennies, ce qui en fait l'une des rivalités les plus longues de l'histoire du catch américain."
+      ],
+      "key": "Le 27 mars 1988, un jeune Sting tient 45 minutes face au champion Ric Flair au premier Clash of the Champions et devient une star en une soirée.",
+      "v": [],
+      "q": [
+        "Ric Flair vs Sting Clash of the Champions 1988",
+        "Sting vs Ric Flair final Nitro 2001"
+      ],
+      "src": [
+        {
+          "n": "EssentiallySports",
+          "u": "https://www.essentiallysports.com/wwe-news-three-decades-three-promotions-everything-you-need-to-know-about-the-iconic-rivalry-between-ric-flair-and-sting/"
+        },
+        {
+          "n": "Wikipédia (Sting)",
+          "u": "https://www.wikipedia.com/wiki/Joker_Sting"
+        },
+        {
+          "n": "WWE.com",
+          "u": "https://www.wwe.com/superstars/sting/sting-important-career-moments"
+        }
+      ]
+    },
     {
       "id": "terry-funk-nwa-1975",
       "d": "2026-12-10",
