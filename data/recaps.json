@@ -1,11 +1,6 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": {
-  "WWE|Raw|2026-10-26": {
-   "txt": "Depuis le Save Mart Center de Fresno. Becky Lynch et Stephanie Vaquer se disputent la place d’aspirante n°1 au titre mondial féminin. Bayley et Lyra Valkyria règlent leurs comptes dans un match sans disqualification, IYO SKY affronte la championne intercontinentale Raquel Rodriguez sans titre en jeu (avec une chance au titre en vue), et Chad Gable et Dragon Lee font équipe contre Big Cass et Ethan Page.",
-   "s": "Sacnilk",
-   "u": "https://www.sacnilk.com/news/wwe_raw_october_26_2026_preview_predictions_match_card_and_more"
-  },
   "WWE|NXT|2026-10-27": {
    "txt": "Dernier épisode avant Halloween Havoc, au Performance Center d’Orlando. Jackson Drake met le titre nord-américain en jeu face à E.K. Prosper. Les demi-finales du Dusty Rhodes Tag Team Classic opposent Brad Baylor et Ricky Smokes à Noam Dar et Romeo Moreno, puis Hank Walker et Tank Ledger à El Hijo de Dr. Wagner Jr. et Galeno. Aussi au programme : Lizzy Rain contre Chantel Monroe et Saquon Shugars contre Sean Legacy.",
    "s": "PWTorch",
@@ -215,6 +210,11 @@
    "txt": "SmackDown pose ses valises à la RAC Arena de Perth, en Australie, à la veille du grand événement du week-end. Le rappeur Lil Yachty passe sur le ring pour affronter Damian Priest en simple. The Miz et Kit Wilson, eux, attendent de découvrir l'identité de leurs adversaires mystères dans un match par équipe.",
    "s": "Khel Now",
    "u": "https://khelnow.com/wwe/wwe-smackdown-next-week-december-11-202612"
+  },
+  "TNA|Impact|2026-12-10": {
+   "txt": "Au programme de ce TNA iMPACT!, un « Walk With Elijah » match entre Elijah et Nic Nemeth, les deux hommes attachés par une sangle de guitare. Moose et Matt Hardy font équipe face à Syx (Joseph Sawyer et Samuel Shaw), et Shotzi Blackheart affronte Kiera Hogan dans un match sans disqualification. Leon Slater et Rich Swann se retrouvent aussi face à face avant leur choc pour le titre.",
+   "s": "PWTorch",
+   "u": "https://www.pwtorch.com/site/2026/12/10/tna-impact-tv-results-12-10-nemeth-vs-elijah-moose-hardy-vs-syx-shotzi-vs-hogan/"
   }
  }
 }
