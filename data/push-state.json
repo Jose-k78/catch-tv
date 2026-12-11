@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T04:17:23.229Z",
+ "at": "2026-12-11T21:17:37.290Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61650-preview-wwe-smackdown-27-novembre-2026": "2026-11-27",
@@ -405,18 +405,35 @@
   "a:https://www.voxcatch.fr/2026/12/10/wwe-wrestlepalooza-2026-france-comment-regarder/": "2026-12-11",
   "a:https://www.catch-arena.com/matt-hardy-salue-le-pari-daew-revolution-et-evoque-un-match-avec-edge-et-christian/": "2026-12-11",
   "a:https://www.catch-arena.com/bully-ray-salue-le-courage-de-thea-hail-en-se-rasant-la-tete-a-nxt/": "2026-12-11",
-  "a:https://www.catch-arena.com/wwe-abandonne-la-storyline-doba-femi-contre-the-vision-apres-son-absence/": "2026-12-11"
+  "a:https://www.catch-arena.com/wwe-abandonne-la-storyline-doba-femi-contre-the-vision-apres-son-absence/": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/61979-la-vente-de-wwe-raw-2027-a-montreal-est-lancee": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62016-oba-femi-pourrait-ne-jamais-revenir-a-la-wwe": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62013-la-wwe-rend-hommage-a-bronson-reed-a-wwe-smackdown-daustralie": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62009-seth-rollins-annonce-son-partenaire-mystere-de-wrestlepalooza": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/resultats/62008-wwe-smackdown-11-decembre-2026": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/61980-preview-aaa-lucha-libre-12-decembre-2026": "2026-12-11",
+  "a:https://www.catch-newz.com/aew/newz/62023-laew-a-devoile-laffiche-de-aew-revolution-2027": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62021-chad-gable-nannule-pas-son-match-a-wwe-wrestlepalooza-malgre-une-blessure": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62022-les-dernieres-altercations-avant-wrestlepalooza-le-kickoff-a-eu-lieu-quelques-heures-apres-smackdown-a-perth": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62020-rhea-ripley-cest-sans-aucun-doute-lun-des-moments-les-plus-speciaux-de-ma-carriere": "2026-12-11",
+  "a:https://www.catch-newz.com/international/newz/62019-trey-miguel-prolonge-son-aventure-avec-la-tna-2027": "2026-12-11",
+  "a:https://www.catch-newz.com/aew/newz/62015-bandido-possiblement-retire-du-aew-continental-classic-2026": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62011-carte-wwe-worlds-collide-doomsday-2026": "2026-12-11",
+  "a:https://www.catch-newz.com/wwe/newz/62012-wwe-worlds-collide-doomsday-sera-diffuse-mercredi": "2026-12-11",
+  "a:https://www.voxcatch.fr/2026/12/11/resultats-wwe-smackdown-11-decembre-2026/": "2026-12-11",
+  "a:https://www.catch-arena.com/wwe-pourrait-enfin-creer-un-hall-of-fame-physique-a-son-nouveau-performance-center/": "2026-12-11",
+  "a:https://www.catch-arena.com/lavenir-doba-femi-a-wwe-raw-reste-incertain-selon-un-rapport-backstage/": "2026-12-11",
+  "a:https://www.catch-arena.com/cody-rhodes-devient-le-nouveau-n1-pretendant-au-titre-undisputed-wwe-a-smackdown/": "2026-12-11",
+  "a:https://www.catch-arena.com/wwe-worlds-collide-doomsday-face-a-aew-dynamite-le-16-decembre-sur-espn/": "2026-12-11",
+  "a:https://www.catch-arena.com/thea-hail-repond-a-un-commentaire-sur-sa-tete-apres-son-nouveau-look-a-nxt/": "2026-12-11",
+  "a:https://www.catch-arena.com/tko-maison-mere-de-wwe-et-ufc-dement-tout-rachat-de-la-f1/": "2026-12-11",
+  "a:https://www.catch-newz.com/international/resultats/62018-tna-impact-10-decembre-2026": "2026-12-11",
+  "ple:NJPW:2026-12-11": "2026-12-11",
+  "poll:p-20261211-ripley-retour": "2026-12-11",
+  "poll:p-20261211-cruz-montana": "2026-12-11",
+  "poll:p-20261211-mania-2030": "2026-12-11",
+  "story:sting-flair": "2026-12-11",
+  "fr:2026-12-11": "2026-12-11"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 20 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "20 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
