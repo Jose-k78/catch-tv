@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Rosters par promotion et par show (ou par division / clan). Sources : The SmackDown Hotel, Wikipédia, sites officiels.",
  "src": {
   "WWE": "https://thesmackdownhotel.com/roster/wwe/",
@@ -350,6 +350,7 @@
     "Shane Taylor",
     "Shawn Dean",
     "Shelton Benjamin",
+    "Steve Maclin",
     "Steven Borden",
     "Swerve Strickland",
     "The Beast Mortos",
@@ -364,6 +365,7 @@
     "Wardlow",
     "Wheeler Yuta",
     "Will Ospreay",
+    "Xavier Woods",
     "Zachary Wentz",
     "Zack Gibson"
    ],
