@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "p-20261212-worlds-end-ladder",
+      "d": "2026-12-12",
+      "type": "",
+      "k": "AEW",
+      "q": "Ladder match pour le titre mondial de la AEW à Worlds End : qui repart avec la ceinture ?",
+      "opts": [
+        "Kyle Fletcher",
+        "MJF"
+      ],
+      "other": false,
+      "end": "2026-12-19"
+    },
+    {
+      "id": "p-20261212-cody-challenger",
+      "d": "2026-12-12",
+      "type": "",
+      "k": "WWE",
+      "q": "Cody Rhodes est le nouveau n°1 prétendant au titre incontesté de la WWE : va-t-il redevenir champion ?",
+      "opts": [
+        "Oui, il reprend le titre",
+        "Non, il échoue encore"
+      ],
+      "other": true,
+      "end": ""
+    },
+    {
+      "id": "p-20261212-oba-femi",
+      "d": "2026-12-12",
+      "type": "",
+      "k": "",
+      "q": "Oba Femi pourrait ne jamais revenir à la WWE : où aimerais-tu le voir catcher ?",
+      "opts": [
+        "Rester à la WWE",
+        "AEW",
+        "NJPW"
+      ],
+      "other": true,
+      "end": ""
+    },
     {
       "id": "p-20261211-ripley-retour",
       "d": "2026-12-11",
@@ -421,34 +461,6 @@
       "end": "2026-12-14"
     },
     {
-      "id": "p-20261202-taya",
-      "d": "2026-12-02",
-      "type": "",
-      "k": "",
-      "q": "Taya Valkyrie a quitté l'AEW : où doit-elle rebondir ?",
-      "opts": [
-        "TNA",
-        "WWE",
-        "AAA"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
-      "id": "p-20261202-puroresu",
-      "d": "2026-12-02",
-      "type": "",
-      "k": "",
-      "q": "Quelle est la plus grande légende de l'histoire du puroresu ?",
-      "opts": [
-        "Giant Baba",
-        "Antonio Inoki",
-        "Mitsuharu Misawa"
-      ],
-      "other": true,
-      "end": ""
-    },
-    {
       "id": "p-20261202-babies",
       "d": "2026-12-02",
       "type": "babies",
@@ -460,19 +472,6 @@
       ],
       "other": false,
       "end": "2026-12-04"
-    },
-    {
-      "id": "p-20261201-rey-dernier",
-      "d": "2026-12-01",
-      "type": "",
-      "k": "WWE",
-      "q": "Rey Mysterio a annoncé son dernier match pour 2027 : qui doit être son ultime adversaire ?",
-      "opts": [
-        "Dominik Mysterio",
-        "Penta"
-      ],
-      "other": true,
-      "end": ""
     },
     {
       "id": "p-20261120-babies",
