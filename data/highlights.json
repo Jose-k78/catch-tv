@@ -1,81 +1,7 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "AEW|Dynamite|2026-11-11": {
-   "res": [
-    "Brodido (Bandido et Brody King) et The New Level (Austin Creed et Kofi) ont fait double décompte à l’extérieur ; Brodido conserve le titre AEW World Trios.",
-    "David Finlay a battu Orange Cassidy.",
-    "Persephone a battu Gypsy Mac.",
-    "Motor City Machine Guns (Alex Shelley et Chris Sabin) ont battu FTR dans le 5e match de leur série et deviennent aspirants n°1 au titre AEW World Tag Team.",
-    "Tommaso Ciampa a battu « Speedball » Mike Bailey et conserve le titre AEW National.",
-    "Jon Moxley et Marina Shafir ont battu Mercedes Moné et Jay White."
-   ],
-   "seg": [
-    {
-     "k": "Backstage",
-     "t": "Images inédites d’Adam Copeland quittant son équipe après Blood and Guts ; il reproche à Ospreay et aux autres d’avoir abandonné."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Face-à-face entre le champion du monde AEW Will Ospreay et Kyle Fletcher : Fletcher gifle Ospreay, qui a le dernier mot."
-    },
-    {
-     "k": "Annonce",
-     "t": "Kazuchika Okada défendra le titre AEW International contre Adam Copeland à Full Gear."
-    },
-    {
-     "k": "Attaque",
-     "t": "Clark Connors attaque Orange Cassidy par surprise après son match."
-    },
-    {
-     "k": "Promo",
-     "t": "Andrade El Ídolo, après avoir perdu le titre National, promet de devenir le premier champion du monde AEW latino."
-    },
-    {
-     "k": "Promo",
-     "t": "Hangman Adam Page et Brodido parlent de leur Texas Death match à Full Gear."
-    },
-    {
-     "k": "Annonce",
-     "t": "Ilja Dragunov défie Tommaso Ciampa pour le titre National à Full Gear ; Ciampa lui fait un doigt d’honneur."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le match mixte, Mercedes Moné attaque Marina Shafir et The Cut s’en prend aux Death Riders ; Orange Cassidy intervient et Moxley lui serre la main, puis Moné frappe Shafir avec sa ceinture."
-    }
-   ],
-   "s": "AEW",
-   "u": "https://www.allelitewrestling.com/post/aew-dynamite-collision-results-november-11-2026"
-  },
-  "AEW|Collision|2026-11-11": {
-   "res": [
-    "Les Young Bucks et « Jungle » Jack Perry ont battu Kevin Knight, Brian Cage et El Clon.",
-    "Wardlow a battu Nick Comoroto.",
-    "El SkyTeam (Místico et Máscara Dorada) ont battu The Swirl (Lee Johnson et Blake Christian) et conserve le titre ROH World Tag Team.",
-    "Queen Aminata a battu Hyan et Skye Blue et conserve le titre TBS."
-   ],
-   "seg": [
-    {
-     "k": "Promo",
-     "t": "Divine Dominion réagit à sa défaite à Blood and Guts."
-    },
-    {
-     "k": "Promo",
-     "t": "Jack Perry et les Young Bucks parlent de leurs matchs à Full Gear."
-    },
-    {
-     "k": "Autre",
-     "t": "Nick Wayne interrompt le match du titre ROH par équipe en affirmant avoir battu Chris Jericho."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le match à trois, Persephone attaque Queen Aminata grâce à une distraction de Britt Baker ; Maya World vient en aide : Aminata défendra le titre TBS contre Persephone et Maya World à Tailgate Brawl."
-    }
-   ],
-   "s": "AEW",
-   "u": "https://www.allelitewrestling.com/post/aew-dynamite-collision-results-november-11-2026"
-  },
   "TNA|Impact|2026-11-12": {
    "res": [
     "Elayna Black a battu Heather By Elegance.",
@@ -1522,6 +1448,57 @@
    ],
    "s": "PWTorch",
    "u": "https://www.pwtorch.com/site/2026/12/10/tna-impact-tv-results-12-10-nemeth-vs-elijah-moose-hardy-vs-syx-shotzi-vs-hogan/"
+  },
+  "WWE|SmackDown|2026-12-11": {
+   "res": [
+    "The Street Profits (Montez Ford et Angelo Dawkins) ont battu The Miz et Kit Wilson (Frog Splash de Ford sur The Miz).",
+    "Paige a battu Blake Monroe par roll-up, après une distraction de Chelsea Green et Tiffany Stratton au bord du ring.",
+    "Cody Rhodes a battu Baron Corbin (Cross Rhodes) et devient aspirant n°1 au titre Undisputed WWE."
+   ],
+   "seg": [
+    {
+     "k": "Autre",
+     "t": "Le show s'ouvre à la RAC Arena de Perth par un salut des dix coups de cloche en hommage à Bronson Reed, suivi d'une vidéo."
+    },
+    {
+     "k": "Retour",
+     "t": "Seth Rollins, en t-shirt Bronson Reed, est encerclé par The 946 ; un homme masqué armé d'une chaise les fait fuir : c'est CM Punk. Rollins et Punk feront équipe face à Cruz Montana et Carmelo Hayes à Wrestlepalooza."
+    },
+    {
+     "k": "Retour",
+     "t": "Les Street Profits font leur retour comme adversaires mystères de The Miz et Kit Wilson, qui se disputent après la défaite."
+    },
+    {
+     "k": "Backstage",
+     "t": "Nia Jax et Lash Legend se plaignent que Charlotte Flair ait obtenu un match de titre ; Tatum Paxley les confronte et Charlotte Flair s'interpose."
+    },
+    {
+     "k": "Attaque",
+     "t": "Lil Yachty ne vient pas affronter Damian Priest et envoie Trick Williams à sa place : la bagarre tourne court, Priest finit en sang et aucun match officiel n'a lieu."
+    },
+    {
+     "k": "Interview",
+     "t": "Cody Rhodes annonce que son match contre Baron Corbin désignera l'aspirant n°1 au titre Undisputed WWE."
+    },
+    {
+     "k": "Promo",
+     "t": "Sami Zayn, avec Johnny Gargano et Candice LeRae, se fait huer et parle de sa défense face à Kevin Owens ; Owens l'interrompt, porte un Stunner à Gargano et esquive un coup de ceinture de Zayn."
+    },
+    {
+     "k": "Backstage",
+     "t": "Rollins et Punk se chamaillent sur leur alliance et sur la musique d'entrée."
+    },
+    {
+     "k": "Backstage",
+     "t": "Scène entre Danhausen et Giulia ; Ricky Saints est éconduit après une réplique de Giulia en japonais."
+    },
+    {
+     "k": "Annonce",
+     "t": "Vidéo pour Gunther contre « The Demon » Finn Bálor à Wrestlepalooza ; Chelsea Green contre Tiffany Stratton est aussi au programme."
+    }
+   ],
+   "s": "Yahoo Sports / Khel Now",
+   "u": "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-results-12-11-215331318.html"
   }
  }
 }
