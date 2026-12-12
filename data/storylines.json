@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
   "items": [
+    {
+      "id": "armageddon-1999-hhh-vince",
+      "d": "2026-12-12",
+      "type": "Fait marquant",
+      "t": "Armageddon 1999 : Triple H contre Vince McMahon",
+      "k": "WWE",
+      "years": "1999-2000",
+      "hook": "Le 12 décembre 1999, un coup de masse et une étreinte dans le ring donnent naissance à l'ère McMahon-Helmsley, qui va régner sur la WWF toute l'année 2000.",
+      "txt": [
+        "Fin 1999, la WWF vit le sommet de l'Attitude Era. Triple H, ancien leader de D-Generation X devenu le grand méchant de la fédération, est en guerre contre son patron Vince McMahon. Aux Survivor Series, il perd le titre de la WWF face au Big Show, et l'intervention de McMahon a pesé dans sa défaite.",
+        "Le 29 novembre 1999, à Raw, Stephanie McMahon doit épouser Test devant les caméras. Au moment des vœux, la musique de Triple H retentit : sur l'écran géant, il montre une vidéo de lui en train d'épouser Stephanie, droguée, quelques jours plus tôt dans une chapelle « drive-in ». La fille du patron est donc déjà sa femme, et le mariage de Test tombe à l'eau.",
+        "Fou de rage, Vince McMahon accepte un match sans disqualification contre son gendre à Armageddon, le premier du nom. L'enjeu est simple : si McMahon gagne, le mariage est annulé ; si Triple H gagne, il obtient un nouveau match pour le titre de la WWF.",
+        "Le 12 décembre 1999, devant plus de 17 000 spectateurs à Sunrise, en Floride, le patron domine longtemps grâce au chariot d'armes apporté par Mankind. Le combat se poursuit jusque sur le parking, au milieu des voitures. À la fin, Stephanie s'empare de la masse pour frapper Triple H… mais hésite. Triple H lui reprend l'arme, frappe son beau-père et l'emporte.",
+        "Le coup de théâtre arrive après le match : Triple H lève la masse vers Stephanie, la laisse tomber, et le couple s'enlace sous les yeux d'un Vince effondré. Tout était prévu : Stephanie s'est servie de Triple H pour se venger de son père, et lui s'est servi d'elle pour prendre le pouvoir.",
+        "C'est le début de l'ère McMahon-Helmsley. Début janvier 2000, Triple H reprend le titre de la WWF au Big Show, reforme DX autour de lui et dirige la fédération avec Stephanie. Leur duo de méchants tout-puissants marque toute l'année 2000, l'une des meilleures de l'histoire de la WWF."
+      ],
+      "key": "Stephanie McMahon hésite avec la masse, Triple H gagne puis l'enlace : le couple avait tout manigancé contre Vince.",
+      "v": [],
+      "q": [
+        "Triple H vs Vince McMahon Armageddon 1999",
+        "Triple H Stephanie McMahon wedding Raw 1999"
+      ],
+      "src": [
+        {
+          "n": "Wikipédia (en) – Armageddon (1999)",
+          "u": "https://en.wikipedia.org/wiki/Armageddon_(1999)"
+        },
+        {
+          "n": "Bleacher Report – Retro Perspective : Triple H vs Vince McMahon",
+          "u": "https://bleacherreport.com/articles/1215053-wwe-retro-perspective-3-triple-h-vs-vince-mcmahon-at-armageddon-1999"
+        }
+      ]
+    },
     {
       "id": "sting-flair",
       "d": "2026-12-11",
