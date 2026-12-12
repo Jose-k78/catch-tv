@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "promotions": {
   "WWE": {
    "c": [
@@ -776,7 +776,10 @@
      "t": "World Tag League — finale",
      "d": "2026-12-13",
      "w": "Kumamoto",
-     "v": "Grand Messe Kumamoto"
+     "v": "Grand Messe Kumamoto",
+     "card": [
+      "Finale du World Tag League : Beast Fang (Boltin Oleg et Aaron Wolf) contre Dangerous Tekkers (Zack Sabre Jr. et Taichi) (les vainqueurs obtiennent un match pour les titres IWGP par équipe)"
+     ]
     },
     {
      "t": "Road to Tokyo Dome",
@@ -1008,7 +1011,10 @@
      "t": "Dream Queendom",
      "d": "2026-12-29",
      "w": "Tokyo",
-     "v": "Ryōgoku Kokugikan"
+     "v": "Ryōgoku Kokugikan",
+     "h": "17:00",
+     "tz": "Asia/Tokyo",
+     "dur": 240
     },
     {
      "t": "New Year Dream",
