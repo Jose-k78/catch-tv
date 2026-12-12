@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2530,6 +2530,27 @@
      "u": "https://www.wrestlinginc.com/2337316/update-steve-maclin-aew-contract/",
      "s": "Wrestling Inc.",
      "d": "2026-12-06",
+     "tr": true
+    }
+   ]
+  },
+  "Julissa Mexa": {
+   "k": "AEW",
+   "a": [
+    "Yulisa León",
+    "Julissa"
+   ],
+   "era": "depuis 2021",
+   "txt": "Catcheuse mexicaine passée par la WWE (NXT, 205 Live) sous le nom de Yulisa León de 2021 à 2023, puis championne de The Crash au Mexique ; elle a signé à la AEW en décembre 2026.",
+   "debut": "2021",
+   "trainer": "Tony Salazar",
+   "teams": "Yulisa León et Valentina Feroz",
+   "news": [
+    {
+     "t": "Julissa Mexa signe à la AEW",
+     "u": "https://www.fightful.com/wrestling/julissa-mexa-signs-with-aew/",
+     "s": "Fightful",
+     "d": "2026-12-09",
      "tr": true
     }
    ]
