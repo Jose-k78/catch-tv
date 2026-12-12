@@ -1,11 +1,6 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": {
-  "WWE|NXT|2026-10-27": {
-   "txt": "Dernier épisode avant Halloween Havoc, au Performance Center d’Orlando. Jackson Drake met le titre nord-américain en jeu face à E.K. Prosper. Les demi-finales du Dusty Rhodes Tag Team Classic opposent Brad Baylor et Ricky Smokes à Noam Dar et Romeo Moreno, puis Hank Walker et Tank Ledger à El Hijo de Dr. Wagner Jr. et Galeno. Aussi au programme : Lizzy Rain contre Chantel Monroe et Saquon Shugars contre Sean Legacy.",
-   "s": "PWTorch",
-   "u": "https://www.pwtorch.com/site/2026/10/27/nxt-preview-10-27-announced-matches-location-how-to-watch/"
-  },
   "WWE|PLE|2026-10-31": {
    "txt": "Au Performance Center d’Orlando. Kelani Jordan défend le titre féminin de NXT face à Wren Sinclair, et Grayson Waller met le titre de NXT en jeu contre Tony D’Angelo ou Myles Borne. Carte encore susceptible d’évoluer.",
    "s": "Wikipédia",
@@ -192,9 +187,9 @@
    "u": "https://www.sacnilk.com/news/wwe-raw-120726-predictions-preview-match-card-and-how-to-watch"
   },
   "WWE|PLE|2026-12-12": {
-   "txt": "Wrestlepalooza fait étape à la RAC Arena de Perth, en Australie. Pour l'instant, un seul match est officiel : Ethan Page met en jeu le titre Intercontinental face à Chad Gable. Le main event reste à annoncer et la carte doit se remplir pendant Raw et SmackDown cette semaine.",
-   "s": "The SmackDown Hotel",
-   "u": "https://www.thesmackdownhotel.com/events-results/ppv-special/wwe-wrestlepalooza-2026"
+   "txt": "Wrestlepalooza se tient à la RAC Arena de Perth, en Australie. Sami Zayn met en jeu le titre Undisputed WWE face à Kevin Owens, Tiffany Stratton défend le titre féminin de la WWE contre Chelsea Green et Ethan Page remet le titre Intercontinental en jeu face à Chad Gable. Gunther affronte « The Demon » Finn Bálor, et Seth Rollins s'associe à CM Punk contre Cruz Montana et Carmelo Hayes de The 946.",
+   "s": "Yahoo Sports",
+   "u": "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-results-12-11-215331318.html"
   },
   "WWE|NXT|2026-12-08": {
    "txt": "Dernier NXT avant TLC, en direct du WWE Performance Center d'Orlando. DarkState et BirthRight s'affrontent pour devenir aspirants aux titres AAA par équipe de trois, détenus par Los Perros del Mal, avec un match à la clé à TLC. Dans le cadre du John Cena Classic, Kendal Grey et Wren Sinclair font équipe contre les championnes Kelani Jordan et Izzi Dame, avant leurs matchs pour les titres à TLC, et Tony D'Angelo et Myles Borne doivent régler leurs comptes.",
@@ -215,6 +210,26 @@
    "txt": "Au programme de ce TNA iMPACT!, un « Walk With Elijah » match entre Elijah et Nic Nemeth, les deux hommes attachés par une sangle de guitare. Moose et Matt Hardy font équipe face à Syx (Joseph Sawyer et Samuel Shaw), et Shotzi Blackheart affronte Kiera Hogan dans un match sans disqualification. Leon Slater et Rich Swann se retrouvent aussi face à face avant leur choc pour le titre.",
    "s": "PWTorch",
    "u": "https://www.pwtorch.com/site/2026/12/10/tna-impact-tv-results-12-10-nemeth-vs-elijah-moose-hardy-vs-syx-shotzi-vs-hogan/"
+  },
+  "WWE|NXT|2026-12-12": {
+   "txt": "NXT TLC a lieu au WWE Performance Center d'Orlando, avec tables, échelles et chaises au menu. Grayson Waller défend le titre de NXT contre Mason Rook, Kelani Jordan et Kendal Grey se disputent le titre féminin dans un match TLC, et Jackson Drake met le titre North American en jeu face à Zilla Fatu. Les titres par équipe se jouent dans un TLC à trois équipes, le titre North American féminin dans une élimination à cinq, et les titres AAA World Trios sont aussi en jeu.",
+   "s": "WWE",
+   "u": "https://www.wwe.com/shows/nxtple/nxt-tlc-2026"
+  },
+  "NJPW|PLE|2026-12-13": {
+   "txt": "La World Tag League 2026 se termine au Grand Messe de Kumamoto. Les deux meilleures équipes du tournoi s'y affrontent en finale pour remporter la ligue par équipe de la NJPW et viser les titres IWGP par équipe au Tokyo Dome.",
+   "s": "The SmackDown Hotel",
+   "u": "https://www.thesmackdownhotel.com/events-results/ppv-special/njpw-world-tag-league-2026-finals"
+  },
+  "AEW|PLE|2026-12-19": {
+   "txt": "Worlds End pose ses échelles au Target Center de Minneapolis. Kyle Fletcher et MJF se disputent le titre mondial de la AEW, laissé vacant, dans un ladder match. Les Young Bucks affrontent les Motor City Machine Guns pour les titres mondiaux par équipe, Wrathlander et les Brawling Birds s'opposent en Falls Count Anywhere pour les titres féminins par équipe, et le Continental Classic connaît ses demi-finales et sa finale le même soir.",
+   "s": "Fightful",
+   "u": "https://www.fightful.com/?p=342020"
+  },
+  "AAA|PLE|2026-12-19": {
+   "txt": "Guerra de Titanes revient à l'Arena Guadalajara. El Grande Americano défend le Megacampeonato de la AAA face à Dominik Mysterio dans un lumberjack match, et une finale à quatre, avec Jack Cartwheel, Decibel et Takuma, désigne l'aspirant n°1 au titre mondial Cruiserweight.",
+   "s": "Khel Now",
+   "u": "https://khelnow.com/wwe/matches-announced-wwe-x-aaa-guerra-de-titanes-202612"
   }
  }
 }
