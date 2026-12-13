@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": {
   "WWE|PLE|2026-10-31": {
    "txt": "Au Performance Center d’Orlando. Kelani Jordan défend le titre féminin de NXT face à Wren Sinclair, et Grayson Waller met le titre de NXT en jeu contre Tony D’Angelo ou Myles Borne. Carte encore susceptible d’évoluer.",
@@ -20,11 +20,6 @@
    "txt": "À l’EBARA WAVE Arena Ota, à Tokyo. Suzu Suzuki défend le World of Stardom Championship face à Starlight Kid, et un match mixte oppose Natsupoi et Shingo Takagi à Yuna Mizumori et Hirooki Goto.",
    "s": "Stardom (site officiel)",
    "u": "https://wwr-stardom.com/en/news/261011card2/"
-  },
-  "AEW|Dynamite|2026-10-28": {
-   "txt": "Dynamite prend ses quartiers au Chaifetz Arena de Saint-Louis pour l’édition spéciale Fright Night d’Halloween. Darby Allin met son titre TNT en jeu face à Josh Alexander, tandis que Persephone défend le titre TBS contre Queen Aminata. Les Motor City Machine Guns et FTR disputent le troisième match de leur série au meilleur des cinq, un rendez-vous qui peut peser lourd dans la suite de leur rivalité.",
-   "s": "ProWrestling.net",
-   "u": "https://prowrestling.net/site/2026/10/26/aew-dynamite-preview-the-fright-night-edition-2/"
   },
   "TNA|Impact|2026-10-29": {
    "txt": "Cet épisode d’Impact, enregistré au Dothan Civic Center (Alabama), met deux titres en jeu. Amazing Red défend le titre de la X Division contre Cedric Alexander, et M by Elegance remet le titre Knockouts TV en jeu face à Jada Stone. Au programme aussi : Elijah contre Ryan Nemeth et John Skyler contre AJ Francis.",
@@ -230,6 +225,16 @@
    "txt": "Guerra de Titanes revient à l'Arena Guadalajara. El Grande Americano défend le Megacampeonato de la AAA face à Dominik Mysterio dans un lumberjack match, et une finale à quatre, avec Jack Cartwheel, Decibel et Takuma, désigne l'aspirant n°1 au titre mondial Cruiserweight.",
    "s": "Khel Now",
    "u": "https://khelnow.com/wwe/matches-announced-wwe-x-aaa-guerra-de-titanes-202612"
+  },
+  "WWE|Raw|2026-12-14": {
+   "txt": "Raw vit une soirée double : une première émission depuis la RAC Arena de Perth, au lendemain de Wrestlepalooza, puis la toute première « John Cena Classic » au complexe ESPN Wide World of Sports, près d'Orlando, à l'heure habituelle de Raw. Stephanie Vaquer affronte Bayley pour désigner la prochaine aspirante au titre féminin mondial de Liv Morgan, et les suites de Wrestlepalooza sont au programme.",
+   "s": "Khel Now",
+   "u": "https://khelnow.com/wwe/wwe-raw-next-week-december-14-202612"
+  },
+  "AEW|Collision|2026-12-12": {
+   "txt": "Collision « Winter Is Coming », enregistré à l'Arena Monterrey au Mexique, met quatre titres en jeu à une semaine de Worlds End. Ilja Dragunov défend le titre AEW National contre Josh Alexander, Wrathlander remettent le titre féminin par équipe en jeu face à Athena et Billie Starkz, les Motor City Machine Guns font équipe avec les Young Bucks, et Darby Allin s'associe à Steve Borden.",
+   "s": "PWTorch",
+   "u": "https://www.pwtorch.com/site/2026/12/12/aew-winter-is-coming-collision-results-12-12-dragunov-vs-josh-alexander-for-national-title-wrathlander-defend-tag-titles-against-athena-starkz-mcmg-team-with-young-bucks-new-level-s/"
   }
  }
 }
