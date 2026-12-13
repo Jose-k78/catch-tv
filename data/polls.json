@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "p-20261213-doomsday",
+      "d": "2026-12-13",
+      "type": "",
+      "k": "",
+      "q": "Mercredi 16 décembre, WWE Worlds Collide Doomsday face à AEW Dynamite : lequel vas-tu regarder ?",
+      "opts": [
+        "Worlds Collide Doomsday",
+        "AEW Dynamite",
+        "Les deux"
+      ],
+      "other": false,
+      "end": "2026-12-16"
+    },
+    {
+      "id": "p-20261213-gable-ic",
+      "d": "2026-12-13",
+      "type": "",
+      "k": "WWE",
+      "q": "Chad Gable a récupéré le titre Intercontinental à Wrestlepalooza : qui doit être son prochain challenger ?",
+      "opts": [
+        "Un ancien champion",
+        "Une nouvelle star"
+      ],
+      "other": true,
+      "end": ""
+    },
+    {
+      "id": "p-20261213-balor-gunther",
+      "d": "2026-12-13",
+      "type": "",
+      "k": "WWE",
+      "q": "Finn Balor a battu Gunther à Wrestlepalooza : la rivalité doit-elle continuer ?",
+      "opts": [
+        "Oui, une revanche",
+        "Non, c'est réglé"
+      ],
+      "other": false,
+      "end": ""
+    },
     {
       "id": "p-20261212-worlds-end-ladder",
       "d": "2026-12-12",
@@ -419,46 +459,6 @@
       ],
       "other": false,
       "end": ""
-    },
-    {
-      "id": "p-20261203-asuka-star",
-      "d": "2026-12-03",
-      "type": "",
-      "k": "WWE",
-      "q": "Selon Asuka, il est plus difficile de devenir une star à la WWE aujourd'hui : tu es d'accord ?",
-      "opts": [
-        "Oui, c'est plus dur qu'avant",
-        "Non, c'est plus facile",
-        "C'est pareil"
-      ],
-      "other": false,
-      "end": ""
-    },
-    {
-      "id": "p-20261203-toyota-mone",
-      "d": "2026-12-03",
-      "type": "match",
-      "k": "",
-      "q": "Dream match : Manami Toyota contre Mercedes Moné, qui gagne ?",
-      "opts": [
-        "Manami Toyota",
-        "Mercedes Moné"
-      ],
-      "other": false,
-      "end": "2026-12-06"
-    },
-    {
-      "id": "p-20261202-cena-classic",
-      "d": "2026-12-02",
-      "type": "",
-      "k": "WWE",
-      "q": "Qui remportera le tout premier John Cena Classic, le 14 décembre ?",
-      "opts": [
-        "Cody Rhodes",
-        "Zilla Fatu"
-      ],
-      "other": true,
-      "end": "2026-12-14"
     },
     {
       "id": "p-20261202-babies",
