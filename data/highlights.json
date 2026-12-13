@@ -1,80 +1,7 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "TNA|Impact|2026-11-12": {
-   "res": [
-    "Elayna Black a battu Heather By Elegance.",
-    "Apex (Shayna Baszler et Zoey Serrano) ont battu The King Bees (Charity King et Danni Bee).",
-    "Moose a battu Samuel Shaw par disqualification.",
-    "Mustafa Ali a battu Frankie Kazarian.",
-    "Nic Nemeth a battu Harley Hudson."
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "Santino ajoute The Nemeths au match Matt Hardy et Moose contre syX à Destination X, qui devient un match pour les titres TNA World Tag Team."
-    },
-    {
-     "k": "Backstage",
-     "t": "Brian Johnson interrompt Daria Rae au téléphone ; elle estime qu'ils sont partis du mauvais pied à cause de Santino et craint les critiques d'Indi Hartwell aux commentaires."
-    },
-    {
-     "k": "Promo",
-     "t": "syX avertissent Hardy et Moose ainsi que The Nemeths."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "John Hotch parle de la meilleure période de sa carrière ; Expressions et AJ Francis l'interrompent et AJ Francis vise le titre TNA International."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le match de Moose, syX l'attaquent et Matt Hardy vient à son secours."
-    },
-    {
-     "k": "Backstage",
-     "t": "Heather By Elegance demande pourquoi elle n'est pas en couverture du magazine avec M By Elegance et lui demande son aide pour gagner l'Ultimate X des Knockouts."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Nic Nemeth s'emporte contre Santino, qui lui impose de défendre les titres par équipe à Destination X ; Santino ajoute un enjeu pour Elijah à leur match de la soirée."
-    },
-    {
-     "k": "Promo",
-     "t": "The System affirment être sur la même longueur d'onde ; Xia Brookside annonce l'arrivée des Righteous."
-    },
-    {
-     "k": "Autre",
-     "t": "Court documentaire sur Trey Miguel et Leon Slater avant Destination X."
-    },
-    {
-     "k": "Annonce",
-     "t": "Harley Hudson et Mila Moore rejoignent The Dollhouse."
-    }
-   ],
-   "s": "Fightful",
-   "u": "https://www.fightful.com/wrestling-news/tna-impact-results-11-12-nic-nemeth-elijah-moose-compete"
-  },
-  "ROH|ROH TV|2026-11-12": {
-   "res": [
-    "The Premier Athletes (Ariya Daivari et Tony Nese) ont battu Serpentico et Orlando Colon.",
-    "Lee Moriarty a battu A.R. Fox et conserve le titre ROH Pure.",
-    "Athena a battu B3CCA dans un match Proving Ground pour le titre ROH Women's World.",
-    "Bryan Keith a battu Matt Mako.",
-    "Shane Taylor et Tehuti Miles ont battu Kiran Grey et Darian Bengston.",
-    "The Infantry (Capt. Shawn Dean et Carlie Bravo) ont battu Isaiah Broner et Ren Jones.",
-    "Robyn Renegade a battu Sirena Linton.",
-    "Bandido a battu Bishop Kaun et conserve le titre ROH World."
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "Après le match de Robyn Renegade, Big Boom AJ et QT Marshall défient RPG Vice pour AEW Full Gear."
-    }
-   ],
-   "s": "Fightful",
-   "u": "https://www.fightful.com/wrestling-news/roh-tv-results-11-12-multiple-title-matches"
-  },
   "WWE|SmackDown|2026-11-13": {
    "res": [
     "Le match pour le titre WWE Tag Team entre MFT (Tama Tonga et Talla Tonga) et Bakusai (Shinsuke Nakamura et Kyoki) s'est terminé en no contest après l'intervention des War Raiders : MFT conserve le titre WWE Tag Team.",
@@ -1499,6 +1426,114 @@
    ],
    "s": "Yahoo Sports / Khel Now",
    "u": "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-results-12-11-215331318.html"
+  },
+  "ROH|ROH TV|2026-12-10": {
+   "res": [
+    "The Spanish Announce Project (Serpentico et Angelico) ont battu Jak Calloway et Oli Summers.",
+    "Zayda Steel a battu VertVixen.",
+    "Dark Order (John Silver et Alex Reynolds) ont battu MxM Collection (Mason Madden et Mansoor).",
+    "Action Andretti a battu Cappuccino Jones.",
+    "Dani Luna a battu Frankie B.",
+    "Hechicero a battu Jimmy House.",
+    "The Rascalz (Dezmond Xavier, Zachary Wentz et Myron Reed), Mistico et Mascara Dorada ont battu RPG Vice (Trent Beretta et Rocky Romero) et The Lethal Twist (Jay Lethal, Blake Christian et Lee Johnson)."
+   ],
+   "seg": [
+    {
+     "k": "Promo",
+     "t": "Deonna Purrazzo annonce que son open challenge pour le titre Pure féminin continue."
+    },
+    {
+     "k": "Promo",
+     "t": "Adam Priest se dit prêt à défendre le titre TV ; Action Andretti, lui, estime qu'on lui a volé ce titre."
+    },
+    {
+     "k": "Annonce",
+     "t": "Lio Rush et Charles Crowley forment le « Blacheart Circus »."
+    },
+    {
+     "k": "Promo",
+     "t": "Mark Davis promet que la Don Callis Family va dominer le monde ; Mina Shirakawa annonce qu'elle va faire des vagues."
+    },
+    {
+     "k": "Retour",
+     "t": "Une vidéo annonce le retour de Preston Vance au sein du Dark Order ; Marcus Mathers affirme qu'il est à ROH pour rester."
+    }
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines/"
+  },
+  "AEW|Collision|2026-12-12": {
+   "res": [
+    "Kazuchika Okada et Mark Davis ont battu Darby Allin et Steven Borden (Rainmaker d'Okada sur Borden, après une intervention de Wardlow).",
+    "Queen Aminata et Thunder Rosa ont battu Candela et VertVixen.",
+    "The Young Bucks, Motor City Machine Guns et Jack Perry ont battu The Lethal Twist et RPG Vice (tombé des Machine Guns sur Trent Beretta).",
+    "Mistico et Mascara Dorada ont battu The Rascalz et conservent le titre ROH par équipe.",
+    "The Dangerous New Level ont battu The Beast Mortos, Black Tiger et Rugido et conservent le titre AEW World Trios.",
+    "Wrathlander ont battu Athena et Billie Starkz et conservent le titre féminin AEW par équipe (tombé de Cameron sur Starkz).",
+    "Andrade El Idolo et Mike Bailey ont battu Los Hermanos Calavera.",
+    "Ilja Dragunov a battu Josh Alexander et conserve le titre AEW National (D-Bomb)."
+   ],
+   "seg": [
+    {
+     "k": "Attaque",
+     "t": "Wardlow distrait l'arbitre, retire une protection de coin et projette Darby Allin dans le coin à nu, ce qui coûte le match à Allin et Borden."
+    },
+    {
+     "k": "Autre",
+     "t": "Après leur victoire, les Young Bucks et les Machine Guns manquent de se battre, avant que Jack Perry ne s'interpose."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le match pour les titres Trios, Brian Cage, Mark Davis et Jake Doyle attaquent les champions ; Don Callis annonce un défi pour Worlds End."
+    },
+    {
+     "k": "Annonce",
+     "t": "Jamie Hayter et Alex Windsor (Brawling Birds) applaudissent avec ironie Wrathlander et lancent un match Falls Count Anywhere pour Worlds End."
+    },
+    {
+     "k": "Attaque",
+     "t": "Wardlow, désigné aspirant de la Don Callis Family au titre TNT de Darby Allin, lui inflige deux powerbombs ; Callis lui verse de la tequila dessus."
+    },
+    {
+     "k": "Annonce",
+     "t": "Carte de Worlds End (19 déc., Minneapolis) : MJF contre Kyle Fletcher en match à l'échelle pour le titre mondial AEW vacant, Young Bucks contre Machine Guns pour le titre par équipe, Mercedes Moné contre Starlight Kid."
+    }
+   ],
+   "s": "POST Wrestling",
+   "u": "https://www.postwrestling.com/2026/12/12/aew-collision-winter-is-coming-results-trios-title-match-set-for-worlds-end-wardlow-targets-allin/"
+  },
+  "WWE|PLE|2026-12-12": {
+   "res": [
+    "Sami Zayn a battu Kevin Owens et conserve le titre Undisputed WWE, avec l'aide de Johnny Gargano et Candice LeRae.",
+    "Chad Gable a battu Ethan Page et remporte le titre Intercontinental.",
+    "Finn Bálor (en « The Demon ») a battu Gunther.",
+    "Tiffany Stratton a battu Chelsea Green et conserve le titre féminin WWE, après une intervention de Blake Monroe.",
+    "The 946 (Carmelo Hayes et Cruz Montana) ont battu Seth Rollins et CM Punk."
+   ],
+   "seg": [
+    {
+     "k": "Autre",
+     "t": "Wrestlepalooza s'ouvre à la RAC Arena de Perth par un hommage à Bronson Reed (Jermaine Haley), avec une vidéo racontée par Rhea Ripley, qui le décrit comme son « grand frère du catch »."
+    },
+    {
+     "k": "Attaque",
+     "t": "Dès le début du match de championnat, Kevin Owens met Johnny Gargano hors course avec une powerbomb sur le tablier ; Gargano revient plus tard sauver Sami Zayn."
+    },
+    {
+     "k": "Attaque",
+     "t": "Blake Monroe s'en prend à Chelsea Green pendant le match pour le titre féminin."
+    },
+    {
+     "k": "Retour",
+     "t": "Finn Bálor ressort son personnage de « The Demon » pour affronter Gunther."
+    },
+    {
+     "k": "Attaque",
+     "t": "Royce Keys met K.O. Seth Rollins pendant la soirée."
+    }
+   ],
+   "s": "ESPN",
+   "u": "https://www.espn.com/wwe/story/_/id/50747180/wwe-wrestlepalooza-2026-live-results-analysis"
   }
  }
 }
