@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "promotions": {
   "WWE": {
    "c": [
@@ -346,11 +346,24 @@
      "w": "Guadalajara",
      "v": "Arena Guadalajara",
      "h": "19:00",
-     "tz": "America/Mexico_City",
+     "tz": "America/New_York",
      "dur": 180,
      "card": [
       "Lumberjack match, titre Mega de la AAA : El Grande Americano contre Dominik Mysterio",
-      "Finale à quatre, aspirant n°1 au titre mondial Cruiserweight de la AAA : Jack Cartwheel contre Decibel contre Takuma contre à déterminer"
+      "Finale à quatre, aspirant n°1 au titre mondial Cruiserweight de la AAA : Jack Cartwheel contre Decibel contre Takuma contre Hipersónico"
+     ]
+    },
+    {
+     "t": "Guerra de Titanes — 2e partie",
+     "d": "2026-12-26",
+     "w": "Guadalajara",
+     "v": "Arena Guadalajara",
+     "h": "19:00",
+     "tz": "America/New_York",
+     "dur": 180,
+     "card": [
+      "Titre Reina de Reinas de la AAA : La Catalina contre Flammer contre La Hiedra",
+      "Titre latino-américain de la AAA : La Parka contre Daga"
      ]
     }
    ],
@@ -805,6 +818,7 @@
       "Titre IWGP Global Heavyweight : Gabe Kidd contre Yuya Uemura",
       "Titre mondial poids lourd du CMLL : Zack Sabre Jr. contre Hechicero",
       "Titre IWGP Junior Heavyweight : YOH contre SHO (le perdant quitte NJPW ou House of Torture)",
+      "Titres IWGP Junior Heavyweight par équipe : Místico et partenaire à déterminer contre Unbound Co. (Taiji Ishimori et Robbie X) contre Ichiban Sweet Boys (Robbie Eagles et Kosei Fujita)",
       "Will Ospreay contre Callum Newman",
       "Unbound Deathmatch : Shingo Takagi contre Jon Moxley",
       "Ryohei Oiwa contre MJF"
