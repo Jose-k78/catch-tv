@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
   "items": [
+    {
+      "id": "sheamus-tlc-2009",
+      "d": "2026-12-13",
+      "type": "Anecdote",
+      "t": "TLC 2009 : Sheamus champion de la WWE en six mois",
+      "k": "WWE",
+      "years": "2009",
+      "hook": "Le 13 décembre 2009, un nouveau venu irlandais arrivé à l'été fait tomber John Cena à travers une table et décroche le titre suprême.",
+      "txt": [
+        "À l'été 2009, Sheamus fait ses débuts dans la division ECW de la WWE. Le grand Irlandais au teint pâle et au style brutal enchaîne les victoires rapides, puis passe à Raw à l'automne, où il se fait remarquer en tabassant des adversaires et même du personnel.",
+        "Le 23 novembre 2009, Jesse Ventura, invité de Raw, organise une « Breakthrough Battle Royal » réservée aux catcheurs qui n'ont jamais eu leur chance au sommet. Sheamus l'emporte en éliminant en dernier Kofi Kingston et gagne un match pour le titre de la WWE contre John Cena au tout premier show TLC.",
+        "Lors de la signature du contrat, Sheamus attaque Cena et le projette à travers la table. Ventura décide alors que le match de championnat sera un Tables match : le premier qui passe son adversaire à travers une table gagne.",
+        "Le 13 décembre 2009, à l'AT&T Center de San Antonio, le match tourne court de façon inattendue : Sheamus bascule de la troisième corde vers l'extérieur et Cena passe à travers une table. Sheamus est déclaré vainqueur et devient le premier Irlandais champion de la WWE, à peine six mois après son arrivée.",
+        "Ce soir-là, les nouvelles têtes sont à l'honneur : Drew McIntyre prend aussi le titre Intercontinental à John Morrison, tandis que D-Generation X conserve les titres unifiés par équipe face à JeriShow dans un match TLC. La victoire de Sheamus, jugée très précipitée à l'époque, lance pourtant une carrière qui fera de lui un pilier de la WWE pendant plus de quinze ans."
+      ],
+      "key": "Sheamus et Cena basculent ensemble hors du ring, Cena traverse la table : le nouveau venu est champion de la WWE.",
+      "v": [],
+      "q": [
+        "Sheamus vs John Cena TLC 2009 tables match",
+        "Breakthrough Battle Royal Raw 2009"
+      ],
+      "src": [
+        {
+          "n": "Wikipédia (en) – TLC: Tables, Ladders & Chairs (2009)",
+          "u": "https://en.wikipedia.org/wiki/TLC:_Tables,_Ladders_%26_Chairs_(2009)"
+        },
+        {
+          "n": "WWE.com – Sheamus def. John Cena",
+          "u": "https://www.wwe.com/shows/wwetlc/history/2009/matches/sheamus-cena"
+        },
+        {
+          "n": "Bleacher Report",
+          "u": "https://bleacherreport.com/articles/308183-counting-his-lucky-charms-sheamus-wins-the-wwe-championship-at-tlc"
+        }
+      ]
+    },
     {
       "id": "armageddon-1999-hhh-vince",
       "d": "2026-12-12",
