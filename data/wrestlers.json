@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2552,6 +2552,43 @@
      "s": "Fightful",
      "d": "2026-12-09",
      "tr": true
+    }
+   ]
+  },
+  "Dean Malenko": {
+   "k": "WCW · ECW · WWF",
+   "a": [
+    "Ciclope"
+   ],
+   "era": "1985–2001",
+   "disc": true,
+   "txt": "Technicien américain surnommé « l'homme aux 1 000 prises », passé par le Japon, l'ECW puis la WCW, où il a dominé la division Cruiserweight à la fin des années 1990. Il est ensuite devenu producteur à la WWE puis à la AEW. Il a notamment été 4 fois champion Cruiserweight de la WCW et 2 fois champion TV de l'ECW.",
+   "nick": "The Iceman, The Man of 1,000 Holds",
+   "from": "Tampa, Floride",
+   "ht": "1,78 m",
+   "wt": "96 kg",
+   "debut": "1985",
+   "trainer": "Boris Malenko",
+   "fin": "Cloverleaf",
+   "tt": [
+    {
+     "t": "WWF Light Heavyweight Championship",
+     "k": "WWE",
+     "x": 2
+    }
+   ],
+   "ref": [
+    {
+     "t": "Dean Malenko contre Ultimo Dragon — titre Cruiserweight",
+     "ev": "Clash of the Champions XXXIV, 1997"
+    },
+    {
+     "t": "Dean Malenko contre Chris Jericho — titre Cruiserweight",
+     "ev": "Slamboree, 1998"
+    },
+    {
+     "t": "Dean Malenko contre Eddie Guerrero — 2 tombés sur 3",
+     "ev": "ECW, 1995"
     }
    ]
   }
