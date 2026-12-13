@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Membres tenus à jour par la mise à jour du soir (19 h 23).",
  "items": {
   "946": {
@@ -3864,6 +3864,20 @@
     "Místico",
     "Máscara Dorada"
    ]
+  },
+  "ichiban-sweet-boys": {
+   "n": "Ichiban Sweet Boys",
+   "lg": "",
+   "k": "NJPW",
+   "y": "",
+   "on": 1,
+   "m": [
+    "Kosei Fujita",
+    "Robbie Eagles"
+   ],
+   "ex": [],
+   "a": [],
+   "ref": []
   }
  }
 }
