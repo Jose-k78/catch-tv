@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -312,13 +312,19 @@
    "k": "WWE",
    "show": "Raw",
    "n": "Intercontinental Championship",
-   "c": "Ethan Page",
+   "c": "Chad Gable",
    "who": [
-    "Ethan Page"
+    "Chad Gable"
    ],
-   "since": "2026-11-02",
-   "ev": "Raw",
+   "since": "2026-12-12",
+   "ev": "Wrestlepalooza",
    "hist": [
+    {
+     "c": "Ethan Page",
+     "d": "2026-11-02",
+     "ev": "Raw",
+     "j": 40
+    },
     {
      "c": "Chad Gable",
      "who": [
@@ -329,16 +335,10 @@
      "j": 92
     }
    ],
-   "src": "Fightful",
-   "u": "https://www.fightful.com/wrestling/wwe-raw-results-11-2-2026-solo-sikoa-vs-royce-keys-john-cena-roman-reigns-more/",
-   "defs": [
-    {
-     "d": "2026-11-23",
-     "ev": "Raw",
-     "vs": "Rey Fenix"
-    }
-   ],
-   "def": 1
+   "src": "ESPN",
+   "u": "https://www.espn.com/wwe/story/_/id/50747180/wwe-wrestlepalooza-2026-live-results-analysis",
+   "defs": [],
+   "def": 0
   },
   {
    "id": "wwe-wic",
@@ -489,6 +489,11 @@
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "Wrestlepalooza",
+     "vs": "Kevin Owens"
+    },
+    {
      "d": "2026-10-30",
      "ev": "SmackDown",
      "vs": "Trick Williams"
@@ -499,7 +504,7 @@
      "vs": "Je’Von Evans"
     }
    ],
-   "def": 2
+   "def": 3
   },
   {
    "id": "wwe-wc",
@@ -522,8 +527,14 @@
    ],
    "src": "WWE.com",
    "u": "https://www.wwe.com/complete-crown-jewel-2026-results",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-12-12",
+     "ev": "Wrestlepalooza",
+     "vs": "Chelsea Green"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "wwe-us",
@@ -1107,12 +1118,17 @@
    "u": "https://wrestlepurists.com/aew-full-gear-2026-results-mjf-returns-will-ospreay-retains/",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "Collision",
+     "vs": "Josh Alexander"
+    },
+    {
      "d": "2026-11-21",
      "ev": "Collision",
      "vs": "El Clon"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "aew-tag",
@@ -1172,12 +1188,17 @@
    "u": "https://wrestlepurists.com/aew-full-gear-2026-results-mjf-returns-will-ospreay-retains/",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "Collision",
+     "vs": "The Beast Mortos, Black Tiger et Rugido"
+    },
+    {
      "d": "2026-11-26",
      "ev": "Collision",
      "vs": "Josh Alexander, Hechicero et Rocky Romero"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "aew-wtag",
@@ -1212,12 +1233,17 @@
    "u": "https://wrestlepurists.com/aew-full-gear-2026-results-mjf-returns-will-ospreay-retains/",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "Collision",
+     "vs": "Athena et Billie Starkz"
+    },
+    {
      "d": "2026-11-25",
      "ev": "Dynamite",
      "vs": "Divine Dominion (Megan Bayne et Lena Kross)"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "tna-world",
@@ -2409,6 +2435,11 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Ring_of_Honor",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "Collision",
+     "vs": "The Rascalz (Dezmond Xavier et Myron Reed)"
+    },
+    {
      "d": "2026-12-04",
      "ev": "Final Battle",
      "vs": "Don Callis Family (Brian Cage et El Clon)"
@@ -2424,7 +2455,7 @@
      "vs": "The Swirl (Lee Johnson et Blake Christian)"
     }
    ],
-   "def": 3
+   "def": 4
   },
   {
    "id": "roh-six",
