@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T03:12:24.012Z",
+ "at": "2026-12-13T18:18:31.570Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/resultats/61695-wwe-survivor-series-wargames-2026": "2026-11-29",
@@ -419,18 +419,36 @@
   "a:https://www.catch-arena.com/tiffany-stratton-conserve-son-titre-feminin-wwe-apres-wrestlepalooza-a-smackdown/": "2026-12-13",
   "a:https://www.catch-arena.com/aew-annonce-la-poursuite-du-continental-classic-apres-wrestlepalooza-2026/": "2026-12-13",
   "a:https://www.catch-arena.com/nxt-tlc-2026-kelani-jordan-et-kendal-grey-en-match-tlc-pour-le-titre-feminin/": "2026-12-13",
-  "c:NJPW:2026-12-13:ttr85l": "2026-12-13"
+  "c:NJPW:2026-12-13:ttr85l": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/newz/62074-chad-gable-et-la-knight-sajoutent-au-programme-de-wwe-raw-du-14-decembre": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/newz/62073-trick-williams-challenge-damian-priest-pour-smackdown-le-18-decembre": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/newz/62064-izzi-dame-et-the-culling-cest-vraiment-termine": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/newz/62063-le-second-regne-de-chad-gable-sera-t-il-meilleur-que-le-premier": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/newz/62061-preview-wwe-raw-14-decembre-2026": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/newz/62060-kendal-grey-retrouve-son-championnat-a-nxt-tlc-2026": "2026-12-13",
+  "a:https://www.catch-newz.com/aew/newz/61640-carte-aew-worlds-end-2026": "2026-12-13",
+  "a:https://www.catch-newz.com/international/resultats/62066-resultats-de-la-finale-de-la-njpw-world-tag-league-2026": "2026-12-13",
+  "a:https://www.catch-newz.com/international/newz/62065-la-njpw-world-tag-league-2026-rend-son-verdict": "2026-12-13",
+  "a:https://www.catch-arena.com/triple-h-admet-la-fin-du-kayfabe-meme-les-enfants-savent-que-cest-du-catch/": "2026-12-13",
+  "a:https://www.catch-arena.com/mercedes-mone-replique-a-starlight-kid-avant-leur-defense-du-titre-aew/": "2026-12-13",
+  "a:https://www.catch-arena.com/grayson-waller-et-ultranueva-conservent-leurs-titres-a-wwe-nxt-tlc/": "2026-12-13",
+  "a:https://www.catch-arena.com/aew-collision-winter-is-coming-quatre-ceintures-defendues-et-dragunov-conserve/": "2026-12-13",
+  "a:https://www.catch-newz.com/wwe/resultats/62052-resultats-et-streaming-aaa-lucha-libre-12-decembre-2026": "2026-12-13",
+  "t:wwe-ic:2026-12-12:c": "2026-12-13",
+  "t:wwe-wwe:2026-12-12:dhqyrse": "2026-12-13",
+  "t:wwe-wc:2026-12-12:dp4052j": "2026-12-13",
+  "t:aew-nat:2026-12-12:d1wuy099": "2026-12-13",
+  "t:aew-trios:2026-12-12:d1ta9reo": "2026-12-13",
+  "t:aew-wtag:2026-12-12:dqmsmfz": "2026-12-13",
+  "t:roh-tag:2026-12-12:dvcfidx": "2026-12-13",
+  "ple:NJPW:2026-12-13": "2026-12-13",
+  "ple:Stardom:2026-12-13": "2026-12-13",
+  "ple:Marigold:2026-12-13": "2026-12-13",
+  "poll:p-20261213-doomsday": "2026-12-13",
+  "poll:p-20261213-gable-ic": "2026-12-13",
+  "poll:p-20261213-balor-gunther": "2026-12-13",
+  "story:sheamus-tlc-2009": "2026-12-13",
+  "fd:NJPW:2026-12-13": "2026-12-13"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 19 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "19 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
