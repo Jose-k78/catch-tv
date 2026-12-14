@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "promotions": {
   "WWE": {
    "c": [
@@ -276,11 +276,13 @@
      "dur": 240,
      "card": [
       "Ladder match, titre mondial de la AEW : Kyle Fletcher contre MJF",
+      "Titre mondial féminin de la AEW : Mercedes Moné contre Starlight Kid",
       "Titres mondiaux par équipe de la AEW : The Young Bucks (Matt Jackson et Nick Jackson) contre Motor City Machine Guns (Alex Shelley et Chris Sabin)",
       "Titres mondiaux féminins par équipe de la AEW (Falls Count Anywhere) : Wrathlander (Kris Statlander et Harley Cameron) contre The Brawling Birds (Jamie Hayter et Alex Windsor)",
+      "Titres mondiaux Trios de la AEW : The Dangerous New Level (Swerve Strickland, Kofi et Austin Creed) contre The Don Callis Family (Mark Davis, Jake Doyle et Brian Cage)",
       "Demi-finale du Continental Classic : vainqueur du bloc Gold contre 2e du bloc Blue (à déterminer)",
       "Demi-finale du Continental Classic : vainqueur du bloc Blue contre 2e du bloc Gold (à déterminer)",
-      "Finale du Continental Classic : vainqueurs des demi-finales (à déterminer)"
+      "Finale du Continental Classic, titre Continental de la AEW : vainqueurs des demi-finales (à déterminer)"
      ]
     }
    ],
@@ -350,7 +352,8 @@
      "dur": 180,
      "card": [
       "Lumberjack match, titre Mega de la AAA : El Grande Americano contre Dominik Mysterio",
-      "Finale à quatre, aspirant n°1 au titre mondial Cruiserweight de la AAA : Jack Cartwheel contre Decibel contre Takuma contre Hipersónico"
+      "Finale à quatre, aspirant n°1 au titre mondial Cruiserweight de la AAA : Jack Cartwheel contre Decibel contre Takuma contre Hipersónico",
+      "Handicap à 2 contre 1 : Pagano et El Carnicero contre Psycho Clown"
      ]
     },
     {
@@ -818,8 +821,8 @@
       "Titre IWGP Global Heavyweight : Gabe Kidd contre Yuya Uemura",
       "Titre mondial poids lourd du CMLL : Zack Sabre Jr. contre Hechicero",
       "Titre IWGP Junior Heavyweight : YOH contre SHO (le perdant quitte NJPW ou House of Torture)",
-      "Titres IWGP Junior Heavyweight par équipe : Místico et partenaire à déterminer contre Unbound Co. (Taiji Ishimori et Robbie X) contre Ichiban Sweet Boys (Robbie Eagles et Kosei Fujita)",
-      "Will Ospreay contre Callum Newman",
+      "Titres IWGP Junior Heavyweight par équipe : Místico (partenaire à déterminer) contre Unbound Co. (Taiji Ishimori et Robbie X) contre Ichiban Sweet Boys (Robbie Eagles et Kosei Fujita)",
+      "King vs. Prince : Will Ospreay contre Callum Newman",
       "Unbound Deathmatch : Shingo Takagi contre Jon Moxley",
       "Ryohei Oiwa contre MJF"
      ]
