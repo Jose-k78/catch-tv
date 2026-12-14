@@ -707,6 +707,11 @@
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "NXT TLC",
+     "vs": "Mason Rook"
+    },
+    {
      "d": "2026-11-04",
      "ev": "NXT",
      "vs": "CM Punk"
@@ -717,40 +722,31 @@
      "vs": "Tony D'Angelo"
     }
    ],
-   "def": 2
+   "def": 3
   },
   {
    "id": "nxt-w",
    "k": "WWE",
    "show": "NXT",
    "n": "NXT Women’s Championship",
-   "c": "Kelani Jordan",
+   "c": "Kendal Grey",
    "who": [
-    "Kelani Jordan"
+    "Kendal Grey"
    ],
-   "since": "2026-08-30",
-   "ev": "Heatwave",
-   "hist": [],
-   "src": "The SmackDown Hotel",
-   "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
-   "defs": [
+   "since": "2026-12-12",
+   "ev": "NXT TLC",
+   "hist": [
     {
-     "d": "2026-11-17",
-     "ev": "NXT",
-     "vs": "Kendal Grey"
-    },
-    {
-     "d": "2026-11-04",
-     "ev": "NXT",
-     "vs": "Paige"
-    },
-    {
-     "d": "2026-10-31",
-     "ev": "Halloween Havoc",
-     "vs": "Wren Sinclair"
+     "c": "Kelani Jordan",
+     "d": "2026-08-30",
+     "ev": "Heatwave",
+     "j": 104
     }
    ],
-   "def": 3
+   "src": "WWE.com",
+   "u": "https://www.wwe.com/shows/nxtple/nxt-tlc-2026",
+   "defs": [],
+   "def": 0
   },
   {
    "id": "nxt-na",
@@ -768,12 +764,17 @@
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "NXT TLC",
+     "vs": "Zilla Fatu"
+    },
+    {
      "d": "2026-10-27",
      "ev": "NXT",
      "vs": "EK Prosper"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "nxt-wna",
@@ -799,32 +800,40 @@
    ],
    "src": "WrestlePurists",
    "u": "https://wrestlepurists.com/wwe-nxt-results-november-24-2026-izzi-dame-wins-north-american-title-thea-hail-shaves-her-head/",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-12-12",
+     "ev": "NXT TLC",
+     "vs": "Fatal 5-Way (tables)"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "nxt-tt",
    "k": "WWE",
    "show": "NXT",
    "n": "NXT Tag Team Championship",
-   "c": "The Vanity Project (Brad Baylor et Ricky Smokes)",
-   "who": [
-    "Brad Baylor",
-    "Ricky Smokes"
-   ],
-   "since": "2026-08-30",
-   "ev": "Heatwave",
-   "hist": [],
-   "src": "The SmackDown Hotel",
-   "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
-   "defs": [
+   "c": "Ultranueva",
+   "who": [],
+   "since": "2026-12-12",
+   "ev": "NXT TLC",
+   "hist": [
     {
-     "d": "2026-11-10",
-     "ev": "NXT",
-     "vs": "Hank et Tank"
+     "c": "The Vanity Project (Brad Baylor et Ricky Smokes)",
+     "d": "2026-08-30",
+     "ev": "Heatwave",
+     "j": 104,
+     "who": [
+      "Brad Baylor",
+      "Ricky Smokes"
+     ]
     }
    ],
-   "def": 1
+   "src": "WWE.com",
+   "u": "https://www.wwe.com/shows/nxtple/nxt-tlc-2026",
+   "defs": [],
+   "def": 0
   },
   {
    "id": "evolve",
