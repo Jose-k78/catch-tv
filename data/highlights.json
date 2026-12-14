@@ -1,63 +1,7 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "WWE|SmackDown|2026-11-13": {
-   "res": [
-    "Le match pour le titre WWE Tag Team entre MFT (Tama Tonga et Talla Tonga) et Bakusai (Shinsuke Nakamura et Kyoki) s'est terminé en no contest après l'intervention des War Raiders : MFT conserve le titre WWE Tag Team.",
-    "Damian Priest a battu Axiom.",
-    "Charlotte Flair a battu Jacy Jayne (titre United States non mis en jeu).",
-    "Gunther a battu Finn Bálor."
-   ],
-   "seg": [
-    {
-     "k": "Promo",
-     "t": "John Cena ouvre le show : le titre du John Cena Classic sera décerné le 14 décembre, avec un record de débuts de talents de NXT à Raw. Il invite Charlotte Flair, émue, qui promet de gagner."
-    },
-    {
-     "k": "Backstage",
-     "t": "Rey Mysterio et Cody Rhodes demandent à Nick Aldis un membre de SmackDown pour le match 5 contre 5 Team Mexico contre Team USA des Survivor Series."
-    },
-    {
-     "k": "Attaque",
-     "t": "Les War Raiders interrompent le match pour le titre par équipe et attaquent les quatre catcheurs."
-    },
-    {
-     "k": "Backstage",
-     "t": "CM Punk, furieux d'avoir raté une chance au titre à cause de Kevin Owens, promet d'en finir avec lui."
-    },
-    {
-     "k": "Backstage",
-     "t": "Fatal Influence se moque du choix de Charlotte Flair ; John Cena les invite à entrer dans le tournoi."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Kevin Owens interrompt Sami Zayn (avec Johnny Gargano et Candice LeRae) et réclame un match pour le titre ; Gargano l'attaque, Owens lui place un Stunner et prévient Zayn que son règne est en sursis."
-    },
-    {
-     "k": "Annonce",
-     "t": "Rey Mysterio présente Rey Fénix comme nouveau membre de la Team Mexico pour les Survivor Series."
-    },
-    {
-     "k": "Retour",
-     "t": "Le match de Charlotte Flair tourne à la bagarre générale entre deux camps de catcheuses, avec le retour de Stephanie Vaquer ; Flair annonce un match WarGames au micro."
-    },
-    {
-     "k": "Promo",
-     "t": "Tiffany Stratton, nouvelle championne WWE féminine, dédie son règne à Chelsea Green, qu'elle a trahie à Crown Jewel ; Green l'attaque, mais Stratton la frappe avec la bague de Crown Jewel."
-    },
-    {
-     "k": "Backstage",
-     "t": "Paige console Chelsea Green avant que Blake Monroe vienne se moquer d'elle."
-    },
-    {
-     "k": "Autre",
-     "t": "En fin de show, Gunther pousse Finn Bálor sur l'arbitre et profite de son absence pour un coup bas, ce qui laisse la porte ouverte à une revanche."
-    }
-   ],
-   "s": "Khel Now",
-   "u": "https://khelnow.com/wwe/wwe-smackdown-results-winners-november-13-202611"
-  },
   "AEW|PLE|2026-11-14": {
    "res": [
     "Jack Perry a battu The Beast Mortos (avant-show).",
@@ -105,54 +49,6 @@
    ],
    "s": "Wrestle Purists",
    "u": "https://wrestlepurists.com/aew-full-gear-2026-results-mjf-returns-will-ospreay-retains/"
-  },
-  "CMLL|Viernes Espectacular|2026-11-13": {
-   "res": [
-    "Los Viajeros del Espacio (Hombre Bala Jr., Max Star, Valiente Jr. et Futuro) ont battu Virus, Cancerbero, Carnífice et Inquisidor.",
-    "God's Eye (Syuri et Ami Sohrei) ont battu Thunder Rosa et Kira.",
-    "Rugido a battu Vegas Depredador.",
-    "Volador Jr. a battu Black Tiger.",
-    "Bandido et Brillante Jr. ont battu Bárbaro Cavernario et Yutani (2 tombés sur 3).",
-    "Le Sky Team (Místico, Máscara Dorada et Neón) a battu Hechicero, Zandokan Jr. et Ángel de Oro (2 tombés sur 3)."
-   ],
-   "seg": [
-    {
-     "k": "Retour",
-     "t": "Le Sky Team (Místico, Máscara Dorada et Neón) se reforme pour le combat principal, accompagné de KeMonito, face au trio de Hechicero accompagné de KeMalito."
-    },
-    {
-     "k": "Autre",
-     "t": "Yota Tsuji (NJPW) fait une apparition à l'Arena México, en vue de l'événement CMLL / NJPW Lucha Kingdom."
-    }
-   ],
-   "m": [
-    {
-     "t": "Huit hommes : Viajeros del Espacio contre Virus, Cancerbero, Carnífice et Inquisidor",
-     "r": "Victoire des Viajeros del Espacio."
-    },
-    {
-     "t": "Équipes féminines : God's Eye contre Thunder Rosa et Kira",
-     "r": "Syuri et Ami Sohrei l'emportent."
-    },
-    {
-     "t": "Simple : Rugido contre Vegas Depredador",
-     "r": "Victoire de Rugido."
-    },
-    {
-     "t": "Simple : Volador Jr. contre Black Tiger",
-     "r": "Victoire de Volador Jr."
-    },
-    {
-     "t": "2 tombés sur 3 : Bandido et Brillante Jr. contre Bárbaro Cavernario et Yutani",
-     "r": "Bandido et Brillante Jr. gagnent."
-    },
-    {
-     "t": "2 tombés sur 3 : Sky Team contre Hechicero, Zandokan Jr. et Ángel de Oro",
-     "r": "Le Sky Team réuni l'emporte."
-    }
-   ],
-   "s": "Fightful",
-   "u": "https://www.fightful.com/wrestling-news/cmll-viernes-espectacular-results-11-13-2026-sky-team-reunites-yota-tsuji-appears-bandido-syuri-more"
   },
   "AAA|Lucha Libre AAA|2026-11-14": {
    "w": [
@@ -1466,37 +1362,29 @@
    "res": [
     "Kazuchika Okada et Mark Davis ont battu Darby Allin et Steven Borden (Rainmaker d'Okada sur Borden, après une intervention de Wardlow).",
     "Queen Aminata et Thunder Rosa ont battu Candela et VertVixen.",
-    "The Young Bucks, Motor City Machine Guns et Jack Perry ont battu The Lethal Twist et RPG Vice (tombé des Machine Guns sur Trent Beretta).",
-    "Mistico et Mascara Dorada ont battu The Rascalz et conservent le titre ROH par équipe.",
-    "The Dangerous New Level ont battu The Beast Mortos, Black Tiger et Rugido et conservent le titre AEW World Trios.",
-    "Wrathlander ont battu Athena et Billie Starkz et conservent le titre féminin AEW par équipe (tombé de Cameron sur Starkz).",
+    "The Young Bucks, Motor City Machine Guns et Jack Perry ont battu Lethal Twist et RPG Vice.",
+    "Místico et Máscara Dorada ont battu The Rascalz et conserve le titre ROH World Tag Team.",
+    "The Dangerous New Level (Swerve Strickland, Kofi et Austin Creed) ont battu The Beast Mortos, Black Tiger et Rugido et conserve le titre AEW World Trios.",
+    "Wrathlander (Kris Statlander et Harley Cameron) ont battu Athena et Billie Starkz et conserve le titre AEW Women's World Tag Team.",
     "Andrade El Idolo et Mike Bailey ont battu Los Hermanos Calavera.",
     "Ilja Dragunov a battu Josh Alexander et conserve le titre AEW National (D-Bomb)."
    ],
    "seg": [
     {
      "k": "Attaque",
-     "t": "Wardlow distrait l'arbitre, retire une protection de coin et projette Darby Allin dans le coin à nu, ce qui coûte le match à Allin et Borden."
+     "t": "Après le match d'ouverture, Don Callis désigne Wardlow comme challenger au titre TNT de Darby Allin ; Wardlow porte encore deux powerbombs à Allin et Callis lui verse de la tequila dessus."
     },
     {
-     "k": "Autre",
-     "t": "Après leur victoire, les Young Bucks et les Machine Guns manquent de se battre, avant que Jack Perry ne s'interpose."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le match pour les titres Trios, Brian Cage, Mark Davis et Jake Doyle attaquent les champions ; Don Callis annonce un défi pour Worlds End."
-    },
-    {
-     "k": "Annonce",
-     "t": "Jamie Hayter et Alex Windsor (Brawling Birds) applaudissent avec ironie Wrathlander et lancent un match Falls Count Anywhere pour Worlds End."
+     "k": "Face-à-face",
+     "t": "Chris Sabin promet que les Motor City Machine Guns repartiront champions de Worlds End ; les Machine Guns et les Young Bucks manquent d'en venir aux mains avant que Jack Perry s'interpose."
     },
     {
      "k": "Attaque",
-     "t": "Wardlow, désigné aspirant de la Don Callis Family au titre TNT de Darby Allin, lui inflige deux powerbombs ; Callis lui verse de la tequila dessus."
+     "t": "Après le match des Trios, Brian Cage, Mark Davis et Jake Doyle attaquent The Dangerous New Level ; Don Callis annonce que son trio aura un match de championnat à Worlds End le 19 décembre."
     },
     {
      "k": "Annonce",
-     "t": "Carte de Worlds End (19 déc., Minneapolis) : MJF contre Kyle Fletcher en match à l'échelle pour le titre mondial AEW vacant, Young Bucks contre Machine Guns pour le titre par équipe, Mercedes Moné contre Starlight Kid."
+     "t": "Hayter et Windsor (Brawling Birds) se moquent de Wrathlander : les deux équipes s'affronteront dans un Falls Count Anywhere à Worlds End."
     }
    ],
    "s": "POST Wrestling",
@@ -1534,6 +1422,50 @@
    ],
    "s": "ESPN",
    "u": "https://www.espn.com/wwe/story/_/id/50747180/wwe-wrestlepalooza-2026-live-results-analysis"
+  },
+  "CMLL|Viernes Espectacular|2026-12-11": {
+   "res": [
+    "Reyes del Mar (Makara et Poseidón) ont battu Atrapasueños (Espíritu Negro et Rey Cometa).",
+    "Alexius a battu Infarto.",
+    "Astral a battu Cerebro Negro Jr.",
+    "Olympia et Persephone ont battu Kira et Tessa Blanchard (2 tombés sur 3).",
+    "Bárbaro Cavernario et Troglodita ont battu Averno et Carnífice, Feroz et Último Guerrero, et les Depredadores (Tenochca et Volador Jr.) au 1er tour de la Gran Alternativa et vont en finale.",
+    "Mike Bailey et le Sky Team (Máscara Dorada, Místico et Neón) ont battu Soberano Jr., Yutani et Los Hermanos Calavera (Calavera Jr. I et Calavera Jr. II)."
+   ],
+   "seg": [
+    {
+     "k": "Annonce",
+     "t": "La Gran Alternativa commence : Bárbaro Cavernario et Troglodita sont les premiers qualifiés pour la finale."
+    }
+   ],
+   "m": [
+    {
+     "t": "Reyes del Mar contre Atrapasueños",
+     "r": "Makara et Poseidón l'emportent."
+    },
+    {
+     "t": "Alexius contre Infarto",
+     "r": "Victoire d'Alexius."
+    },
+    {
+     "t": "Astral contre Cerebro Negro Jr.",
+     "r": "Victoire d'Astral."
+    },
+    {
+     "t": "2 tombés sur 3 : Olympia et Persephone contre Kira et Tessa Blanchard",
+     "r": "Olympia et Persephone gagnent."
+    },
+    {
+     "t": "Gran Alternativa, 1er tour",
+     "r": "Bárbaro Cavernario et Troglodita sortent vainqueurs et se qualifient pour la finale."
+    },
+    {
+     "t": "Mike Bailey et Sky Team contre Soberano Jr., Yutani et Hermanos Calavera",
+     "r": "Mike Bailey, Máscara Dorada, Místico et Neón gagnent le main event."
+    }
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling-news/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more"
   }
  }
 }
