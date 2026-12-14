@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -2591,6 +2591,51 @@
      "ev": "ECW, 1995"
     }
    ]
+  },
+  "Starlight Kid": {
+   "k": "Stardom",
+   "ht": "1,50 m",
+   "wt": "50 kg",
+   "debut": "2015-10-11",
+   "trainer": "Fuka",
+   "teams": "Neo Genesis (meneuse), Oedo Tai, STARS",
+   "txt": "Catcheuse masquée de Stardom, débutée en 2015, Starlight Kid a remporté notamment le titre Wonder of Stardom et dirige le clan Neo Genesis depuis 2024.",
+   "tt": [
+    {
+     "t": "Wonder of Stardom Championship",
+     "k": "Stardom",
+     "x": 1
+    },
+    {
+     "t": "High Speed Championship",
+     "k": "Stardom",
+     "x": 1
+    },
+    {
+     "t": "Artist of Stardom Championship",
+     "k": "Stardom",
+     "x": 2
+    },
+    {
+     "t": "Goddesses of Stardom Championship",
+     "k": "Stardom",
+     "x": 1
+    }
+   ],
+   "ref": []
+  },
+  "Callum Newman": {
+   "k": "NJPW",
+   "al": "heel",
+   "alD": "2026-10-12",
+   "nick": "Prince of Pace",
+   "from": "Romford (Essex, Angleterre)",
+   "ht": "1,85 m",
+   "wt": "102 kg",
+   "fin": "Prince of Pace (Corkscrew 450 Splash), OsCutter, Firebolt, Prince's Curse, MAKE WAY",
+   "teams": "United Empire, C.P.F.",
+   "txt": "Catcheur anglais de Romford, Callum Newman lutte à la NJPW chez les poids lourds depuis 2023 ; il affronte Will Ospreay à Wrestle Kingdom 21.",
+   "ref": []
   }
  }
 }
