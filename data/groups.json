@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Membres tenus à jour par la mise à jour du soir (19 h 23).",
  "items": {
   "946": {
@@ -2053,11 +2053,11 @@
    "n": "The Elegance Brand",
    "lg": "The Elegance Brand",
    "k": "TNA",
-   "y": "depuis 2024",
-   "on": 1,
+   "y": "2024–2026",
+   "on": 0,
    "m": [
     "Ash By Elegance",
-    "Heather By Elegance",
+    "Heather Reckless",
     "M By Elegance",
     "Mr. Elegance"
    ],
@@ -2136,8 +2136,8 @@
    "n": "Bullet Club",
    "lg": "Bullet Club",
    "k": "NJPW",
-   "y": "depuis 2013",
-   "on": 1,
+   "y": "2013–2026",
+   "on": 0,
    "m": [
     "David Finlay",
     "Drilla Moloney",
@@ -2157,8 +2157,8 @@
    "n": "Bullet Club War Dogs",
    "lg": "Bullet Club War Dogs",
    "k": "NJPW",
-   "y": "depuis 2023",
-   "on": 1,
+   "y": "2023–2026",
+   "on": 0,
    "m": [
     "David Finlay",
     "Drilla Moloney",
@@ -2299,17 +2299,20 @@
    "y": "depuis 2021",
    "on": 1,
    "m": [
-    "Great-O-Khan",
-    "Jeff Cobb",
-    "Francesco Akira",
-    "TJP",
     "Callum Newman",
-    "HENARE"
+    "Great-O-Khan",
+    "Jake Lee",
+    "Zane Jay",
+    "Francesco Akira",
+    "TJP"
    ],
    "ex": [
     "Will Ospreay",
     "Kyle Fletcher",
-    "Mark Davis"
+    "Mark Davis",
+    "Jeff Cobb",
+    "Henare",
+    "Jakob Austin Young"
    ]
   },
   "los-ingobernables": {
@@ -2389,12 +2392,14 @@
     "Natsupoi",
     "Sayaka Kurara",
     "Yuna Mizumori",
-    "Momo Kohgo"
+    "Aya Sakura",
+    "Anne Kanaya"
    ],
    "ex": [
     "Tam Nakano",
     "Mina Shirakawa",
-    "Unagi Sayaka"
+    "Unagi Sayaka",
+    "Momo Kohgo"
    ]
   },
   "donna-del-mondo": {
@@ -2439,16 +2444,22 @@
    "on": 1,
    "m": [
     "Natsuko Tora",
-    "Saki Kashima",
+    "Saya Kamitani",
     "Momo Watanabe",
-    "Starlight Kid",
+    "Konami",
     "Ruaka",
     "Rina",
-    "Thekla",
+    "Azusa Inaba",
+    "Bea Priestley",
     "Fukigen Death"
    ],
    "a": [
     "H.A.T.E."
+   ],
+   "ex": [
+    "Starlight Kid",
+    "Thekla",
+    "Saki Kashima"
    ]
   },
   "neo-genesis": {
@@ -2482,8 +2493,8 @@
    "n": "Queen's Quest",
    "lg": "Queens Quest",
    "k": "Stardom",
-   "y": "depuis 2016",
-   "on": 1,
+   "y": "2016–2024",
+   "on": 0,
    "m": [
     "Saya Kamitani",
     "AZM",
@@ -3878,6 +3889,95 @@
    "ex": [],
    "a": [],
    "ref": []
+  },
+  "unbound-co": {
+   "n": "Unbound Co.",
+   "lg": "",
+   "k": "NJPW",
+   "y": "depuis 2026",
+   "on": 1,
+   "m": [
+    "Yota Tsuji",
+    "Shingo Takagi",
+    "Drilla Moloney",
+    "Jeff Cobb",
+    "Yuto-Ice",
+    "Oskar",
+    "Taiji Ishimori",
+    "Robbie X",
+    "Titán",
+    "Gedo",
+    "Daiki Nagai"
+   ],
+   "ex": [
+    "Hiromu Takahashi",
+    "David Finlay",
+    "Clark Connors",
+    "Gabe Kidd"
+   ],
+   "a": [
+    "Unbound Company"
+   ],
+   "ref": []
+  },
+  "knock-out-brothers": {
+   "n": "Knock Out Brothers",
+   "lg": "",
+   "k": "NJPW",
+   "y": "",
+   "on": 1,
+   "m": [
+    "Yuto-Ice",
+    "Oskar"
+   ],
+   "ex": [],
+   "a": [
+    "Knockout Brothers"
+   ],
+   "ref": [
+    {
+     "t": "Knock Out Brothers contre Dangerous Tekkers — demi-finale du World Tag League",
+     "ev": "World Tag League, 2026"
+    }
+   ]
+  },
+  "beast-fang": {
+   "n": "Beast Fang",
+   "lg": "",
+   "k": "NJPW",
+   "y": "depuis 2026",
+   "on": 1,
+   "m": [
+    "Aaron Wolf",
+    "Boltin Oleg"
+   ],
+   "ex": [],
+   "a": [],
+   "ref": [
+    {
+     "t": "Beast Fang contre Dangerous Tekkers — finale du World Tag League",
+     "ev": "World Tag League, 2026"
+    }
+   ]
+  },
+  "black-swan": {
+   "n": "Black Swan",
+   "lg": "",
+   "k": "Stardom",
+   "y": "depuis 2026",
+   "on": 1,
+   "m": [
+    "Momo Watanabe",
+    "Saya Kamitani"
+   ],
+   "ex": [],
+   "a": [],
+   "ref": [
+    {
+     "t": "Black Swan contre Suzu Suzuki et Rina Yamashita — finale",
+     "ev": "Goddesses of Stardom Tag League, 2026"
+    }
+   ]
   }
  }
 }
