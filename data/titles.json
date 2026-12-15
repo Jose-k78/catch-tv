@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -685,22 +685,224 @@
     {
      "c": "Tony D’Angelo",
      "d": "2026-04-04",
-     "ev": "Stand & Deliver"
+     "ev": "Stand & Deliver",
+     "j": 148
     },
     {
      "c": "Joe Hendry",
      "d": "2026-02-03",
-     "ev": "NXT"
+     "ev": "NXT",
+     "j": 60
     },
     {
      "c": "Oba Femi",
      "d": "2025-12-06",
-     "ev": "Deadline"
+     "ev": "Deadline",
+     "j": 31
     },
     {
      "c": "Ricky Saints",
      "d": "2025-09-27",
-     "ev": "No Mercy"
+     "ev": "No Mercy",
+     "j": 70
+    },
+    {
+     "c": "Oba Femi",
+     "d": "2025-01-07",
+     "ev": "New Year’s Evil",
+     "j": 263
+    },
+    {
+     "c": "Trick Williams",
+     "d": "2024-10-01",
+     "ev": "NXT",
+     "j": 98
+    },
+    {
+     "c": "Ethan Page",
+     "d": "2024-07-07",
+     "ev": "Heatwave",
+     "j": 86
+    },
+    {
+     "c": "Trick Williams",
+     "d": "2024-04-23",
+     "ev": "Spring Breakin’",
+     "j": 75
+    },
+    {
+     "c": "Ilja Dragunov",
+     "d": "2023-09-30",
+     "ev": "No Mercy",
+     "j": 206
+    },
+    {
+     "c": "Carmelo Hayes",
+     "d": "2023-04-01",
+     "ev": "Stand & Deliver",
+     "j": 182
+    },
+    {
+     "c": "Bron Breakker",
+     "d": "2022-04-04",
+     "ev": "Raw",
+     "j": 362
+    },
+    {
+     "c": "Dolph Ziggler",
+     "d": "2022-03-08",
+     "ev": "Roadblock",
+     "j": 27
+    },
+    {
+     "c": "Bron Breakker",
+     "d": "2022-01-04",
+     "ev": "New Year’s Evil",
+     "j": 63
+    },
+    {
+     "c": "Tommaso Ciampa",
+     "d": "2021-09-14",
+     "ev": "NXT",
+     "j": 112
+    },
+    {
+     "c": "Samoa Joe",
+     "d": "2021-08-22",
+     "ev": "TakeOver 36",
+     "j": 21
+    },
+    {
+     "c": "Karrion Kross",
+     "d": "2021-04-08",
+     "ev": "TakeOver: Stand & Deliver",
+     "j": 136
+    },
+    {
+     "c": "Finn Bálor",
+     "d": "2020-09-08",
+     "ev": "NXT",
+     "j": 212
+    },
+    {
+     "c": "Karrion Kross",
+     "d": "2020-08-22",
+     "ev": "TakeOver XXX",
+     "j": 4
+    },
+    {
+     "c": "Keith Lee",
+     "d": "2020-07-08",
+     "ev": "The Great American Bash",
+     "j": 45
+    },
+    {
+     "c": "Adam Cole",
+     "d": "2019-06-01",
+     "ev": "TakeOver: XXV",
+     "j": 403
+    },
+    {
+     "c": "Johnny Gargano",
+     "d": "2019-04-05",
+     "ev": "TakeOver: New York",
+     "j": 57
+    },
+    {
+     "c": "Tommaso Ciampa",
+     "d": "2018-07-25",
+     "ev": "NXT",
+     "j": 238
+    },
+    {
+     "c": "Aleister Black",
+     "d": "2018-04-07",
+     "ev": "TakeOver: New Orleans",
+     "j": 109
+    },
+    {
+     "c": "Andrade El Ídolo",
+     "d": "2017-11-18",
+     "ev": "TakeOver: WarGames",
+     "j": 140
+    },
+    {
+     "c": "Drew McIntyre",
+     "d": "2017-08-19",
+     "ev": "TakeOver: Brooklyn III",
+     "j": 91
+    },
+    {
+     "c": "Bobby Roode",
+     "d": "2017-01-28",
+     "ev": "TakeOver: San Antonio",
+     "j": 203
+    },
+    {
+     "c": "Shinsuke Nakamura",
+     "d": "2016-12-03",
+     "ev": "NXT (Osaka)",
+     "j": 56
+    },
+    {
+     "c": "Samoa Joe",
+     "d": "2016-11-19",
+     "ev": "TakeOver: Toronto",
+     "j": 14
+    },
+    {
+     "c": "Shinsuke Nakamura",
+     "d": "2016-08-20",
+     "ev": "TakeOver: Brooklyn II",
+     "j": 91
+    },
+    {
+     "c": "Samoa Joe",
+     "d": "2016-04-21",
+     "ev": "NXT Live (Lowell)",
+     "j": 121
+    },
+    {
+     "c": "Finn Bálor",
+     "d": "2015-07-04",
+     "ev": "The Beast in the East",
+     "j": 292
+    },
+    {
+     "c": "Kevin Owens",
+     "d": "2015-02-11",
+     "ev": "TakeOver: Rival",
+     "j": 143
+    },
+    {
+     "c": "Sami Zayn",
+     "d": "2014-12-11",
+     "ev": "TakeOver: R Evolution",
+     "j": 62
+    },
+    {
+     "c": "PAC",
+     "d": "2014-02-27",
+     "ev": "NXT Arrival",
+     "j": 287
+    },
+    {
+     "c": "Bo Dallas",
+     "d": "2013-06-12",
+     "ev": "NXT",
+     "j": 260
+    },
+    {
+     "c": "Big E",
+     "d": "2013-01-09",
+     "ev": "NXT",
+     "j": 154
+    },
+    {
+     "c": "Seth Rollins",
+     "d": "2012-08-29",
+     "ev": "NXT",
+     "j": 133
     }
    ],
    "src": "The SmackDown Hotel",
@@ -846,7 +1048,20 @@
    ],
    "since": "2026-07-15",
    "ev": "",
-   "hist": [],
+   "hist": [
+    {
+     "c": "Aaron Rourke",
+     "d": "2026-03-18",
+     "ev": "Evolve",
+     "j": 119
+    },
+    {
+     "c": "Jackson Drake",
+     "d": "2025-06-04",
+     "ev": "Evolve",
+     "j": 287
+    }
+   ],
    "src": "The SmackDown Hotel",
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
    "defs": [],
@@ -1522,7 +1737,15 @@
    "ev": "Viernes Espectacular",
    "hist": [],
    "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL"
+   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL",
+   "defs": [
+    {
+     "d": "2026-12-13",
+     "ev": "Domingo Familiar",
+     "vs": "Difunto"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "cmll-welter",
@@ -1540,12 +1763,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL",
    "defs": [
     {
+     "d": "2026-12-08",
+     "ev": "Martes de Arena México",
+     "vs": "Yutani"
+    },
+    {
      "d": "2026-09-18",
      "ev": "93 Aniversario",
      "vs": "Komander"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "cmll-light",
@@ -1813,7 +2041,15 @@
    "ev": "",
    "hist": [],
    "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL"
+   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL",
+   "defs": [
+    {
+     "d": "2026-12-08",
+     "ev": "Martes de Arena México",
+     "vs": "Calavera Jr. II"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "mex-light",
@@ -1952,9 +2188,58 @@
    "who": [
     "Gabe Kidd"
    ],
-   "since": "",
-   "ev": "",
-   "hist": [],
+   "since": "2026-07-06",
+   "ev": "Road to G1 Climax",
+   "hist": [
+    {
+     "c": "Shota Umino",
+     "d": "2026-06-14",
+     "ev": "Dominion",
+     "j": 22
+    },
+    {
+     "c": "Andrade El Ídolo",
+     "d": "2026-05-03",
+     "ev": "Wrestling Dontaku",
+     "j": 42
+    },
+    {
+     "c": "Yota Tsuji",
+     "d": "2025-10-13",
+     "ev": "King of Pro-Wrestling",
+     "j": 202
+    },
+    {
+     "c": "Gabe Kidd",
+     "d": "2025-06-15",
+     "ev": "Dominion",
+     "j": 120
+    },
+    {
+     "c": "Yota Tsuji",
+     "d": "2025-01-04",
+     "ev": "Wrestle Kingdom 19",
+     "j": 162
+    },
+    {
+     "c": "David Finlay",
+     "d": "2024-05-04",
+     "ev": "Wrestling Dontaku",
+     "j": 245
+    },
+    {
+     "c": "Nic Nemeth",
+     "d": "2024-02-23",
+     "ev": "The New Beginning in Sapporo",
+     "j": 71
+    },
+    {
+     "c": "David Finlay",
+     "d": "2024-01-04",
+     "ev": "Wrestle Kingdom 18",
+     "j": 50
+    }
+   ],
    "src": "PWTorch (King of Pro-Wrestling)",
    "u": "https://www.pwtorch.com/site/2026/10/12/njpw-king-of-pro-wrestling-2026-results-10-12-lansdells-report-and-analysis-of-tsuji-vs-oiwa-kidd-vs-umino-yoh-vs-eagles-and-more/",
    "defs": [
@@ -2333,12 +2618,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Lucha_Libre_AAA_Worldwide",
    "defs": [
     {
+     "d": "2026-12-12",
+     "ev": "NXT TLC",
+     "vs": "DarkState (Dion Lennox, Cutler James et Osiris Griffin)"
+    },
+    {
      "d": "2026-10-24",
      "ev": "Héroes Inmortales",
      "vs": "La Parka, Mr. Iguana et Niño Hamburguesa"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "roh-world",
