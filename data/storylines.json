@@ -1,7 +1,44 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "castle-cody-fb-2017",
+   "d": "2026-12-15",
+   "type": "Rivalité",
+   "t": "Dalton Castle contre Cody : le paon fait tomber le roi de la ROH",
+   "k": "ROH",
+   "years": "2017-2018",
+   "hook": "Le 15 décembre 2017, à New York, le catcheur le plus excentrique de la Ring of Honor défie Cody, le champion qui pensait avoir battu tout le monde.",
+   "txt": [
+    "Avant la ROH, Dalton Castle s'est fait remarquer à la Chikara sous le nom d'Ashley Remington. À la Ring of Honor, il devient un personnage flamboyant aux allures de paon, toujours accompagné de ses deux fidèles, The Boys. Derrière les paillettes, il y a un vrai lutteur, redoutable dans les projections.",
+    "En août 2017, Cody est champion du monde de la ROH. Après sa victoire contre Sanada à Liverpool, pendant la tournée War of the Worlds UK, il se vante d'avoir battu tout le monde. Dalton Castle vient l'interrompre. La réponse ne tarde pas : le lendemain, Cody l'attaque et le blesse à l'épaule.",
+    "Castle prépare alors une revanche à son image. À Global Wars, à Chicago, il se cache sous un masque et se fait passer pour un fan venu prendre une photo avec le champion. Il lance ensuite son défi pour le titre mondial, et le match est officialisé pour Final Battle, le grand rendez-vous de fin d'année de la ROH.",
+    "Le 15 décembre 2017, au Hammerstein Ballroom de New York, la rencontre est mouvementée. Cody, les cheveux teints en blond, projette Castle à travers une table à l'extérieur, et Brandi Rhodes s'en prend aux Boys avant d'être renvoyée avec eux par l'arbitre. Cody semble même abandonner sur une prise de soumission, mais l'arbitre, touché par accident, ne voit rien.",
+    "Castle se relève du Cross Rhodes, place son Bang-A-Rang et fait le tombé après un peu moins de treize minutes. C'est son premier titre en solo à la ROH : il brandit la ceinture sous les confettis, entouré des Boys.",
+    "La suite est plus dure. Castle a raconté plus tard qu'il avait longtemps catché avec une fracture au dos non diagnostiquée, en croyant à une simple douleur musculaire. À l'été 2018, il perd le titre au profit de Jay Lethal dans un match à quatre, puis s'absente jusqu'en octobre."
+   ],
+   "key": "Castle résiste au Cross Rhodes, répond avec le Bang-A-Rang et devient champion du monde de la ROH au Hammerstein Ballroom.",
+   "v": [],
+   "q": [
+    "Dalton Castle vs Cody Final Battle 2017 ROH",
+    "Dalton Castle The Boys entrance ROH"
+   ],
+   "src": [
+    {
+     "n": "Wikipédia (en) – Final Battle (2017)",
+     "u": "https://en.wikipedia.org/wiki/Final_Battle_(2017)"
+    },
+    {
+     "n": "Wrestling Inc – Final Battle 2017 en direct",
+     "u": "https://www.wrestlinginc.com/wi/news/2017/1215/635006/roh-final-battle-ppv-live-coverage-your-feedback-and-viewing/"
+    },
+    {
+     "n": "Wrestling Inc – Dalton Castle et sa blessure au dos",
+     "u": "https://www.wrestlinginc.com/2122185/roh-dalton-castle-broken-back-pulled-muscle/"
+    }
+   ]
+  },
   {
    "id": "jeff-hardy-armageddon-2008",
    "d": "2026-12-14",
