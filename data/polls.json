@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
+  {
+   "id": "p-20261215-bayley-liv",
+   "d": "2026-12-15",
+   "type": "",
+   "k": "WWE",
+   "q": "Bayley est la nouvelle challengeuse n°1 au titre de Liv Morgan : peut-elle la détrôner ?",
+   "opts": [
+    "Oui, Bayley championne",
+    "Non, Liv Morgan conserve"
+   ],
+   "other": false,
+   "end": ""
+  },
+  {
+   "id": "p-20261215-mania43",
+   "d": "2026-12-15",
+   "type": "",
+   "k": "WWE",
+   "q": "Les dates de WrestleMania 43 sont officielles : qu'est-ce que tu attends le plus ?",
+   "opts": [
+    "Un grand retour surprise",
+    "Un match de rêve inédit",
+    "Le sacre d'un nouveau champion"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261215-roh-champion",
+   "d": "2026-12-15",
+   "type": "",
+   "k": "ROH",
+   "q": "Quel est le plus grand champion du monde de l'histoire de la ROH ?",
+   "opts": [
+    "Samoa Joe",
+    "Bryan Danielson",
+    "Nigel McGuinness"
+   ],
+   "other": true,
+   "end": ""
+  },
   {
    "id": "p-20261214-trick-priest",
    "d": "2026-12-14",
@@ -403,47 +444,6 @@
    ],
    "other": false,
    "end": "2026-12-12"
-  },
-  {
-   "id": "p-20261205-rock-2027",
-   "d": "2026-12-05",
-   "type": "",
-   "k": "WWE",
-   "q": "The Rock n'en a pas fini avec la WWE : que doit-il faire en 2027 ?",
-   "opts": [
-    "Un dernier match à WrestleMania",
-    "Rester dans l'ombre en coulisses",
-    "Devenir le grand méchant d'une storyline"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261204-aew-titre",
-   "d": "2026-12-04",
-   "type": "",
-   "k": "AEW",
-   "q": "Will Ospreay a rendu le titre mondial de l'AEW à cause d'une blessure : qui doit le récupérer ?",
-   "opts": [
-    "MJF",
-    "Hangman Page",
-    "Kenny Omega"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261204-lyra-iyo",
-   "d": "2026-12-04",
-   "type": "",
-   "k": "WWE",
-   "q": "Lyra Valkyria a attaqué Iyo Sky à Raw : doit-elle lui prendre le titre Intercontinental féminin ?",
-   "opts": [
-    "Oui, Lyra championne",
-    "Non, Iyo garde le titre"
-   ],
-   "other": false,
-   "end": ""
   },
   {
    "id": "p-20261204-babies",
