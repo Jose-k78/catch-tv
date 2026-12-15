@@ -1,65 +1,7 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "AEW|PLE|2026-11-14": {
-   "res": [
-    "Jack Perry a battu The Beast Mortos (avant-show).",
-    "Kevin Knight, Wardlow et El Clon ont battu Jordan Cruz, Jaden Monroe et RJ Wylde (avant-show).",
-    "Big Boom! A.J., QT Marshall, Darius Martin et Matt Sydal ont battu Lance Archer, Josh Alexander, Rocky Romero et Trent Beretta (avant-show).",
-    "Queen Aminata a battu Persephone, Skye Blue et Hyan et conserve le titre TBS (avant-show).",
-    "Kazuchika Okada a battu Adam Copeland et conserve le titre International de la AEW.",
-    "The Young Bucks ont battu Mark Davis et Jake Doyle et conservent le titre mondial par équipe de la AEW.",
-    "Swerve Strickland, Kofi et Austin Creed ont battu Hangman Adam Page, Brody King et Bandido dans un Texas Death Match et remportent le titre mondial des trios de la AEW.",
-    "Kris Statlander et Harley Cameron ont battu Jamie Hayter et Alex Windsor et remportent le titre mondial féminin par équipe de la AEW.",
-    "Ilja Dragunov a battu Tommaso Ciampa et remporte le titre National de la AEW.",
-    "Mercedes Moné a battu Marina Shafir et conserve le titre mondial féminin de la AEW.",
-    "The Cut ont battu The Death Riders et The Conglomeration dans l’Anarchy in the Arena.",
-    "Will Ospreay a battu Kyle Fletcher et conserve le titre mondial de la AEW."
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "Après sa victoire en avant-show, Jack Perry envoie un message à Samoa Joe, qui le défie pour une revanche à Dynamite le 18 novembre."
-    },
-    {
-     "k": "Autre",
-     "t": "Maya World ne peut pas rejoindre Phoenix à cause d’une interdiction de vol nationale : le match pour le titre TBS se dispute à quatre sans elle."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après la défense des Young Bucks, les Motor City Machine Guns viennent leur serrer la main, mais Jacob et Drew Kasper attaquent les deux équipes ; FTR s’en mêle et Stokely Hathaway accueille les Kasper."
-    },
-    {
-     "k": "Autre",
-     "t": "Les ceintures des trios sont redessinées avec des plaques en hommage à PAC."
-    },
-    {
-     "k": "Autre",
-     "t": "Pendant l’Anarchy in the Arena, Wheeler Yuta, Claudio Castagnoli et KeMalito interviennent ; Jay White fait le tombé sur Jon Moxley."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Avant le main event, Will Ospreay lorgne le contrat pour le titre mondial d’Andrade El Idolo avant que les deux hommes ne se serrent dans les bras."
-    },
-    {
-     "k": "Retour",
-     "t": "Après le main event, un homme masqué attaque Will Ospreay : c’est MJF, de retour pour la première fois depuis All In, qui piétine la ceinture mondiale de la AEW et s’enfuit par la foule."
-    }
-   ],
-   "s": "Wrestle Purists",
-   "u": "https://wrestlepurists.com/aew-full-gear-2026-results-mjf-returns-will-ospreay-retains/"
-  },
-  "AAA|Lucha Libre AAA|2026-11-14": {
-   "w": [
-    {
-     "n": "YouTube (épisode complet)",
-     "u": "https://www.youtube.com/watch?v=saYGiwAv9FU"
-    }
-   ],
-   "s": "Fightful",
-   "u": "https://www.fightful.com/wrestling-news/watch-full-episode-lucha-libre-aaa-november-14-2026"
-  },
   "WWE|Raw|2026-11-16": {
    "res": [
     "LA Knight a battu The Miz (avec Kit Wilson) et devient le 4e membre de l'équipe USA pour Survivor Series.",
@@ -1466,6 +1408,292 @@
    ],
    "s": "Fightful",
    "u": "https://www.fightful.com/wrestling-news/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more"
+  },
+  "WWE|Raw|2026-12-14": {
+   "res": [
+    "Carmelo Hayes et Cruz Montana (The 946) ont battu Los Americanos (Bravo Americano et Rayo Americano).",
+    "LA Knight a battu JD McDonagh.",
+    "Bayley a battu Stephanie Vaquer et devient aspirante n°1 au titre mondial féminin de Liv Morgan.",
+    "Seth Rollins a battu Royce Keys par disqualification, après l'attaque de The 946.",
+    "Liv Morgan a battu Kelani Jordan (John Cena Classic, match sans titre en jeu).",
+    "Penta et Je'Von Evans ont battu Ultranueva (Noam Dar et Romeo Moreno) (John Cena Classic, match sans titre en jeu).",
+    "Charlotte Flair a battu Izzi Dame (John Cena Classic, match sans titre en jeu).",
+    "Kevin Owens a battu Shiloh Hill (John Cena Classic).",
+    "Kendal Grey et Wren Sinclair ont battu Fatal Influence (Fallon Henley et Lainey Reid) (John Cena Classic).",
+    "Cody Rhodes a battu Zilla Fatu (John Cena Classic)."
+   ],
+   "seg": [
+    {
+     "k": "Autre",
+     "t": "À Perth, les catcheurs se réunissent sur la rampe pour dix coups de cloche en hommage à Bronson Reed (Jermaine Haley), suivis d'une vidéo."
+    },
+    {
+     "k": "Promo",
+     "t": "Seth Rollins appelle The 946 sur le ring : il reconnaît leur victoire de Wrestlepalooza. Royce Keys réclame ensuite un match contre lui, et Adam Pearce en fait le combat principal."
+    },
+    {
+     "k": "Backstage",
+     "t": "Rey Mysterio propose son aide et celle de Los Americanos à Seth Rollins, qui refuse pour ne pas mettre en danger sa tournée d'adieu."
+    },
+    {
+     "k": "Attaque",
+     "t": "Ethan Page attaque Chad Gable, nouveau champion Intercontinental, pendant sa célébration et s'acharne sur son nez cassé. Adam Pearce et les officiels les séparent."
+    },
+    {
+     "k": "Backstage",
+     "t": "Becky Lynch tente encore d'éloigner Roxanne Perez du Judgment Day. Raquel Rodriguez s'interpose et veut demander un match entre Perez et Lynch pour la semaine prochaine."
+    },
+    {
+     "k": "Retour",
+     "t": "The 946 s'en prennent à Seth Rollins et à Rey Mysterio venu l'aider ; Jimmy Uso, Jey Uso et Solo Sikoa reviennent et chassent le clan. Jaida Parker repart avec la ceinture de Roman Reigns."
+    },
+    {
+     "k": "Annonce",
+     "t": "En Floride, John Cena ouvre la première « John Cena Classic » et lance le vote des fans, qui désigne un champion et une championne de la soirée."
+    },
+    {
+     "k": "Annonce",
+     "t": "John Cena annonce que WrestleMania 43 aura lieu les 10 et 11 avril 2027. La WWE annonce aussi un Saturday Night's Main Event le 6 mars 2027 au Kia Center d'Orlando."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Après leur match, Kevin Owens lève le bras de Shiloh Hill et salue sa performance."
+    },
+    {
+     "k": "Attaque",
+     "t": "The Vanity Project attaque Zilla Fatu après le combat principal ; Cody Rhodes vient à son secours et Fatu porte un Samoan Spike à Jackson Drake."
+    },
+    {
+     "k": "Célébration",
+     "t": "Le vote des fans couronne Zilla Fatu et Kelani Jordan, premiers champions de la John Cena Classic."
+    }
+   ],
+   "s": "Yahoo Sports / WrestlePurists",
+   "u": "https://sports.yahoo.com/wrestling/articles/wwe-raw-results-12-14-133928112.html"
+  },
+  "WWE|NXT|2026-12-12": {
+   "res": [
+    "Ultranueva (Noam Dar et Romeo Moreno) ont battu The Vanity Project (Brad Baylor et Ricky Smokes) et Hank & Tank (Hank Walker et Tank Ledger) dans un TLC à trois équipes et remportent le titre NXT Tag Team.",
+    "Thea Hail a battu Chantel Monroe par soumission.",
+    "Jackson Drake a battu Zilla Fatu et conserve le titre NXT North American.",
+    "Izzi Dame a battu Zaria, Kali Armstrong, Wren Sinclair et Lizzy Rain et conserve le titre NXT Women's North American.",
+    "Grayson Waller a battu Mason Rook et conserve le titre NXT.",
+    "Los Perros del Mal (Daga, Angel et Berto) ont battu DarkState (Dion Lennox, Cutler James et Osiris Griffin) et conserve le titre AAA World Trios.",
+    "Kendal Grey a battu Kelani Jordan dans un match TLC et remporte le titre NXT Women's."
+   ],
+   "seg": [
+    {
+     "k": "Attaque",
+     "t": "Pendant le match North American, Myka Lockwood place le pied de Jackson Drake sur la corde pour casser un tombé, puis Brad Baylor et Ricky Smokes attaquent Zilla Fatu."
+    },
+    {
+     "k": "Autre",
+     "t": "Chantel Monroe se moque de l'alopécie de Thea Hail pendant leur combat ; après le match, Hail va saluer une fan qui vit avec la même maladie."
+    },
+    {
+     "k": "Célébration",
+     "t": "Après son match, Grayson Waller rend hommage à Bronson Reed en buvant dans sa chaussure."
+    },
+    {
+     "k": "Attaque",
+     "t": "BirthRight attaque Los Perros del Mal après leur match et pose avec les ceintures AAA World Trios."
+    },
+    {
+     "k": "Blessure",
+     "t": "En coulisses, Robert Stone apprend que Kam Hendrix est absent à cause d'une déchirure du muscle pectoral."
+    }
+   ],
+   "s": "WrestlePurists",
+   "u": "https://wrestlepurists.com/wwe-nxt-tlc-results-december-12-2026-kendal-grey-ultranueva/"
+  },
+  "AAA|Lucha Libre AAA|2026-12-12": {
+   "res": [
+    "Hipersónico a battu Joaquin Wilde et Laredo Kid et se qualifie pour la finale à quatre des aspirants au titre Cruiserweight de la AAA.",
+    "Kiana James a battu Faby Apache.",
+    "El Carnicero (avec Pagano) a battu Psycho Clown."
+   ],
+   "seg": [
+    {
+     "k": "Face-à-face",
+     "t": "Rey Fénix, ceinture sur l'épaule, vient serrer la main des quatre qualifiés pour la finale des aspirants et leur souhaite bonne chance."
+    },
+    {
+     "k": "Backstage",
+     "t": "Dorian Roldán demande aux Tokyo Bad Boys d'être lumberjacks pour le match d'El Grande Americano et de le frapper s'il tombe à l'extérieur."
+    },
+    {
+     "k": "Backstage",
+     "t": "Los Perros del Mal, avec Karmen Petrovic, se vantent de leur victoire de la semaine précédente."
+    },
+    {
+     "k": "Backstage",
+     "t": "Dorian Roldán promet à Daga une chance pour le titre de La Parka s'il lui rend un service."
+    },
+    {
+     "k": "Interview",
+     "t": "Andrea Bazarte interroge La Catalina et Flammer."
+    },
+    {
+     "k": "Attaque",
+     "t": "Après le match, Pagano et El Carnicero s'acharnent sur Psycho Clown ; les Psycho Circus accourent pour le secourir."
+    }
+   ],
+   "s": "Pro Wrestling Dot Net",
+   "u": "https://prowrestling.net/site/2026/12/12/aaa-lucha-libre-worldwide-results-12-12-vetters-review-of-kiana-james-vs-faby-apache-el-carnicero-vs-psycho-clown-joaquin-wilde-vs-laredo-kid-vs-hipersonico-in-a-triple-threat-tournament-ma/"
+  },
+  "NJPW|PLE|2026-12-13": {
+   "res": [
+    "Hirooki Goto, YOSHI-HASHI, Shion Obata et Tatsuya Matsumoto ont battu Lance Archer, Alex Zayne, Axe Wang et Yushin Hatazawa.",
+    "Don Fale, Chase Owens et Yoshinobu Kanemaru (House of Torture) ont battu Toru Yano, Togi Makabe et Taisei Nakahara.",
+    "SANADA et Yujiro Takahashi (House of Torture) ont battu Drilla Moloney et Daiki Nagai (Unbound Co.).",
+    "Ryohei Oiwa, Kosei Fujita et Hartley Jackson (TMDK) ont battu Jeff Cobb, OSKAR et Yuto-Ice.",
+    "United Empire (Callum Newman, Great-O-Khan et Jake Lee) et HENARE, Francesco Akira et Jakob Austin Young ont terminé sur un no contest.",
+    "Ren Narita, SHO et Shun Skywalker (House of Torture) ont battu Shota Umino, YOH et Satoshi Kojima.",
+    "Yota Tsuji et Shingo Takagi (Unbound Co.) ont battu Yuya Uemura et Yuji Nagata.",
+    "Boltin Oleg et Aaron Wolf (Beast Fang) ont battu Zack Sabre Jr. et Taichi (Dangerous Tekkers) et remportent le World Tag League 2026."
+   ],
+   "seg": [
+    {
+     "k": "Promo",
+     "t": "Callum Newman insulte ses anciens partenaires au micro avant de quitter la salle avec son groupe."
+    },
+    {
+     "k": "Célébration",
+     "t": "Hiroshi Tanahashi, président de la NJPW, remet les trophées aux vainqueurs du tournoi ; Taichi prend Boltin Oleg et Aaron Wolf dans ses bras."
+    },
+    {
+     "k": "Annonce",
+     "t": "Aaron Wolf défie son propre partenaire Boltin Oleg pour Wrestle Kingdom, le 4 janvier, avec son titre NEVER Openweight en jeu. Oleg accepte et ajoute son titre Strong Openweight."
+    }
+   ],
+   "m": [
+    {
+     "t": "Match à 8 : Hirooki Goto, YOSHI-HASHI, Shion Obata et Tatsuya Matsumoto contre Lance Archer, Alex Zayne, Axe Wang et Yushin Hatazawa",
+     "r": "Matsumoto fait abandonner Hatazawa sur un Figure Four et offre la victoire à son équipe en 7 min 14."
+    },
+    {
+     "t": "Match à 6 : House of Torture (Don Fale, Chase Owens et Yoshinobu Kanemaru) contre Toru Yano, Togi Makabe et Taisei Nakahara",
+     "r": "House of Torture l'emporte : Kanemaru fait abandonner Nakahara sur un Boston Crab."
+    },
+    {
+     "t": "Par équipe : SANADA et Yujiro Takahashi contre Drilla Moloney et Daiki Nagai",
+     "r": "SANADA surprend Nagai avec un petit paquet en s'aidant des cordes."
+    },
+    {
+     "t": "Match à 6 : TMDK (Ryohei Oiwa, Kosei Fujita et Hartley Jackson) contre Jeff Cobb et Knock Out Brothers (OSKAR et Yuto-Ice)",
+     "r": "TMDK s'impose en 8 min 26 sur un senton de Hartley Jackson."
+    },
+    {
+     "t": "Match à 6 : United Empire (Callum Newman, Great-O-Khan et Jake Lee) contre HENARE, Francesco Akira et Jakob Austin Young",
+     "r": "La bagarre éclate avant la cloche et dure une quinzaine de minutes : le match est déclaré sans résultat. HENARE finit menotté à la corde du haut."
+    },
+    {
+     "t": "Match à 6 : House of Torture (Ren Narita, SHO et Shun Skywalker) contre Shota Umino, YOH et Satoshi Kojima",
+     "r": "Narita bat Kojima sur un coup de genou sauté. SHO et YOH continuent de se provoquer après le match."
+    },
+    {
+     "t": "Par équipe : Yota Tsuji et Shingo Takagi contre Yuya Uemura et Yuji Nagata",
+     "r": "Tsuji, champion IWGP, conclut sur Nagata avec le Gene Blaster en 14 min 29."
+    },
+    {
+     "t": "Finale du World Tag League : Beast Fang (Boltin Oleg et Aaron Wolf) contre Dangerous Tekkers (Zack Sabre Jr. et Taichi)",
+     "r": "Après 39 min 32, Wolf bat Taichi sur un Doomsday Device : Beast Fang gagne le World Tag League 2026."
+    }
+   ],
+   "s": "Pro Wrestling Dot Net",
+   "u": "https://prowrestling.net/site/2026/12/13/njpw-world-tag-league-results-12-13-vetters-review-of-zack-sabre-jr-and-taichi-vs-boltin-oleg-and-aaron-wolf-in-the-tournament-finals/"
+  },
+  "Stardom|PLE|2026-12-13": {
+   "res": [
+    "Maki Itoh, Kikyo Furusawa et Rian ont battu Hanan, Yuria Hime et Matoi Hamabe.",
+    "Lady C a battu Starlight Kid et Anne Kanaya.",
+    "Natsupoi, Hazuki et Koguma ont battu Syuri, Ami Sohrei et Kiyoka Kotatsu.",
+    "Saori Anou, Sayaka Kurara, Aya Sakura, Yuna Mizumori et Fuwa-chan ont battu Maika, Utami Hayashishita, Saya Iida, HANAKO et Waka Tsukiyama.",
+    "Hina et Ranna Yagami ont battu Suzu Suzuki et Akira Kurogane, et Konami et Rina.",
+    "Saya Kamitani, Natsuko Tora, Momo Watanabe et Ruaka ont battu AZM, Miyu Amasaki, Mei Seira et Ema Maishima."
+   ],
+   "m": [
+    {
+     "t": "Match à 6 : Maki Itoh, Kikyo Furusawa et Rian contre Hanan, Yuria Hime et Matoi Hamabe",
+     "r": "Matoi Hamabe subit le tombé en 10 min 51, en avant-goût du match pour les titres par équipe New Blood du 19 décembre à Utsunomiya."
+    },
+    {
+     "t": "Triple menace : Lady C contre Starlight Kid contre Anne Kanaya",
+     "r": "Lady C fait le tombé sur Anne Kanaya en 7 min 22."
+    },
+    {
+     "t": "Match à 6 : Natsupoi, Hazuki et Koguma contre Syuri, Ami Sohrei et Kiyoka Kotatsu",
+     "r": "Koguma donne la victoire à son équipe en 11 min 16. Hazuki défiera Hanan pour le titre Wonder of Stardom le 29 décembre."
+    },
+    {
+     "t": "Match à 10 : Saori Anou, Sayaka Kurara, Aya Sakura, Yuna Mizumori et Fuwa-chan contre Maika, Utami Hayashishita, Saya Iida, HANAKO et Waka Tsukiyama",
+     "r": "Saori Anou bat HANAKO en 10 min 19."
+    },
+    {
+     "t": "Triple menace par équipe : Hina et Ranna Yagami contre Suzu Suzuki et Akira Kurogane contre Konami et Rina",
+     "r": "Ranna Yagami fait le tombé sur Akira Kurogane en 10 min 16, avant les matchs de championnat des 24 et 29 décembre."
+    },
+    {
+     "t": "Match à 8 : Saya Kamitani, Natsuko Tora, Momo Watanabe et Ruaka contre AZM, Miyu Amasaki, Mei Seira et Ema Maishima",
+     "r": "Saya Kamitani bat Miyu Amasaki, championne par équipe, en 12 min 44 sur un Star Crusher."
+    }
+   ],
+   "s": "Stardom",
+   "u": "https://wwr-stardom.com/event/20261213_fuji/"
+  },
+  "CMLL|Domingo Familiar|2026-12-13": {
+   "res": [
+    "Eléctrico et Blue Shark ont battu Inquisidor et Sangre Imperial.",
+    "Vaquero Jr. a battu Dark Magic.",
+    "Kira et Hécate ont battu Reyna Isis et Valkyria.",
+    "Las Bestias del Diablo (Akuma, Gemelo Diablo I et Gemelo Diablo II) ont battu Fuerza Tapatía (Star Black, Fugaz et El Gallo Jr.).",
+    "Galeón Fantasma (Zandokan Jr. et Barboza) ont battu Gran Guerrero et Crixus.",
+    "Templario a battu Difunto et conserve le titre CMLL World Middleweight."
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling-news/cmll-domingo-familiar-results-12-13-2026-templario-vs-difunto-galeon-fantasma-kira-more"
+  },
+  "CMLL|Martes de Arena México|2026-12-08": {
+   "res": [
+    "Okumura et Shoma Kato ont battu Fuego et Volcano.",
+    "Los Hijos del Olimpo (Alexius, Astral et Péndulo) ont battu La Ola Negra, Los Siniestros et Los Forajidos dans un cibernético.",
+    "Capitán Suicida a battu Calavera Jr. II et conserve le titre national mexicain Welterweight.",
+    "Titán a battu Yutani et conserve le titre CMLL World Welterweight.",
+    "Místico et Brillante Jr. ont battu Los Depredadores (Volador Jr. et Vegas Depredador)."
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling-news/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more"
+  },
+  "WWE|Evolve|2026-12-09": {
+   "res": [
+    "Vanta The Unknown a battu Wendy Choo par soumission.",
+    "Kale Dixon a battu It's Gal.",
+    "Charlie Dempsey a battu CJ Valor par soumission."
+   ],
+   "seg": [
+    {
+     "k": "Backstage",
+     "t": "Timothy Thatcher assure à Charlie Dempsey qu'il ne perdra pas le contrôle ; Aaron Rourke et Laynie Luck viennent lui parler de Niko Vance."
+    },
+    {
+     "k": "Interview",
+     "t": "Kale Dixon et Alix Brooks parlent à Adrianna Rizzo ; Dixon garde un œil sur le match pour le titre."
+    },
+    {
+     "k": "Attaque",
+     "t": "Des images montrent Kato Sykes obtenir un contrat face à Timothy Thatcher, avant d'être attaqué par Richard Adonis."
+    },
+    {
+     "k": "Promo",
+     "t": "Depuis le salon VIP, Jax Presley se moque du Mog Squad au micro."
+    },
+    {
+     "k": "Contrat",
+     "t": "Harlem Lewis et Harley Riggins signent le contrat de leur match pour le titre ; Timothy Thatcher accepte qu'il se dispute en Extreme Rules la semaine suivante."
+    }
+   ],
+   "s": "Pro Wrestling Dot Net",
+   "u": "https://prowrestling.net/site/2026/12/09/wwe-evolve-results-12-9-vetters-review-of-the-harlem-lewis-and-harley-riggins-contract-signing-charlie-dempsey-vs-cj-valor-wendy-choo-vs-vanta-the-unknown-its-gal-vs-kale-dixon/"
   }
  }
 }
