@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19T05:06:55.000Z",
+ "updated": "2026-12-15",
  "note": "Tournois (rubrique Tournoi de l'app). items : un tournoi = { id, n, k, serie, y, st (à venir | en cours | terminé), from, to, type (bracket | blocs), about, rounds: [{ n, m: [{ a, b, w, res, v (id YouTube officiel) }] }], blocs: [{ n, rows: [{ w, pts }] }] (pts facultatif : sinon l'app compte les points d'après les matchs des rounds ; tant que le tournoi est « en cours », le classement est affiché derrière un spoiler), winner, art: { txt: [...], faits: [...], pop }, src: [{ n, u }] }. series : présentation, anciens gagnants (past : [{ y, w }]), anecdotes. Rempli par la mise à jour du soir ; liens vidéo du modo dans data/links.json (« tn:id »). Champs du modo : lock (true = verrouillé : la mise à jour du soir ne modifie ni ne supprime ce tournoi), feat (à la une), img (image), modo (date de sa dernière modif).",
  "items": [
   {
@@ -123,11 +123,11 @@
    "k": "NJPW",
    "serie": "wtl",
    "y": 2026,
-   "st": "à venir",
+   "st": "terminé",
    "from": "2026-11-23",
    "to": "2026-12-13",
    "type": "blocs",
-   "about": "16 soirées, du 23 novembre (Yokohama Budokan) au 13 décembre (finale au Grand Messe Kumamoto). Les équipes seront ajoutées dès leur annonce. Tous les shows sont sur NJPW World.",
+   "about": "16 équipes en deux blocs de 8, du 23 novembre (Yokohama Budokan) au 13 décembre (finale au Grand Messe Kumamoto) : 2 points la victoire. Les deux premiers de chaque bloc vont en demi-finale.",
    "src": [
     {
      "n": "POST Wrestling",
@@ -136,8 +136,137 @@
     {
      "n": "Fightful",
      "u": "https://www.fightful.com/?p=327173"
+    },
+    {
+     "n": "F4W/WON (finale)",
+     "u": "https://www.f4wonline.com/news/new-japan/njpw-crowns-world-tag-league-2026-winners-wrestle-kingdom-title-match-set/"
+    },
+    {
+     "n": "Fightful (classements)",
+     "u": "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/"
+    },
+    {
+     "n": "Slam Wrestling (demi-finales)",
+     "u": "https://slamwrestling.net/news/world-tag-league-semi-final-results-december-11th-2026/"
     }
-   ]
+   ],
+   "winner": "Aaron Wolf et Boltin Oleg",
+   "blocs": [
+    {
+     "n": "Bloc A",
+     "rows": [
+      {
+       "w": "Aaron Wolf et Boltin Oleg",
+       "pts": 10
+      },
+      {
+       "w": "Knock Out Brothers (Yuto-Ice et OSKAR)",
+       "pts": 10
+      },
+      {
+       "w": "Yota Tsuji et Jeff Cobb",
+       "pts": 8
+      },
+      {
+       "w": "Callum Newman et Jake Lee",
+       "pts": 8
+      },
+      {
+       "w": "Lance Archer et Alex Zayne",
+       "pts": 8
+      },
+      {
+       "w": "Yuya Uemura et Yuji Nagata",
+       "pts": 4
+      },
+      {
+       "w": "SANADA et Yujiro Takahashi",
+       "pts": 4
+      },
+      {
+       "w": "Ryohei Oiwa et Hartley Jackson",
+       "pts": 4
+      }
+     ]
+    },
+    {
+     "n": "Bloc B",
+     "rows": [
+      {
+       "w": "Zack Sabre Jr. et Taichi",
+       "pts": 10
+      },
+      {
+       "w": "Shingo Takagi et Drilla Moloney",
+       "pts": 10
+      },
+      {
+       "w": "Ren Narita et Shun Skywalker",
+       "pts": 10
+      },
+      {
+       "w": "Hirooki Goto et YOSHI-HASHI",
+       "pts": 8
+      },
+      {
+       "w": "Great-O-Khan et HENARE",
+       "pts": 8
+      },
+      {
+       "w": "Toru Yano et Togi Makabe",
+       "pts": 4
+      },
+      {
+       "w": "Bad Luck Fale et Chase Owens",
+       "pts": 4
+      },
+      {
+       "w": "Shota Umino et Satoshi Kojima",
+       "pts": 2
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "n": "Demi-finales · 11 décembre (Kagoshima)",
+     "m": [
+      {
+       "a": "Aaron Wolf et Boltin Oleg",
+       "b": "Shingo Takagi et Drilla Moloney",
+       "w": "Aaron Wolf et Boltin Oleg",
+       "res": "Wolf et Boltin gagnent avec le Mad Bomb sur Moloney."
+      },
+      {
+       "a": "Zack Sabre Jr. et Taichi",
+       "b": "Yuto-Ice et OSKAR",
+       "w": "Zack Sabre Jr. et Taichi",
+       "res": "Taichi fait le tombé sur Yuto-Ice avec le Black Mephisto."
+      }
+     ]
+    },
+    {
+     "n": "Finale · 13 décembre (Kumamoto)",
+     "m": [
+      {
+       "a": "Aaron Wolf et Boltin Oleg",
+       "b": "Zack Sabre Jr. et Taichi",
+       "w": "Aaron Wolf et Boltin Oleg",
+       "res": "Après près de 40 minutes, Wolf fait le tombé sur Taichi avec le Mad Bomb."
+      }
+     ]
+    }
+   ],
+   "art": {
+    "txt": [
+     "Aaron Wolf et Boltin Oleg, l'équipe Beast Fang, remportent le World Tag League 2026. Premiers du bloc A, ils écartent Shingo Takagi et Drilla Moloney en demi-finale, puis Zack Sabre Jr. et Taichi au bout d'une finale de près de 40 minutes à Kumamoto.",
+     "Les deux partenaires, chacun champion en simple, ont aussitôt accepté de s'affronter à Wrestle Kingdom 21 avec leurs deux titres en jeu : le NEVER Openweight de Wolf et le Strong Openweight de Boltin. Ils ont aussi défié les Knock Out Brothers, champions IWGP par équipe, à une date qui reste à fixer."
+    ],
+    "faits": [
+     "Les deux équipes finalistes avaient 10 points dans leur bloc (5 victoires, 2 défaites).",
+     "Dans chaque bloc, au moins deux équipes ont terminé à égalité à 10 points."
+    ]
+   }
   },
   {
    "id": "aew-cc-2026",
@@ -148,7 +277,7 @@
    "st": "en cours",
    "from": "2026-11-18",
    "type": "blocs",
-   "about": "12 catcheurs en deux ligues de 6 (Gold et Blue), tous contre tous : 3 points la victoire, 1 point le match nul. Les deux premiers de chaque ligue vont en demi-finale ; demi-finales et finale le 19 décembre à Worlds End (Minneapolis). Le vainqueur devient champion continental (Jon Moxley, le champion, est dans la ligue Gold).",
+   "about": "12 catcheurs en deux ligues de 6 (Gold et Blue), tous contre tous : 3 points la victoire, 1 point le match nul. Les deux premiers de chaque ligue vont en demi-finale ; demi-finales et finale le 19 décembre à Worlds End (Minneapolis). Le vainqueur devient champion continental (Jon Moxley, le champion, est dans la ligue Gold). Blessés, Daniel Garcia est remplacé par Konosuke Takeshita et Tommaso Ciampa s'est retiré. Derniers matchs de ligue à Dynamite le 16 décembre.",
    "src": [
     {
      "n": "AEW (site officiel)",
@@ -173,6 +302,14 @@
     {
      "n": "Fightful",
      "u": "https://www.fightful.com/?p=328480"
+    },
+    {
+     "n": "411mania (classement du 9 déc.)",
+     "u": "https://411mania.com/wrestling/updated-continental-classic-2026-standings-12-9-26/"
+    },
+    {
+     "n": "Catch-Newz (Dynamite du 16 déc.)",
+     "u": "https://catch-newz.com/aew/newz/62071-preview-aew-dynamite-16-decembre-2026"
     }
    ],
    "to": "2026-12-19",
@@ -181,22 +318,28 @@
      "n": "Ligue Gold",
      "rows": [
       {
-       "w": "Jon Moxley"
+       "w": "Orange Cassidy",
+       "pts": 9
       },
       {
-       "w": "Kevin Knight"
+       "w": "Jon Moxley",
+       "pts": 6
       },
       {
-       "w": "Orange Cassidy"
+       "w": "Kevin Knight",
+       "pts": 6
       },
       {
-       "w": "Nick Wayne"
+       "w": "Nick Wayne",
+       "pts": 6
       },
       {
-       "w": "Mike Bailey"
+       "w": "Mike Bailey",
+       "pts": 6
       },
       {
-       "w": "Tommaso Ciampa"
+       "w": "Tommaso Ciampa",
+       "pts": 6
       }
      ]
     },
@@ -204,22 +347,28 @@
      "n": "Ligue Blue",
      "rows": [
       {
-       "w": "Jay White"
+       "w": "Bandido",
+       "pts": 7
       },
       {
-       "w": "Adam Page"
+       "w": "Jay White",
+       "pts": 6
       },
       {
-       "w": "Brody King"
+       "w": "Adam Page",
+       "pts": 6
       },
       {
-       "w": "Daniel Garcia"
+       "w": "Brody King",
+       "pts": 6
       },
       {
-       "w": "Ricochet"
+       "w": "Ricochet",
+       "pts": 6
       },
       {
-       "w": "Bandido"
+       "w": "Konosuke Takeshita",
+       "pts": 4
       }
      ]
     }
@@ -262,6 +411,60 @@
       {
        "a": "Tommaso Ciampa",
        "b": "Kevin Knight"
+      }
+     ]
+    },
+    {
+     "n": "Soirée 7 · Dynamite « Winter Is Coming » du 9 déc. (Monterrey)",
+     "m": [
+      {
+       "a": "Konosuke Takeshita",
+       "b": "Jay White",
+       "w": "Konosuke Takeshita",
+       "res": "Ligue Blue : première victoire de Takeshita dans le tournoi."
+      },
+      {
+       "a": "Bandido",
+       "b": "Brody King",
+       "w": "Bandido",
+       "res": "Ligue Blue : Bandido bat son partenaire d'équipe."
+      },
+      {
+       "a": "Adam Page",
+       "b": "Ricochet",
+       "w": "Adam Page",
+       "res": "Ligue Blue : victoire de Page dans le main event."
+      },
+      {
+       "a": "Kevin Knight",
+       "b": "Orange Cassidy",
+       "w": "Kevin Knight",
+       "res": "Ligue Gold : première défaite de Cassidy."
+      }
+     ]
+    },
+    {
+     "n": "Dernière soirée de ligue · Dynamite du 16 déc. (Oklahoma City)",
+     "m": [
+      {
+       "a": "Brody King",
+       "b": "Adam Page"
+      },
+      {
+       "a": "Jay White",
+       "b": "Bandido"
+      },
+      {
+       "a": "Konosuke Takeshita",
+       "b": "Ricochet"
+      },
+      {
+       "a": "Jon Moxley",
+       "b": "Nick Wayne"
+      },
+      {
+       "a": "Kevin Knight",
+       "b": "Mike Bailey"
       }
      ]
     }
@@ -587,7 +790,12 @@
    "anec": [
     "Bishamon (Hirooki Goto et YOSHI-HASHI) détient le record de victoires : 3."
    ],
-   "past": [],
+   "past": [
+    {
+     "y": 2026,
+     "w": "Aaron Wolf et Boltin Oleg"
+    }
+   ],
    "src": [
     {
      "n": "POST Wrestling",

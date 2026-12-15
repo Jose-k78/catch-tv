@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "promotions": {
   "WWE": {
    "c": [
@@ -107,6 +107,26 @@
       "Titres par équipe de NXT (Tables, Ladders & Chairs à trois équipes) : The Vanity Project (Brad Baylor et Ricky Smokes) contre Noam Dar et Romeo Moreno contre Hank Walker et Tank Ledger",
       "Thea Hail contre Chantel Monroe",
       "Titres AAA World Trios : Los Perros del Mal (Daga, Angel et Berto) contre Darkstate (Dion Lennox, Osiris Griffin et Cutler James) contre BirthRight (Lexis King, Charlie Dempsey, Channing Lorenzo et Uriah Connors)"
+     ]
+    },
+    {
+     "t": "Royal Rumble",
+     "d": "2027-02-06",
+     "w": "Glendale (Arizona)",
+     "v": "State Farm Stadium"
+    },
+    {
+     "t": "Worlds Collide",
+     "d": "2026-12-15",
+     "w": "Kissimmee (Floride)",
+     "v": "AdventHealth Arena",
+     "card": [
+      "Cody Rhodes contre El Grande Americano contre Tony D’Angelo",
+      "Kevin Owens contre La Parka contre Myles Borne",
+      "Penta et Je’Von Evans contre Axiom et Nathan Frazer contre Hank Walker et Tank Ledger",
+      "Alpha Academy contre Danhausen et Mr. Iguana contre Sean Legacy et Dorian Van Dux",
+      "Fatal Influence contre Las Tóxicas contre Zaria et Lizzy Rain",
+      "Finn Bálor et Charlotte Flair contre Johnny Gargano et Candice LeRae contre The Vanity Project contre The Judgment Day"
      ]
     }
    ],
@@ -271,7 +291,7 @@
      "d": "2026-12-19",
      "w": "Minneapolis",
      "v": "Target Center Minneapolis",
-     "h": "19:00",
+     "h": "20:00",
      "tz": "America/New_York",
      "dur": 240,
      "card": [
@@ -284,6 +304,12 @@
       "Demi-finale du Continental Classic : vainqueur du bloc Blue contre 2e du bloc Gold (à déterminer)",
       "Finale du Continental Classic, titre Continental de la AEW : vainqueurs des demi-finales (à déterminer)"
      ]
+    },
+    {
+     "t": "Revolution",
+     "d": "2027-04-10",
+     "w": "Los Angeles",
+     "v": "SoFi Stadium"
     }
    ],
    "s": {
@@ -300,6 +326,14 @@
       {
        "t": "Dynamite — Blood & Guts",
        "d": "2026-11-04"
+      },
+      {
+       "t": "Dynamite — Holiday Bash",
+       "d": "2026-12-23"
+      },
+      {
+       "t": "Dynamite — New Year’s Smash",
+       "d": "2027-01-01"
       }
      ],
      "h": "20:00",
@@ -311,7 +345,16 @@
      "wd": 6,
      "p": "TNT · HBO Max",
      "l": "https://www.hbomax.com/",
-     "e": [],
+     "e": [
+      {
+       "t": "Collision — Holiday Bash",
+       "d": "2026-12-26"
+      },
+      {
+       "t": "Collision — New Year’s Smash",
+       "d": "2027-01-02"
+      }
+     ],
      "h": "20:00",
      "tz": "America/New_York",
      "dur": 120
@@ -824,7 +867,8 @@
       "Titres IWGP Junior Heavyweight par équipe : Místico (partenaire à déterminer) contre Unbound Co. (Taiji Ishimori et Robbie X) contre Ichiban Sweet Boys (Robbie Eagles et Kosei Fujita)",
       "King vs. Prince : Will Ospreay contre Callum Newman",
       "Unbound Deathmatch : Shingo Takagi contre Jon Moxley",
-      "Ryohei Oiwa contre MJF"
+      "Ryohei Oiwa contre MJF",
+      "Double titre, NEVER Openweight et NJPW Strong Openweight : Aaron Wolf contre Boltin Oleg"
      ]
     },
     {
@@ -1031,7 +1075,14 @@
      "v": "Ryōgoku Kokugikan",
      "h": "17:00",
      "tz": "Asia/Tokyo",
-     "dur": 240
+     "dur": 240,
+     "card": [
+      "Titre World of Stardom : Suzu Suzuki contre Rina",
+      "Titre Wonder of Stardom : Hanan contre Hazuki",
+      "Titres Goddesses of Stardom par équipe : 02line (AZM et Miyu Amasaki) contre Black Swan (Momo Watanabe et Saya Kamitani)",
+      "Titre High Speed : Yuna Mizumori contre Ema Maishima",
+      "Natsupoi contre Rian (dernier match simple de Natsupoi avant sa retraite)"
+     ]
     },
     {
      "t": "New Year Dream",
@@ -1171,7 +1222,14 @@
      "t": "First Dream 2027",
      "d": "2027-01-03",
      "w": "Tokyo",
-     "v": "Ebara Wave Arena Ota"
+     "v": "Ebara Wave Arena Ota",
+     "h": "14:30",
+     "tz": "Asia/Tokyo",
+     "dur": 240,
+     "card": [
+      "Titre mondial de Marigold : Mayu Iwatani contre Miku Aono",
+      "Victoria Yuzuki contre Chi Chi"
+     ]
     }
    ],
    "fr": [
