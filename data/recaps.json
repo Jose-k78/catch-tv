@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": {
   "WWE|PLE|2026-10-31": {
    "txt": "Au Performance Center d’Orlando. Kelani Jordan défend le titre féminin de NXT face à Wren Sinclair, et Grayson Waller met le titre de NXT en jeu contre Tony D’Angelo ou Myles Borne. Carte encore susceptible d’évoluer.",
@@ -15,21 +15,6 @@
    "txt": "Au Hiroshima Sun Plaza. Gabe Kidd défend le titre IWGP Global contre Taichi. Kenny Omega affronte Tsuji et Oleg dans un match à trois : s’il l’emporte, il obtient un match pour le titre de Tsuji au Tokyo Dome. Jon Moxley fait son retour, et la finale du Super Jr. Tag League est au programme.",
    "s": "Wrestling Inc.",
    "u": "https://www.wrestlinginc.com/2285416/aew-njpw-power-struggle-2026-kenny-omega-jon-moxley-matches-announced/"
-  },
-  "Stardom|PLE|2026-10-29": {
-   "txt": "À l’EBARA WAVE Arena Ota, à Tokyo. Suzu Suzuki défend le World of Stardom Championship face à Starlight Kid, et un match mixte oppose Natsupoi et Shingo Takagi à Yuna Mizumori et Hirooki Goto.",
-   "s": "Stardom (site officiel)",
-   "u": "https://wwr-stardom.com/en/news/261011card2/"
-  },
-  "TNA|Impact|2026-10-29": {
-   "txt": "Cet épisode d’Impact, enregistré au Dothan Civic Center (Alabama), met deux titres en jeu. Amazing Red défend le titre de la X Division contre Cedric Alexander, et M by Elegance remet le titre Knockouts TV en jeu face à Jada Stone. Au programme aussi : Elijah contre Ryan Nemeth et John Skyler contre AJ Francis.",
-   "s": "ProWrestling.net",
-   "u": "https://prowrestling.net/site/2026/10/26/tna-impact-preview-two-title-matches-advertised-for-thursdays-show/"
-  },
-  "WWE|SmackDown|2026-10-30": {
-   "txt": "SmackDown s’arrête au Charleston Coliseum de Charleston (Virginie-Occidentale), à huit jours de Crown Jewel à Riyad. Sami Zayn remet en jeu le titre incontesté de la WWE face à Trick Williams, tandis que Chelsea Green défend le titre féminin de la WWE contre Nikki Bella, qui avait elle-même choisi cette date. CM Punk, Cody Rhodes, Jade Cargill, Tiffany Stratton et Gunther sont annoncés, avec les derniers préparatifs avant Riyad.",
-   "s": "Sacnilk",
-   "u": "https://www.sacnilk.com/news/wwe_smackdown_103026_predictions_preview_match_card_and_how_to_watch"
   },
   "AEW|Dynamite|2026-11-04": {
    "txt": "Dynamite s’installe au VyStar Veterans Memorial Arena de Jacksonville (Floride) pour une soirée spéciale Blood & Guts. En vedette, le grand match en cage à douze : Will Ospreay, Adam Copeland, Darby Allin, Sting (Steven Borden) et les Young Bucks contre Kyle Fletcher, Kevin Knight, Kazuchika Okada, Wardlow, Mark Davis et Jake Doyle. Une version féminine du Blood & Guts reste possible après les tensions des dernières semaines.",
@@ -222,9 +207,9 @@
    "u": "https://www.fightful.com/?p=342020"
   },
   "AAA|PLE|2026-12-19": {
-   "txt": "Guerra de Titanes revient à l'Arena Guadalajara. El Grande Americano défend le Megacampeonato de la AAA face à Dominik Mysterio dans un lumberjack match, et une finale à quatre, avec Jack Cartwheel, Decibel et Takuma, désigne l'aspirant n°1 au titre mondial Cruiserweight.",
-   "s": "Khel Now",
-   "u": "https://khelnow.com/wwe/matches-announced-wwe-x-aaa-guerra-de-titanes-202612"
+   "txt": "Guerra de Titanes revient à l'Arena Guadalajara. El Grande Americano défend le titre Mega de la AAA face à Dominik Mysterio dans un lumberjack match. Jack Cartwheel, Decibel, Takuma et Hipersónico se disputent la place d'aspirant n°1 au titre Cruiserweight, et Psycho Clown doit affronter seul Pagano et El Carnicero.",
+   "s": "Pro Wrestling Dot Net",
+   "u": "https://prowrestling.net/site/2026/12/12/aaa-lucha-libre-worldwide-results-12-12-vetters-review-of-kiana-james-vs-faby-apache-el-carnicero-vs-psycho-clown-joaquin-wilde-vs-laredo-kid-vs-hipersonico-in-a-triple-threat-tournament-ma/"
   },
   "WWE|Raw|2026-12-14": {
    "txt": "Raw vit une soirée double : une première émission depuis la RAC Arena de Perth, au lendemain de Wrestlepalooza, puis la toute première « John Cena Classic » au complexe ESPN Wide World of Sports, près d'Orlando, à l'heure habituelle de Raw. Stephanie Vaquer affronte Bayley pour désigner la prochaine aspirante au titre féminin mondial de Liv Morgan, et les suites de Wrestlepalooza sont au programme.",
@@ -235,6 +220,26 @@
    "txt": "Collision « Winter Is Coming », enregistré à l'Arena Monterrey au Mexique, met quatre titres en jeu à une semaine de Worlds End. Ilja Dragunov défend le titre AEW National contre Josh Alexander, Wrathlander remettent le titre féminin par équipe en jeu face à Athena et Billie Starkz, les Motor City Machine Guns font équipe avec les Young Bucks, et Darby Allin s'associe à Steve Borden.",
    "s": "PWTorch",
    "u": "https://www.pwtorch.com/site/2026/12/12/aew-winter-is-coming-collision-results-12-12-dragunov-vs-josh-alexander-for-national-title-wrathlander-defend-tag-titles-against-athena-starkz-mcmg-team-with-young-bucks-new-level-s/"
+  },
+  "WWE|NXT|2026-12-15": {
+   "txt": "NXT vit les suites de TLC, trois jours après les championnats d'Orlando. The Vanity Project (Jackson Drake, Brad Baylor et Ricky Smokes, accompagnés de Myka Lockwood) affronte Noam Dar, Romeo Moreno et Zilla Fatu dans un match à six né des rivalités de samedi. Tristan Angels se mesure aussi à E.K. Prosper.",
+   "s": "Ringside News",
+   "u": "https://www.ringsidenews.com/two-matches-announced-december-15-wwe-nxt-following-tlc"
+  },
+  "WWE|Evolve|2026-12-16": {
+   "txt": "Le titre Evolve est au centre de l'épisode : Harlem Lewis affronte Harley Riggins dans un match en Extreme Rules, une règle acceptée par Timothy Thatcher lors d'une signature de contrat mouvementée. Kale Dixon a déjà prévenu qu'il suivrait ce combat de près.",
+   "s": "Pro Wrestling Dot Net",
+   "u": "https://prowrestling.net/site/2026/12/09/wwe-evolve-results-12-9-vetters-review-of-the-harlem-lewis-and-harley-riggins-contract-signing-charlie-dempsey-vs-cj-valor-wendy-choo-vs-vanta-the-unknown-its-gal-vs-kale-dixon/"
+  },
+  "WWE|PLE|2026-12-16": {
+   "txt": "Worlds Collide: Doomsday réunit des catcheurs de la WWE, de NXT et de la AAA dans une soirée liée au film « Avengers: Doomsday », enregistrée la veille à l'ESPN Wide World of Sports, près d'Orlando. Cody Rhodes, El Grande Americano et Tony D'Angelo s'affrontent dans un match à trois, tout comme Kevin Owens, La Parka et Myles Borne. Penta et Je'Von Evans font face à Fraxiom et à Hank & Tank, et un match mixte oppose quatre équipes, dont Finn Bálor et Charlotte Flair.",
+   "s": "Wikipédia",
+   "u": "https://en.wikipedia.org/wiki/Worlds_Collide:_Doomsday"
+  },
+  "AEW|Dynamite|2026-12-16": {
+   "txt": "Soirée spéciale de trois heures, avec Dynamite puis Collision, à l'OG&E Coliseum d'Oklahoma City, dernier arrêt avant Worlds End. Cinq matchs du Continental Classic décident des demi-finalistes, dont Konosuke Takeshita contre Ricochet, Jon Moxley contre Nick Wayne et Hangman Adam Page contre Brody King. MJF et Kyle Fletcher se retrouvent face à face avant leur ladder match, Adam Copeland discute avec Mick Foley et la AEW rend hommage à Jim Ross.",
+   "s": "Ringside News",
+   "u": "https://www.ringsidenews.com/aew-dynamite-collision-december-16-lineup-revealed-three-hour-worlds-end-go-home-show"
   }
  }
 }
