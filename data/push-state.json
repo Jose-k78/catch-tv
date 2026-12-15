@@ -1,13 +1,7 @@
 {
- "at": "2026-12-14T08:11:02.929Z",
+ "at": "2026-12-15T05:33:46.209Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/61720-cyber-monday-les-derniers-soldes-du-wwe-shop-avant-noel-2026": "2026-11-30",
-  "a:https://www.catch-newz.com/international/newz/61732-carte-du-jour-7-de-la-njpw-world-tag-league-2026": "2026-11-30",
-  "a:https://www.catch-newz.com/international/newz/61724-carte-de-cmll-lunes-clasico-du-30-novembre-2026": "2026-11-30",
-  "a:https://www.catch-newz.com/international/resultats/61712-resultats-du-jour-6-de-la-njpw-world-tag-league-2026": "2026-11-30",
-  "a:https://www.catch-arena.com/bronson-reed-est-decede-a-38-ans-wwe-confirme-un-deces-lie-a-des-complications-medicales/": "2026-11-30",
-  "ple:Marigold:2026-11-30": "2026-11-30",
   "a:https://www.catch-newz.com/wwe/newz/61759-wwe-raw-royce-keys-et-le-946-pulverisent-roman-reigns-et-lenvoient-a-linfirmerie": "2026-12-01",
   "a:https://www.catch-newz.com/wwe/newz/61754-wwe-raw-rey-mysterio-annonce-que-sa-tournee-dadieu-debutera-le-4-janvier-2027": "2026-12-01",
   "a:https://www.catch-newz.com/wwe/newz/61735-la-wwe-annonce-les-matchs-du-john-cena-classic-2026": "2026-12-01",
@@ -438,7 +432,47 @@
   "c:AAA:2026-12-19:o1a21x": "2026-12-14",
   "c:AAA:2026-12-26:5ttxg8": "2026-12-14",
   "c:AAA:2026-12-26:16hs94h": "2026-12-14",
-  "c:NJPW:2027-01-04:7vw1tr": "2026-12-14"
+  "c:NJPW:2027-01-04:7vw1tr": "2026-12-14",
+  "a:https://www.catch-newz.com/wwe/newz/62114-les-premiers-champions-du-john-cena-classic-sont-couronnes": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62118-la-wwe-officialise-les-dates-de-wrestlemania-43": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/resultats/62112-wwe-john-cena-classic-2026": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62086-wwe-raw-la-bloodline-de-retour-en-australie-pour-sattaquer-a-royce-keys-et-a-946": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62113-saturday-nights-main-event-de-retour-en-mars-2027": "2026-12-15",
+  "a:https://www.catch-newz.com/aew/newz/62087-tyler-breeze-et-wendy-choo-feront-leur-debut-la-roh": "2026-12-15",
+  "a:https://www.catch-newz.com/aew/newz/62104-anthony-bowens-officialise-son-avenir-aew": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62102-un-documentaire-sur-les-scandales-de-vince-mcmahon-et-la-wwe-bientot-sur-hbo-max": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62092-plus-de-visibilite-a-venir-pour-wwe-main-event": "2026-12-15",
+  "a:https://www.catch-newz.com/aew/newz/62096-la-stardom-reste-la-priorite-de-azm": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/resultats/62089-spoilers-wwe-nxt-15-decembre-2026": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62091-wwe-raw-ethan-page-se-venge-et-tabasse-le-champion-intercontinental-chad-gable-jusquau-sang": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62090-wwe-raw-cruz-montana-et-carmelo-hayes-repartent-de-perth-avec-une-nouvelle-victoire": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/newz/62088-wwe-raw-bayley-piege-stephanie-vaquer-dans-un-roll-up-et-devient-challengeuse-n-1-au-titre-de-liv-morgan": "2026-12-15",
+  "a:https://www.catch-arena.com/bronson-reed-est-mort-dune-blessure-accidentelle-apres-crown-jewel-wwe/": "2026-12-15",
+  "a:https://www.catch-arena.com/aew-world-tag-team-championship-trois-equipes-sacrees-en-2026/": "2026-12-15",
+  "a:https://www.catch-newz.com/wwe/resultats/62085-wwe-raw-14-decembre-2026": "2026-12-15",
+  "a:https://www.voxcatch.fr/2026/12/14/resultats-wwe-raw-14-decembre-2026/": "2026-12-15",
+  "a:https://www.catch-arena.com/une-nouvelle-docuserie-devoile-les-accusations-contre-vince-mcmahon-des-janvier/": "2026-12-15",
+  "a:https://www.catch-arena.com/the-young-bucks-enthousiastes-a-lidee-du-show-aew-au-sofi-stadium-en-2027/": "2026-12-15",
+  "a:https://www.catch-arena.com/wwe-smackdown-du-4-decembre-stabilise-ses-audiences-malgre-une-legere-baisse-des-cotes/": "2026-12-15",
+  "a:https://www.catch-arena.com/kelly-kelly-en-route-pour-un-possible-retour-lors-du-john-cena-classic-a-raw/": "2026-12-15",
+  "a:https://www.catch-arena.com/trick-williams-revient-a-smackdown-et-offre-un-combat-de-titre-a-damian-priest/": "2026-12-15",
+  "c:AEW:2026-12-19:4ocpe8": "2026-12-15",
+  "c:AEW:2026-12-19:5qsa1u": "2026-12-15",
+  "c:AEW:2026-12-19:wewm30": "2026-12-15",
+  "c:AAA:2026-12-19:x6i9xc": "2026-12-15",
+  "c:NJPW:2027-01-04:1xpl1dj": "2026-12-15",
+  "c:NJPW:2027-01-04:xgdz4a": "2026-12-15"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 23 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "23 nouvelles infos"
+   }
+  ]
+ }
 }
