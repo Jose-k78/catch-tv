@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -104,7 +104,42 @@
    ],
    "disc": true,
    "era": "WWE, ROH et AEW, depuis 1999",
-   "txt": "Le « Best in the World » : 434 jours de règne comme champion de la WWE (2011-2013), départ fracassant en 2014, passage par la AEW, puis retour à la WWE fin 2023."
+   "txt": "Le « Best in the World » : 434 jours de règne comme champion de la WWE (2011-2013), départ fracassant en 2014, passage par la AEW, puis retour à la WWE fin 2023.",
+   "sh": [
+    "SmackDown"
+   ],
+   "al": "face",
+   "alD": "2021-08-20",
+   "nick": "The Best in the World, The Second City Saint",
+   "from": "Chicago, Illinois",
+   "ht": "1,88 m",
+   "wt": "99 kg",
+   "fin": "GTS (Go To Sleep)",
+   "teams": "CMFTR, Straight Edge Society, The New Nexus, Second City Saints",
+   "last": [
+    {
+     "t": "The 946 (Cruz Montana et Carmelo Hayes) contre CM Punk et Seth Rollins",
+     "ev": "Wrestlepalooza",
+     "d": "2026-12-12",
+     "r": "Défaite : Royce Keys frappe Rollins avec la ceinture pendant que Jaida Parker occupe l'arbitre, et Montana fait le tombé."
+    }
+   ],
+   "news": [
+    {
+     "t": "The 946 bat CM Punk et Seth Rollins à Wrestlepalooza",
+     "u": "https://www.fightful.com/wrestling/946-defeat-cm-punk-and-seth-rollins-at-wwe-wrestlepalooza/",
+     "s": "Fightful",
+     "d": "2026-12-12",
+     "tr": true
+    },
+    {
+     "t": "SmackDown : le partenaire surprise de Seth Rollins pour Wrestlepalooza est révélé",
+     "u": "https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec11",
+     "s": "Sports Illustrated",
+     "d": "2026-12-11",
+     "tr": true
+    }
+   ]
   },
   "Sami Zayn": {
    "k": "WWE",
@@ -135,7 +170,9 @@
    ],
    "disc": true,
    "era": "WWE, depuis 2013",
-   "txt": "Ancien El Generico sur le circuit indépendant, il devient l’un des chouchous du public à NXT puis à la WWE. Son arc avec la Bloodline en 2022-2023 est l’une des histoires les plus suivies de la décennie."
+   "txt": "Ancien El Generico sur le circuit indépendant, il devient l’un des chouchous du public à NXT puis à la WWE. Son arc avec la Bloodline en 2022-2023 est l’une des histoires les plus suivies de la décennie.",
+   "al": "heel",
+   "alD": "2026-08-21"
   },
   "Liv Morgan": {
    "k": "WWE",
@@ -162,7 +199,9 @@
    ],
    "disc": true,
    "era": "WWE, depuis 2014",
-   "txt": "Révélée au sein des Riott Squad, elle remporte la mallette Money in the Bank en 2022 et l’encaisse le soir même sur Ronda Rousey. Plusieurs fois championne du monde féminine."
+   "txt": "Révélée au sein des Riott Squad, elle remporte la mallette Money in the Bank en 2022 et l’encaisse le soir même sur Ronda Rousey. Plusieurs fois championne du monde féminine.",
+   "al": "heel",
+   "alD": "2024-07-08"
   },
   "Becky Lynch": {
    "k": "WWE",
@@ -274,7 +313,32 @@
    ],
    "disc": true,
    "era": "NJPW et AEW, depuis 2000",
-   "txt": "Le « Cleaner » canadien marque la NJPW avec ses matchs légendaires contre Kazuchika Okada, puis devient l’un des membres fondateurs et champion du monde de la AEW."
+   "txt": "Le « Cleaner » canadien marque la NJPW avec ses matchs légendaires contre Kazuchika Okada, puis devient l’un des membres fondateurs et champion du monde de la AEW.",
+   "al": "face",
+   "alD": "2026-08-30",
+   "nick": "The Cleaner, The Best Bout Machine, The God of Professional Wrestling",
+   "from": "Winnipeg, Manitoba (Canada)",
+   "ht": "1,83 m",
+   "wt": "104 kg",
+   "debut": "2000",
+   "fin": "One-Winged Angel, V-Trigger",
+   "teams": "The Elite",
+   "last": [
+    {
+     "t": "Kenny Omega contre Yota Tsuji contre Boltin Oleg",
+     "ev": "NJPW Power Struggle (novembre 2026)",
+     "r": "Victoire : tombé sur Tsuji avec le One-Winged Angel, qui lui vaut un match pour le titre IWGP à Wrestle Kingdom 21."
+    }
+   ],
+   "news": [
+    {
+     "t": "Kenny Omega bat Yota Tsuji et obtient sa chance au titre IWGP à Wrestle Kingdom 21",
+     "u": "https://wrestlepurists.com/kenny-omega-defeats-yota-tsuji-to-earn-iwgp-heavyweight-championship-shot-for-wrestle-kingdom-21/",
+     "s": "WrestlePurists",
+     "d": "2026-11-03",
+     "tr": true
+    }
+   ]
   },
   "Darby Allin": {
    "k": "AEW",
@@ -314,7 +378,9 @@
    ],
    "disc": true,
    "era": "WWE et AEW, depuis 2010",
-   "txt": "Ex-Sasha Banks à la WWE, plusieurs fois championne et figure de la révolution féminine, elle rejoint la AEW en 2024."
+   "txt": "Ex-Sasha Banks à la WWE, plusieurs fois championne et figure de la révolution féminine, elle rejoint la AEW en 2024.",
+   "al": "heel",
+   "alD": "2024-07-03"
   },
   "Konosuke Takeshita": {
    "k": "NJPW",
@@ -384,7 +450,32 @@
    ],
    "disc": true,
    "era": "Stardom, depuis 2017",
-   "txt": "Ancienne gymnaste, elle s’est imposée comme l’une des stars de Stardom et a été championne du monde de la fédération."
+   "txt": "Ancienne gymnaste, elle s’est imposée comme l’une des stars de Stardom et a été championne du monde de la fédération.",
+   "al": "heel",
+   "alD": "2024-07-28",
+   "nick": "Golden Phoenix, Phenex Queen",
+   "from": "Préfecture de Kanagawa, Japon",
+   "ht": "1,68 m",
+   "wt": "58 kg",
+   "fin": "Star Crusher, Phoenix Splash, Running Shooting Star Press, Sickle Hold",
+   "teams": "H.A.T.E., Black Swan (avec Momo Watanabe), PsyQueen (avec Konami), Queen's Quest",
+   "last": [
+    {
+     "t": "Black Swan (Momo Watanabe et Saya Kamitani) contre Suzu Suzuki et Rina Yamashita",
+     "ev": "Goddesses of Stardom Tag League, finale",
+     "d": "2026-11-29",
+     "r": "Victoire : Kamitani fait le tombé sur Rina Yamashita avec le Star Crusher en 19 min 51."
+    }
+   ],
+   "news": [
+    {
+     "t": "Dream Queendom : Black Swan défie 02line pour les titres par équipe le 29 décembre",
+     "u": "https://wwr-stardom.com/news/261210queendom/",
+     "s": "Stardom (site officiel)",
+     "d": "2026-12-10",
+     "tr": true
+    }
+   ]
   },
   "Giulia": {
    "k": "WWE",
@@ -400,7 +491,16 @@
    ],
    "disc": true,
    "era": "Stardom, Marigold puis WWE, depuis 2017",
-   "txt": "Révélée à Stardom puis à Marigold, la catcheuse italo-japonaise a rejoint la WWE en 2024."
+   "txt": "Révélée à Stardom puis à Marigold, la catcheuse italo-japonaise a rejoint la WWE en 2024.",
+   "al": "face",
+   "alD": "2026-06-05",
+   "nick": "The Beautiful Madness",
+   "from": "Tokyo, Japon",
+   "ht": "1,62 m",
+   "wt": "55 kg",
+   "debut": "29 octobre 2017",
+   "fin": "Northern Lights Bomb, Arrivederci (coup de genou)",
+   "teams": "Équipe avec Kiana James (2025–2026)"
   },
   "Randy Savage": {
    "k": "WWF / WCW",
@@ -1414,7 +1514,9 @@
    "nick": "Penta Zero Miedo",
    "ht": "1,80 m",
    "wt": "94 kg",
-   "fin": "Sacrifice, Penta Driver"
+   "fin": "Sacrifice, Penta Driver",
+   "al": "face",
+   "alD": "2020-11-18"
   },
   "Chigusa Nagayo": {
    "k": "AJW, GAEA Japan, Marvelous",
@@ -2636,6 +2738,118 @@
    "teams": "United Empire, C.P.F.",
    "txt": "Catcheur anglais de Romford, Callum Newman lutte à la NJPW chez les poids lourds depuis 2023 ; il affronte Will Ospreay à Wrestle Kingdom 21.",
    "ref": []
+  },
+  "Bayley": {
+   "k": "WWE",
+   "sh": [
+    "Raw"
+   ],
+   "a": [
+    "Davina Rose"
+   ],
+   "era": "depuis 2008",
+   "al": "face",
+   "alD": "2025-10-27",
+   "txt": "Multiple championne de la WWE, Bayley est l'une des figures de la génération venue de NXT. Elle a gagné en décembre 2026 le droit de défier Liv Morgan pour le titre mondial féminin.",
+   "nick": "The Role Model, The Huggable One",
+   "from": "San Jose, Californie",
+   "ht": "1,68 m",
+   "wt": "54 kg",
+   "debut": "18 septembre 2008",
+   "fin": "Rose Plant, Bayley Elbow Drop",
+   "teams": "Damage CTRL, équipes avec Sasha Banks et Lyra Valkyria",
+   "ref": [],
+   "last": [
+    {
+     "t": "Bayley contre Stephanie Vaquer",
+     "ev": "Raw",
+     "d": "2026-12-14",
+     "r": "Victoire par tombé : Bayley devient première aspirante au titre de Liv Morgan."
+    }
+   ],
+   "news": [
+    {
+     "t": "Bayley devient première aspirante au titre mondial féminin à Raw",
+     "u": "https://www.fightful.com/wrestling-news/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw",
+     "s": "Fightful",
+     "d": "2026-12-14",
+     "tr": true
+    }
+   ]
+  },
+  "Madusa": {
+   "k": "AWA · AJW · WCW · WWF",
+   "a": [
+    "Alundra Blayze"
+   ],
+   "era": "1984–2001",
+   "disc": true,
+   "txt": "Pionnière du catch féminin américain, passée par l'AWA, le Japon, la WWF (sous le nom d'Alundra Blayze) et la WCW. Trois fois championne féminine de la WWF, elle a aussi gagné le titre Cruiserweight de la WCW face à un homme, à Starrcade 1999.",
+   "nick": "Alundra Blayze",
+   "from": "Tampa, Floride",
+   "ht": "1,78 m",
+   "wt": "68 kg",
+   "debut": "1984",
+   "trainer": "Eddie Sharkey, Brad Rheingans",
+   "fin": "German Suplex avec pont",
+   "tt": [
+    {
+     "t": "WWF Women's Championship",
+     "k": "WWE",
+     "x": 3
+    },
+    {
+     "t": "WWE 24/7 Championship",
+     "k": "WWE",
+     "x": 1
+    }
+   ],
+   "ref": [
+    {
+     "t": "Alundra Blayze contre Bull Nakano — titre féminin de la WWF",
+     "ev": "SummerSlam, 1994"
+    },
+    {
+     "t": "Alundra Blayze contre Bertha Faye — titre féminin de la WWF",
+     "ev": "SummerSlam, 1995"
+    },
+    {
+     "t": "Madusa contre Akira Hokuto — finale du tournoi féminin de la WCW",
+     "ev": "Starrcade, 1996"
+    },
+    {
+     "t": "Madusa contre Akira Hokuto — titre contre carrière",
+     "ev": "The Great American Bash, 1997"
+    },
+    {
+     "t": "Madusa contre Evan Karagias — titre Cruiserweight de la WCW",
+     "ev": "Starrcade, 1999"
+    }
+   ]
+  },
+  "Charlotte Flair": {
+   "k": "WWE",
+   "sh": [
+    "SmackDown"
+   ],
+   "al": "face",
+   "alD": "2025-07-11"
+  },
+  "Trick Williams": {
+   "k": "WWE",
+   "sh": [
+    "SmackDown"
+   ],
+   "al": "face",
+   "alD": "2026-04-19"
+  },
+  "IYO SKY": {
+   "k": "WWE",
+   "sh": [
+    "Raw"
+   ],
+   "al": "face",
+   "alD": "2024-07-29"
   }
  }
 }
