@@ -1,11 +1,6 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": {
-  "WWE|PLE|2026-10-31": {
-   "txt": "Au Performance Center d’Orlando. Kelani Jordan défend le titre féminin de NXT face à Wren Sinclair, et Grayson Waller met le titre de NXT en jeu contre Tony D’Angelo ou Myles Borne. Carte encore susceptible d’évoluer.",
-   "s": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/NXT_Halloween_Havoc_(2026)"
-  },
   "WWE|PLE|2026-11-07": {
    "txt": "À Riyad. Les champions du monde de Raw et de SmackDown se croisent pour les Crown Jewel Championships, chez les hommes comme chez les femmes. Cody Rhodes et Randy Orton s’affrontent dans un Last Man Standing, et The Vision défend les titres mondiaux par équipe face à Penta et Je’Von Evans.",
    "s": "Athlon Sports",
@@ -237,9 +232,14 @@
    "u": "https://en.wikipedia.org/wiki/Worlds_Collide:_Doomsday"
   },
   "AEW|Dynamite|2026-12-16": {
-   "txt": "Soirée spéciale de trois heures, avec Dynamite puis Collision, à l'OG&E Coliseum d'Oklahoma City, dernier arrêt avant Worlds End. Cinq matchs du Continental Classic décident des demi-finalistes, dont Konosuke Takeshita contre Ricochet, Jon Moxley contre Nick Wayne et Hangman Adam Page contre Brody King. MJF et Kyle Fletcher se retrouvent face à face avant leur ladder match, Adam Copeland discute avec Mick Foley et la AEW rend hommage à Jim Ross.",
-   "s": "Ringside News",
-   "u": "https://www.ringsidenews.com/aew-dynamite-collision-december-16-lineup-revealed-three-hour-worlds-end-go-home-show"
+   "txt": "Soirée spéciale de trois heures, avec Dynamite puis Collision, à l'OG&E Coliseum d'Oklahoma City, dernier arrêt avant Worlds End. Cinq matchs du Continental Classic décident des demi-finalistes, dont Konosuke Takeshita contre Ricochet, Jon Moxley contre Nick Wayne et Hangman Adam Page contre Brody King. Deux titres sont aussi en jeu : Darby Allin contre Wardlow pour le titre TNT et Queen Aminata contre Thunder Rosa pour le titre TBS. MJF et Kyle Fletcher se retrouvent face à face avant leur ladder match, et la AEW rend hommage à Jim Ross.",
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling-news/aew-tnt-and-tbs-title-bouts-added-to-12-16-aew-dynamite-collision"
+  },
+  "TNA|Impact|2026-12-17": {
+   "txt": "Impact propose une soirée inédite : uniquement des matchs de championnat, comme l'a annoncé Santino Marella. Leon Slater défend le titre mondial face à Rich Swann, et Indi Hartwell retrouve Shayna Baszler pour le titre des Knockouts, un combat reporté depuis Destination X. Jason Hotch affronte AJ Francis pour le titre International, M by Elegance remet en jeu le titre Knockouts TV face à Elayna Black et les Nemeth défendent leurs titres par équipe contre Trey Miguel et TJP.",
+   "s": "Khel Now",
+   "u": "https://khelnow.com/pro-wrestling/tna-impact-preview-december-17-202612"
   }
  }
 }
