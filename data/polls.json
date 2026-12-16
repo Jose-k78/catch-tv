@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "id": "p-20261216-mone-starlight",
+   "d": "2026-12-16",
+   "type": "",
+   "k": "AEW",
+   "q": "Mercedes Moné contre Starlight Kid à Worlds End, titre mondial féminin de la AEW : qui l'emporte ?",
+   "opts": [
+    "Mercedes Moné",
+    "Starlight Kid"
+   ],
+   "other": false,
+   "end": "2026-12-19"
+  },
+  {
+   "id": "p-20261216-americano-dominik",
+   "d": "2026-12-16",
+   "type": "",
+   "k": "AAA",
+   "q": "El Grande Americano contre Dominik Mysterio à Guerra de Titanes : qui repart avec le titre Mega de la AAA ?",
+   "opts": [
+    "El Grande Americano",
+    "Dominik Mysterio"
+   ],
+   "other": false,
+   "end": "2026-12-19"
+  },
+  {
+   "id": "p-20261216-rock-adversaire",
+   "d": "2026-12-16",
+   "type": "",
+   "k": "WWE",
+   "q": "The Rock assure qu'il n'est pas retraité : contre qui veux-tu le voir catcher ?",
+   "opts": [
+    "Roman Reigns",
+    "Cody Rhodes",
+    "Gunther"
+   ],
+   "other": true,
+   "end": ""
+  },
   {
    "id": "p-20261215-bayley-liv",
    "d": "2026-12-15",
@@ -392,34 +432,6 @@
    "end": "2026-12-12"
   },
   {
-   "id": "p-20261206-mark-davis",
-   "d": "2026-12-06",
-   "type": "",
-   "k": "ROH",
-   "q": "Mark Davis est le nouveau champion du monde de la ROH : combien de temps va durer son règne ?",
-   "opts": [
-    "Moins de 3 mois",
-    "Entre 3 et 6 mois",
-    "Plus de 6 mois"
-   ],
-   "other": false,
-   "end": ""
-  },
-  {
-   "id": "p-20261206-femmes-main",
-   "d": "2026-12-06",
-   "type": "",
-   "k": "",
-   "q": "Quel est le plus grand main event féminin de l'histoire ?",
-   "opts": [
-    "Trish Stratus contre Lita (Raw 2004)",
-    "Becky, Charlotte et Ronda (WrestleMania 35)",
-    "Mayu Iwatani contre Io Shirai (Stardom)"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
    "id": "p-20261206-babies",
    "d": "2026-12-06",
    "type": "babies",
@@ -431,19 +443,6 @@
    ],
    "other": false,
    "end": "2026-12-08"
-  },
-  {
-   "id": "p-20261205-chelsea-tiffany",
-   "d": "2026-12-05",
-   "type": "",
-   "k": "WWE",
-   "q": "Chelsea Green contre Tiffany Stratton à Wrestlepalooza : qui l'emporte ?",
-   "opts": [
-    "Chelsea Green",
-    "Tiffany Stratton"
-   ],
-   "other": false,
-   "end": "2026-12-12"
   },
   {
    "id": "p-20261204-babies",
