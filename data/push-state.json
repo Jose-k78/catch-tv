@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:29:10.347Z",
+ "at": "2026-12-16T12:49:44.341Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61772-la-wwe-estimait-avoir-fait-un-hommage-approprie-a-bronson-reed": "2026-12-02",
@@ -468,36 +468,22 @@
   "c:Stardom:2026-12-29:ccafdk": "2026-12-16",
   "c:Stardom:2026-12-29:1to5mlk": "2026-12-16",
   "c:Marigold:2027-01-03:1is55ru": "2026-12-16",
-  "c:Marigold:2027-01-03:13r0hka": "2026-12-16"
+  "c:Marigold:2027-01-03:13r0hka": "2026-12-16",
+  "a:https://www.catch-newz.com/aew/newz/62071-preview-aew-dynamite-16-decembre-2026": "2026-12-16",
+  "a:https://www.catch-newz.com/wwe/newz/62146-iyo-sky-blessee-suite-a-une-attaque-au-performance-center": "2026-12-16",
+  "a:https://www.catch-newz.com/wwe/resultats/62148-spoilers-wwe-worlds-collide-doomsday-2026": "2026-12-16",
+  "a:https://www.catch-newz.com/wwe/newz/62147-trois-matchs-de-championnats-sannoncent-pour-nxt-le-22-decembre": "2026-12-16",
+  "a:https://www.voxcatch.fr/2026/12/16/resultats-wwe-nxt-15-decembre-2026-mason-rook-thea-hail/": "2026-12-16",
+  "a:https://www.catch-arena.com/the-rock-dement-sa-retraite-apres-son-hommage-a-wwe-survivor-series/": "2026-12-16",
+  "a:https://www.catch-arena.com/zilla-fatu-veut-saffirmer-loin-de-la-dynastie-samoane-a-nxt/": "2026-12-16",
+  "a:https://www.catch-newz.com/wwe/resultats/62144-wwe-nxt-15-decembre-2026": "2026-12-16",
+  "a:https://www.catch-newz.com/wwe/resultats/62150-resultats-du-wwe-live-event-a-brisbane-en-australie-du-15-decembre-2026": "2026-12-16",
+  "t:cmll-nwa-middle:2026-12-15:d1ndgwj0": "2026-12-16",
+  "t:aaa-trios:2026-12-15:dzt4cx7": "2026-12-16",
+  "poll:p-20261216-mone-starlight": "2026-12-16",
+  "poll:p-20261216-americano-dominik": "2026-12-16",
+  "poll:p-20261216-rock-adversaire": "2026-12-16",
+  "story:black-scorpion-1990": "2026-12-16"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 23 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "23 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 22 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "22 nouvelles infos"
-   }
-  ],
-  "gYOlkXsJc3WedSykoBNyeWg2ELx1": [
-   {
-    "cat": "fav",
-    "title": "⭐ Saya Kamitani annoncé à Dream Queendom",
-    "body": "Titres Goddesses of Stardom par équipe : 02line (AZM et Miyu Amasaki) contre Black Swan (Momo Watanabe et Saya Kamitani)",
-    "url": "#/ev/Stardom/PLE/2026-12-29",
-    "tag": "fav-Stardom2026-12-29",
-    "short": "⭐ Saya Kamitani à Dream Queendom"
-   }
-  ]
- }
+ "pend": {}
 }
