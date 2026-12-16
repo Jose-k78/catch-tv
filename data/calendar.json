@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "promotions": {
   "WWE": {
    "c": [
@@ -128,6 +128,12 @@
       "Fatal Influence contre Las Tóxicas contre Zaria et Lizzy Rain",
       "Finn Bálor et Charlotte Flair contre Johnny Gargano et Candice LeRae contre The Vanity Project contre The Judgment Day"
      ]
+    },
+    {
+     "t": "Saturday Night’s Main Event",
+     "d": "2027-03-06",
+     "w": "Orlando (Floride)",
+     "v": "Kia Center"
     }
    ],
    "s": {
@@ -143,13 +149,21 @@
       {
        "t": "Raw — Greenville",
        "d": "2026-11-09"
+      },
+      {
+       "t": "Raw — Washington (19 h à New York, horaire spécial)",
+       "d": "2026-12-21"
+      },
+      {
+       "t": "Raw — Tampa (19 h à New York, horaire spécial)",
+       "d": "2026-12-28"
       }
      ],
      "c": [
       "#e3141f",
       "#6e0007"
      ],
-     "h": "20:00",
+     "h": "19:00",
      "tz": "America/New_York",
      "dur": 150,
      "nf": "81788927"
@@ -291,7 +305,7 @@
      "d": "2026-12-19",
      "w": "Minneapolis",
      "v": "Target Center Minneapolis",
-     "h": "20:00",
+     "h": "19:00",
      "tz": "America/New_York",
      "dur": 240,
      "card": [
@@ -320,6 +334,10 @@
      "l": "https://www.hbomax.com/",
      "e": [
       {
+       "t": "Dynamite et Collision — Oklahoma City (4 heures)",
+       "d": "2026-12-16"
+      },
+      {
        "t": "Dynamite — Fright Night",
        "d": "2026-10-28"
       },
@@ -338,7 +356,10 @@
      ],
      "h": "20:00",
      "tz": "America/New_York",
-     "dur": 120
+     "dur": 120,
+     "no": [
+      "2026-12-30"
+     ]
     },
     "Collision": {
      "j": "Chaque samedi",
@@ -357,7 +378,10 @@
      ],
      "h": "20:00",
      "tz": "America/New_York",
-     "dur": 120
+     "dur": 120,
+     "no": [
+      "2026-12-19"
+     ]
     }
    },
    "fr": [
@@ -546,7 +570,12 @@
      "wd": 4,
      "p": "AMC · AMC+",
      "l": "https://www.amc.com/",
-     "e": [],
+     "e": [
+      {
+       "t": "Impact — Championship Edition",
+       "d": "2026-12-17"
+      }
+     ],
      "h": "21:00",
      "tz": "America/New_York",
      "dur": 120
@@ -612,7 +641,12 @@
      "wd": 5,
      "p": "FOX Sports (Mexique) · YouTube CMLL",
      "l": "https://cmll.com/",
-     "e": [],
+     "e": [
+      {
+       "t": "Viernes Espectacular — La Gran Alternativa, 2e éliminatoire",
+       "d": "2026-12-18"
+      }
+     ],
      "h": "20:30",
      "tz": "America/Mexico_City",
      "dur": 150,
@@ -845,14 +879,20 @@
      "d": "2026-12-20",
      "w": "Tokyo",
      "v": "Korakuen Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "18:30",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     },
     {
      "t": "Road to Tokyo Dome",
      "d": "2026-12-21",
      "w": "Tokyo",
      "v": "Korakuen Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "18:30",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     },
     {
      "t": "Wrestle Kingdom 21",
@@ -869,13 +909,19 @@
       "Unbound Deathmatch : Shingo Takagi contre Jon Moxley",
       "Ryohei Oiwa contre MJF",
       "Double titre, NEVER Openweight et NJPW Strong Openweight : Aaron Wolf contre Boltin Oleg"
-     ]
+     ],
+     "h": "16:30",
+     "tz": "Asia/Tokyo",
+     "dur": 300
     },
     {
      "t": "New Year Dash!!",
      "d": "2027-01-05",
      "w": "Tokyo",
-     "v": "Ebara Wave Arena Ota"
+     "v": "Ebara Wave Arena Ota",
+     "h": "18:30",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     }
    ],
    "fr": [
@@ -1066,7 +1112,10 @@
      "d": "2026-12-24",
      "w": "Tokyo",
      "v": "Korakuen Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "18:30",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     },
     {
      "t": "Dream Queendom",
@@ -1088,28 +1137,40 @@
      "t": "New Year Dream",
      "d": "2027-01-03",
      "w": "Yokohama",
-     "v": "Yokohama Budokan"
+     "v": "Yokohama Budokan",
+     "h": "14:00",
+     "tz": "Asia/Tokyo",
+     "dur": 180
     },
     {
      "t": "New Year Stars — Kyoto",
      "d": "2027-01-09",
      "w": "Kyoto",
      "v": "KBS Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "13:00",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     },
     {
      "t": "New Year Stars — Sakae, jour 1",
      "d": "2027-01-10",
      "w": "Nagoya",
      "v": "Chunichi Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "14:00",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     },
     {
      "t": "New Year Stars — Sakae, jour 2",
      "d": "2027-01-11",
      "w": "Nagoya",
      "v": "Chunichi Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "13:00",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     }
    ],
    "fr": [
@@ -1195,7 +1256,13 @@
      "d": "2026-12-12",
      "w": "Osaka",
      "v": "176BOX",
-     "tour": 1
+     "tour": 1,
+     "wl": [
+      {
+       "n": "Wrestle Universe",
+       "u": "https://www.wrestle-universe.com/en/videos/7xMgkdui9KwvnCBLen2ra3"
+      }
+     ]
     },
     {
      "t": "Marigold à Tahara",
@@ -1209,14 +1276,26 @@
      "d": "2026-12-19",
      "w": "Tokyo",
      "v": "Shibuya Sports Center",
-     "tour": 1
+     "tour": 1,
+     "h": "13:00",
+     "tz": "Asia/Tokyo",
+     "dur": 150
     },
     {
      "t": "True Victory — Korakuen",
      "d": "2026-12-28",
      "w": "Tokyo",
      "v": "Korakuen Hall",
-     "tour": 1
+     "tour": 1,
+     "h": "18:30",
+     "tz": "Asia/Tokyo",
+     "dur": 150,
+     "wl": [
+      {
+       "n": "Wrestle Universe",
+       "u": "https://www.wrestle-universe.com/en/lives/gUF5j2ZiLE1c4yLeNiPxXN"
+      }
+     ]
     },
     {
      "t": "First Dream 2027",
@@ -1229,6 +1308,40 @@
      "card": [
       "Titre mondial de Marigold : Mayu Iwatani contre Miku Aono",
       "Victoria Yuzuki contre Chi Chi"
+     ],
+     "wl": [
+      {
+       "n": "Wrestle Universe",
+       "u": "https://www.wrestle-universe.com/en/lives/8HnKv2WmTkz6fWsfrq5KPW"
+      }
+     ]
+    },
+    {
+     "t": "New Year’s Golden Garden 2027",
+     "d": "2027-01-11",
+     "w": "",
+     "tour": 1,
+     "wl": [
+      {
+       "n": "Wrestle Universe",
+       "u": "https://www.wrestle-universe.com/en/lives/8ppfKwGh6ijx9guf4uBowx"
+      }
+     ]
+    },
+    {
+     "t": "New Year’s Golden Garden 2027 (après-midi et soir)",
+     "d": "2027-01-17",
+     "w": "",
+     "tour": 1,
+     "wl": [
+      {
+       "n": "Wrestle Universe (après-midi)",
+       "u": "https://www.wrestle-universe.com/en/lives/kKDiSryQicd71sZuozwrix"
+      },
+      {
+       "n": "Wrestle Universe (soir)",
+       "u": "https://www.wrestle-universe.com/en/lives/mWNsjJtEEFCnLPkSoNzyYu"
+      }
      ]
     }
    ],
