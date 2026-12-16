@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "black-scorpion-1990",
+   "d": "2026-12-16",
+   "type": "Anecdote",
+   "t": "Le Black Scorpion : le mystère que la WCW ne savait pas résoudre",
+   "k": "WCW",
+   "years": "1990",
+   "hook": "Le 16 décembre 1990, à Starrcade, Sting démasque enfin l'homme qui le hante depuis des mois… et que les coulisses avaient inventé sans savoir qui il était.",
+   "txt": [
+    "En juillet 1990, Sting bat Ric Flair au Great American Bash et devient champion du monde. Il lui faut un adversaire à sa hauteur. Le responsable des scénarios, Ole Anderson, a raconté avoir noté « Sting contre le Black Scorpion » sur une fiche presque pour plaisanter, après plusieurs refus de son patron Jim Herd. Surprise : l'idée est acceptée, alors qu'il n'a ni personnage ni histoire.",
+    "Dès la fin août, une silhouette encapuchonnée apparaît dans des vidéos. Avec une voix déformée, celle d'Ole Anderson lui-même, elle affirme connaître Sting et parle de la Californie en 1986. L'indice fait penser à l'Ultimate Warrior, son ancien partenaire, mais celui-ci est à la WWF.",
+    "Le 5 septembre, au Clash of the Champions XII, Sting bat un Scorpion joué par Al Perez… puis un second, bien plus imposant, apparaît sur la rampe. Au fil des semaines, plusieurs catcheurs portent le masque. Le personnage se met aussi à la magie : il se téléporte à Halloween Havoc et, en novembre, transforme un « spectateur » en tigre.",
+    "Reste une question : qui est sous le masque ? Selon Ric Flair, la révélation devait être Al Perez, ce que ce dernier conteste. Barry Windham est aussi envisagé. Finalement, c'est Flair qui hérite du rôle.",
+    "À Starrcade, au Kiel Auditorium de Saint-Louis, Sting affronte le Scorpion dans une cage, avec l'ancien champion Dick the Bruiser comme arbitre. Plusieurs faux Scorpions entrent avant le vrai. Dans la salle, des spectateurs ont déjà compris et scandent « Nature Boy ». Sting gagne sur un saut depuis la troisième corde, repousse les imposteurs, arrache les masques et découvre Ric Flair.",
+    "Flair reprend le titre à Sting dès le 11 janvier 1991. Jim Ross a expliqué plus tard que la WCW manquait de rivaux solides pour le règne de son champion. Le Black Scorpion, lui, est resté un exemple célèbre de mystère lancé sans connaître la fin."
+   ],
+   "key": "Dans la cage de Starrcade, Sting arrache le masque du Black Scorpion et découvre son plus grand rival : Ric Flair.",
+   "v": [],
+   "q": [
+    "Sting vs Black Scorpion Starrcade 1990",
+    "Black Scorpion WCW Clash of the Champions 1990"
+   ],
+   "src": [
+    {
+     "n": "Wikipédia (en) – The Black Scorpion",
+     "u": "https://en.wikipedia.org/wiki/The_Black_Scorpion_(professional_wrestling)"
+    },
+    {
+     "n": "Pro Wrestling Stories – The Black Scorpion",
+     "u": "https://prowrestlingstories.com/pro-wrestling-stories/black-scorpion-disaster/"
+    }
+   ]
+  },
   {
    "id": "castle-cody-fb-2017",
    "d": "2026-12-15",
