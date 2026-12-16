@@ -471,6 +471,48 @@
    ]
   },
   {
+   "id": "cmll-gran-alternativa-2026",
+   "n": "La Gran Alternativa 2026",
+   "k": "CMLL",
+   "y": 2026,
+   "st": "en cours",
+   "from": "2026-12-11",
+   "type": "bracket",
+   "about": "Tournoi par équipe du CMLL qui associe une vedette et un jeune catcheur. Deux éliminatoires à quatre équipes à l’Arena México, les 11 et 18 décembre ; l’équipe gagnante de chaque soirée va en finale.",
+   "rounds": [
+    {
+     "n": "1re éliminatoire · 11 déc.",
+     "m": [
+      {
+       "a": "Bárbaro Cavernario et Troglodita",
+       "b": "Averno et Carnifice, Volador Jr. et Tenochca, Último Guerrero et Fugaz",
+       "w": "Bárbaro Cavernario et Troglodita",
+       "res": "Bárbaro Cavernario et Troglodita battent les trois autres équipes et vont en finale."
+      }
+     ]
+    },
+    {
+     "n": "2e éliminatoire · 18 déc.",
+     "m": [
+      {
+       "a": "Máscara Dorada et Pantera Jr.",
+       "b": "Neón et Biónico, Titán et Alexius, Templario et Péndulo"
+      }
+     ]
+    }
+   ],
+   "src": [
+    {
+     "n": "DosDosSolodos (11 déc.)",
+     "u": "https://dosdossolodos.com/2026/12/12/resultados-cmll-viernes-espectacular-11-diciembre-2026/"
+    },
+    {
+     "n": "La Razón (18 déc.)",
+     "u": "https://www.razon.com.mx/deportes/2026/12/15/cartelera-completa-del-cmll-de-este-viernes-18-de-diciembre-donde-comprar-boletos-para-ver-el-reencuentro-del-sky-team/"
+    }
+   ]
+  },
+  {
    "id": "marigold-dsgp-2026",
    "n": "Dream Star Grand Prix 2026",
    "k": "Marigold",
