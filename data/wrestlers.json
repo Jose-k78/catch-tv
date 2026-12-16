@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -356,7 +356,9 @@
    ],
    "disc": true,
    "era": "AEW, depuis 2019",
-   "txt": "Skateur casse-cou devenu l’un des visages de la AEW, connu pour ses plongeons risqués et ses victoires face à plus grand que lui."
+   "txt": "Skateur casse-cou devenu l’un des visages de la AEW, connu pour ses plongeons risqués et ses victoires face à plus grand que lui.",
+   "al": "face",
+   "alD": "2019-04-12"
   },
   "Mercedes Moné": {
    "k": "AEW",
@@ -1314,7 +1316,9 @@
      "t": "Killshot contre Dante Fox — Hell of War",
      "ev": "Lucha Underground Ultima Lucha Tres"
     }
-   ]
+   ],
+   "al": "tweener",
+   "alD": "2026-11-18"
   },
   "Suzu Suzuki": {
    "k": "Stardom",
@@ -2512,9 +2516,15 @@
     "Shorty G"
    ],
    "era": "depuis 2014",
-   "txt": "Ancien lutteur amateur de haut niveau devenu catcheur à la WWE, d'abord en équipe (American Alpha, Alpha Academy) puis à la tête d'American Made ; il défie Ethan Page pour le titre Intercontinental à Wrestlepalooza 2026.",
+   "txt": "Ancien lutteur amateur de haut niveau devenu catcheur à la WWE, d'abord en équipe (American Alpha, Alpha Academy) puis à la tête d'American Made. Il est aujourd'hui l'un des visages de la division Intercontinentale de Raw, en rivalité avec Ethan Page.",
    "debut": "2014-09-05",
-   "teams": "American Alpha (avec Jason Jordan), Alpha Academy, American Made"
+   "teams": "American Alpha (avec Jason Jordan), Alpha Academy, American Made",
+   "al": "face",
+   "alD": "2026-06-05",
+   "from": "Minneapolis, Minnesota",
+   "ht": "1,73 m",
+   "wt": "92 kg",
+   "fin": "Ankle Lock, Chaos Theory"
   },
   "Gunther": {
    "k": "WWE",
@@ -2851,6 +2861,293 @@
    ],
    "al": "face",
    "alD": "2024-07-29"
+  },
+  "Hanan": {
+   "k": "Stardom",
+   "era": "depuis 2017",
+   "txt": "Formée très jeune à la Stardom, où elle a débuté à 12 ans, elle est devenue la meneuse du clan Stars. Championne Wonder of Stardom, elle défend son titre contre Hazuki à Dream Queendom le 29 décembre 2026.",
+   "from": "Shimotsuke (Tochigi, Japon)",
+   "ht": "1,68 m",
+   "wt": "59 kg",
+   "debut": "9 avril 2017",
+   "trainer": "Fuka, Mayu Iwatani",
+   "teams": "Stars, wing★gori (avec Saya Iida), Water and Oil (avec Rina)",
+   "tt": [
+    {
+     "t": "Wonder of Stardom Championship",
+     "k": "Stardom",
+     "x": 1,
+     "id": "stardom-wonder"
+    },
+    {
+     "t": "Goddesses of Stardom Championship",
+     "k": "Stardom",
+     "x": 1,
+     "id": "stardom-goddesses"
+    },
+    {
+     "t": "Future of Stardom Championship",
+     "k": "Stardom",
+     "x": 1,
+     "j": 294,
+     "id": "stardom-future"
+    },
+    {
+     "t": "New Blood Tag Team Championship",
+     "k": "Stardom",
+     "x": 1
+    }
+   ],
+   "ref": [
+    {
+     "t": "Hanan contre Ruaka — titre Future of Stardom",
+     "ev": "Dream Queendom, 2021"
+    },
+    {
+     "t": "Hanan contre Lady C — titre Future of Stardom",
+     "ev": "Nagoya Supreme Fight, 2022"
+    },
+    {
+     "t": "Hanan contre Rina — titre Future of Stardom",
+     "ev": "World Climax, 2022"
+    },
+    {
+     "t": "Hanan contre Ami Sohrei — titre Future of Stardom",
+     "ev": "New Blood 5, 2022"
+    },
+    {
+     "t": "Hanan et Saya Iida contre Bloody Fate — titres New Blood par équipe",
+     "ev": "New Blood 11, 2023"
+    }
+   ]
+  },
+  "Hazuki": {
+   "k": "Stardom",
+   "a": [
+    "HZK",
+    "Reo Hazuki"
+   ],
+   "era": "depuis 2014",
+   "txt": "Lancée à la Stardom en 2014, elle est passée par Queen’s Quest (sous le nom HZK), Oedo Tai puis Stars, et forme depuis longtemps une équipe avec Koguma. Elle défie Hanan pour le titre Wonder of Stardom à Dream Queendom 2026.",
+   "from": "Fukuoka (Japon)",
+   "ht": "1,55 m",
+   "wt": "52 kg",
+   "debut": "6 juillet 2014",
+   "trainer": "Dojo de la Stardom",
+   "teams": "Équipe avec Koguma, Stars, Queen’s Quest, Oedo Tai",
+   "tt": [
+    {
+     "t": "Artist of Stardom Championship",
+     "k": "Stardom",
+     "x": 4,
+     "id": "stardom-artist"
+    },
+    {
+     "t": "Goddesses of Stardom Championship",
+     "k": "Stardom",
+     "x": 3,
+     "id": "stardom-goddesses"
+    },
+    {
+     "t": "High Speed Championship",
+     "k": "Stardom",
+     "x": 1
+    }
+   ],
+   "ref": [
+    {
+     "t": "Hazuki contre Saya Kamitani — titre Wonder of Stardom",
+     "ev": "Triangle Derby I, 2023"
+    },
+    {
+     "t": "Mercedes Moné contre AZM contre Hazuki — titre IWGP féminin",
+     "ev": "Sakura Genesis, 2023"
+    }
+   ]
+  },
+  "Bronson Reed": {
+   "k": "WWE",
+   "a": [
+    "Jonah",
+    "Jonah Rock",
+    "JONAH"
+   ],
+   "era": "2007–2026",
+   "disc": true,
+   "dc": "2026-11-27",
+   "txt": "Colosse australien formé sur le circuit de son pays, champion North American de NXT en 2021, puis membre de The Vision à Raw. Il est mort le 27 novembre 2026, à 38 ans ; la WWE lui a rendu hommage avec dix coups de cloche.",
+   "nick": "Big Bronson Reed",
+   "from": "Black Forest (Australie-Méridionale)",
+   "ht": "1,83 m",
+   "wt": "150 kg",
+   "debut": "19 mai 2007",
+   "fin": "Tsunami",
+   "teams": "The Vision, TMDK (The Mighty Don’t Kneel)",
+   "trainer": "Damian Slater, Hartley Jackson",
+   "tt": [
+    {
+     "t": "NXT North American Championship",
+     "k": "WWE",
+     "x": 1,
+     "id": "nxt-na"
+    },
+    {
+     "t": "Andre the Giant Memorial Battle Royal (2024)",
+     "k": "WWE",
+     "x": 1
+    }
+   ],
+   "ref": [
+    {
+     "t": "Bronson Reed contre Johnny Gargano — cage, titre North American de NXT",
+     "ev": "NXT, 18 mai 2021"
+    },
+    {
+     "t": "Jonah contre Josh Alexander",
+     "ev": "Hard To Kill, 2022"
+    },
+    {
+     "t": "Jonah contre Kazuchika Okada",
+     "ev": "G1 Climax 32, 2022"
+    },
+    {
+     "t": "Bronson Reed contre Roman Reigns",
+     "ev": "Crown Jewel Perth, 2025"
+    },
+    {
+     "t": "Bronson Reed contre Oba Femi",
+     "ev": "Money in the Bank, 2026"
+    }
+   ]
+  },
+  "Damian Priest": {
+   "k": "WWE · ROH",
+   "sh": [
+    "SmackDown"
+   ],
+   "a": [
+    "Punishment Martinez",
+    "Luis Martinez"
+   ],
+   "era": "depuis 2005",
+   "al": "heel",
+   "alD": "2026-09-11",
+   "txt": "Ancien champion du monde poids lourd de la WWE et ex-pilier du Judgment Day. À SmackDown, il s’est retourné contre son partenaire R-Truth en septembre 2026.",
+   "nick": "The Archer of Infamy",
+   "from": "New York",
+   "ht": "1,96 m",
+   "wt": "113 kg",
+   "debut": "2005",
+   "fin": "South of Heaven, Razor’s Edge",
+   "teams": "The Judgment Day, Wepa Up (avec R-Truth)",
+   "tt": [
+    {
+     "t": "World Heavyweight Championship",
+     "k": "WWE",
+     "x": 1,
+     "id": "wwe-whc"
+    },
+    {
+     "t": "United States Championship",
+     "k": "WWE",
+     "x": 1,
+     "id": "wwe-us"
+    },
+    {
+     "t": "WWE Tag Team Championship (SmackDown)",
+     "k": "WWE",
+     "x": 3,
+     "id": "wwe-tt"
+    },
+    {
+     "t": "World Tag Team Championship (Raw)",
+     "k": "WWE",
+     "x": 2,
+     "id": "wwe-wtt"
+    },
+    {
+     "t": "NXT North American Championship",
+     "k": "WWE",
+     "x": 1,
+     "id": "nxt-na"
+    },
+    {
+     "t": "ROH World Television Championship",
+     "k": "ROH",
+     "x": 1,
+     "id": "roh-tv"
+    }
+   ]
+  },
+  "Kris Statlander": {
+   "k": "AEW",
+   "al": "face",
+   "alD": "2024-10-02",
+   "txt": "Ancienne championne du monde féminine et championne TBS de la AEW, elle tient les titres par équipe féminins avec Harley Cameron (Wrathlander). Elles les défendent contre les Brawling Birds à Worlds End 2026.",
+   "nick": "The Galaxy’s Greatest Alien",
+   "from": "West Islip (New York)",
+   "ht": "1,75 m",
+   "wt": "65 kg",
+   "fin": "Staterday Night Fever",
+   "teams": "Wrathlander (avec Harley Cameron), Best Friends, équipe avec Willow Nightingale",
+   "tt": [
+    {
+     "t": "AEW Women’s World Championship",
+     "k": "AEW",
+     "x": 1,
+     "id": "aew-women"
+    },
+    {
+     "t": "AEW TBS Championship",
+     "k": "AEW",
+     "x": 1,
+     "id": "aew-tbs"
+    },
+    {
+     "t": "AEW Women’s World Tag Team Championship",
+     "k": "AEW",
+     "x": 1,
+     "id": "aew-wtag"
+    }
+   ]
+  },
+  "Ilja Dragunov": {
+   "k": "AEW · WWE",
+   "al": "face",
+   "alD": "2012-04-21",
+   "era": "depuis 2012",
+   "txt": "Catcheur russe révélé à la wXw puis à NXT UK et NXT, arrivé à la AEW à l’automne 2026. Champion National de la AEW, il a refusé de rejoindre la Don Callis Family.",
+   "nick": "The Mad Dragon",
+   "from": "Moscou (Russie)",
+   "ht": "1,75 m",
+   "wt": "95 kg",
+   "fin": "Torpedo Moskau, H-Bomb",
+   "teams": "Cerberus (wXw)",
+   "tt": [
+    {
+     "t": "AEW National Championship",
+     "k": "AEW",
+     "x": 1,
+     "id": "aew-nat"
+    },
+    {
+     "t": "United States Championship",
+     "k": "WWE",
+     "x": 1,
+     "id": "wwe-us"
+    },
+    {
+     "t": "NXT Championship",
+     "k": "WWE",
+     "x": 1,
+     "id": "nxt"
+    },
+    {
+     "t": "NXT United Kingdom Championship",
+     "k": "WWE",
+     "x": 1
+    }
+   ]
   }
  }
 }
