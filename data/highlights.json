@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
   "WWE|Raw|2026-11-16": {
@@ -61,45 +61,6 @@
    ],
    "s": "Wrestling Inc.",
    "u": "https://www.wrestlinginc.com/2317253/wwe-raw-november-16-2026-results/"
-  },
-  "TNA|PLE|2026-11-15": {
-   "res": [
-    "Elijah a battu Vincent (pré-show).",
-    "Tasha Steelz a battu M By Elegance, Heather By Elegance, Shotzi Blackheart, Kiera Hogan et Shayna Baszler dans un Ultimate X et devient prétendante n° 1 au titre Knockouts.",
-    "Matt Hardy a battu Joseph Sawyer dans un match sans disqualification.",
-    "Ricky Sosa a battu Fabian Aichner, Amir Jordan, The Home Town Man et Jason Hotch dans un match à 5 par élimination et remporte la World X-Cup 2026.",
-    "Frankie Kazarian contre Mustafa Ali (Call Your Shot Trophy) : sans résultat (no contest).",
-    "KC Navarro a battu Cedric Alexander, John Skyler, Joe Alonzo, A.J. Francis et TJP dans un Ultimate X et devient prétendant n° 1 au titre X-Division.",
-    "Leon Slater a battu Trey Miguel et conserve le titre mondial de la TNA."
-   ],
-   "seg": [
-    {
-     "k": "Attaque",
-     "t": "Vincent attaque Elijah pendant sa chanson avant leur match ; Santino Marella chauffe ensuite la salle."
-    },
-    {
-     "k": "Attaque",
-     "t": "Joseph Sawyer attaque Matt Hardy pendant sa promo ; la sécurité les sépare et Santino Marella lance le match sans disqualification."
-    },
-    {
-     "k": "Annonce",
-     "t": "La World X-Cup, prévue en tournoi, devient un match à 5 à cause de problèmes de voyage."
-    },
-    {
-     "k": "Attaque",
-     "t": "Après le no contest, Mustafa Ali frappe Kazarian avec la cloche et une chaise, puis s'en prend au public au micro."
-    },
-    {
-     "k": "Annonce",
-     "t": "Une vidéo annonce Taryn Terrell, Mila Moore et Harley Hudson à Impact jeudi."
-    },
-    {
-     "k": "Promo",
-     "t": "Leon Slater défie ses prétendants au bord du ring avant que Trey Miguel n'arrive dans les coulisses juste avant le match."
-    }
-   ],
-   "s": "Wrestling Inc.",
-   "u": "https://www.wrestlinginc.com/2316787/tna-destination-x-november-15-2026-results/"
   },
   "WWE|NXT|2026-11-17": {
    "res": [
@@ -1694,6 +1655,70 @@
    ],
    "s": "Pro Wrestling Dot Net",
    "u": "https://prowrestling.net/site/2026/12/09/wwe-evolve-results-12-9-vetters-review-of-the-harlem-lewis-and-harley-riggins-contract-signing-charlie-dempsey-vs-cj-valor-wendy-choo-vs-vanta-the-unknown-its-gal-vs-kale-dixon/"
+  },
+  "WWE|NXT|2026-12-15": {
+   "res": [
+    "Lizzy Rain a battu Kali Armstrong.",
+    "Ultranueva (Noam Dar et Romeo Moreno) et Zilla Fatu ont battu The Vanity Project (Jackson Drake, Brad Baylor et Ricky Smokes).",
+    "EK Prosper a battu Tristan Angels.",
+    "Los Perros del Mal (Daga, Angel et Berto) ont battu BirthRight (Channing Lorenzo, Charlie Dempsey et Uriah Connors) et conservent le titre AAA World Trios."
+   ],
+   "seg": [
+    {
+     "k": "Promo",
+     "t": "Mason Rook arrive avec une minerve et revient sur sa défaite face à Grayson Waller. Waller se moque de lui et promet une nouvelle chance à un Rook en pleine forme : Rook l'étend d'une corde à linge, sa blessure était feinte."
+    },
+    {
+     "k": "Backstage",
+     "t": "En route vers le bureau de Robert Stone pour officialiser la revanche, Mason Rook tombe sur BirthRight et le ton monte avec Lexis King et Channing Lorenzo."
+    },
+    {
+     "k": "Promo",
+     "t": "Myles Borne reconnaît sa défaite de la semaine passée contre Tony D'Angelo et jure de mettre fin à sa carrière."
+    },
+    {
+     "k": "Backstage",
+     "t": "EK Prosper et Zilla Fatu parlent de l'intervention de The Vanity Project à TLC. Fatu promet de prendre le titre North American à Jackson Drake ; Prosper dit qu'il s'en chargera si Fatu échoue."
+    },
+    {
+     "k": "Autre",
+     "t": "Sur le parking, Tony D'Angelo répond à un téléphone qui sonne dans un pick-up et accepte de retrouver Myles Borne la semaine suivante."
+    },
+    {
+     "k": "Annonce",
+     "t": "Robert Stone annonce que Kam Hendrix va être opéré d'une déchirure du pectoral. Grayson Waller se plaint de la ruse de Mason Rook, et Stone fixe leur match pour le titre NXT à la semaine prochaine."
+    },
+    {
+     "k": "Backstage",
+     "t": "Lizzy Rain et Shiloh Hill se disputent avec Izzi Dame et Niko Vance, et proposent un match par équipes mixtes pour Christmas Chaos."
+    },
+    {
+     "k": "Annonce",
+     "t": "Robert Stone impose à Jackson Drake une défense du titre North American contre Zilla Fatu la semaine prochaine. Brad Baylor et Ricky Smokes auront leur revanche pour les titres par équipe s'ils n'interviennent pas dans ce match."
+    },
+    {
+     "k": "Attaque",
+     "t": "Pendant le match pour les titres AAA World Trios, Sean Legacy et Dorian Van Dux attaquent Lexis King, ce qui déconcentre BirthRight."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Kendal Grey promet que son deuxième règne comptera. Thea Hail l'interrompt et accepte son défi : le match pour le titre NXT Women's est confirmé pour la semaine prochaine."
+    }
+   ],
+   "s": "PWMania",
+   "u": "https://www.pwmania.com/wwe-nxt-results-december-15-2026"
+  },
+  "CMLL|Martes de Arena México|2026-12-15": {
+   "res": [
+    "Los Depredadores (Mercurio et Pequeño Volador Jr.) ont battu Shockercito et Aéreo.",
+    "Los Hijos del Olimpo (Astral et Péndulo) ont battu La Ola Negra (Espanto Jr. et Raider).",
+    "Tessa Blanchard, Tabata et Skadi ont battu Candela, Dark Silueta et Valkyria.",
+    "Las Bestias del Diablo (Akuma, Gemelo Diablo I et Gemelo Diablo II) ont battu Yutani, Black Tiger et Rugido.",
+    "Volador Jr. a battu Brillante Jr. et conserve le titre NWA World Historic Middleweight.",
+    "Hechicero, Gran Guerrero et Niebla Roja ont battu Máscara Dorada, Titán et Esfinge."
+   ],
+   "s": "Fightful",
+   "u": "https://www.fightful.com/wrestling-news/cmll-martes-de-arena-mexico-results-12-15-2026-volador-jr-vs-brillante-jr-more"
   }
  }
 }
