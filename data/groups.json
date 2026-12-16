@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Membres tenus à jour par la mise à jour du soir (19 h 23).",
  "items": {
   "946": {
@@ -893,7 +893,6 @@
    "on": 1,
    "m": [
     "Bron Breakker",
-    "Bronson Reed",
     "Austin Theory",
     "Paul Heyman",
     "Logan Paul",
@@ -903,7 +902,8 @@
     "Vision"
    ],
    "ex": [
-    "Seth Rollins"
+    "Seth Rollins",
+    "Bronson Reed"
    ]
   },
   "wyatt-family": {
@@ -1207,13 +1207,13 @@
     "Jon Moxley",
     "Claudio Castagnoli",
     "Wheeler Yuta",
-    "PAC",
+    "Marina Shafir",
     "Gabe Kidd",
     "Daniel Garcia"
    ],
    "ex": [
     "Bryan Danielson",
-    "Marina Shafir"
+    "PAC"
    ]
   },
   "death-triangle": {
@@ -1236,19 +1236,37 @@
    "on": 1,
    "m": [
     "Don Callis",
-    "Konosuke Takeshita",
     "Kyle Fletcher",
+    "Kazuchika Okada",
     "Josh Alexander",
+    "Mark Davis",
+    "Jake Doyle",
+    "Brian Cage",
+    "Lance Archer",
     "Hechicero",
-    "Lance Archer"
+    "El Clon",
+    "Kevin Knight",
+    "Wardlow",
+    "Trent Beretta",
+    "Rocky Romero",
+    "Volador Jr."
    ],
    "ex": [
     "Will Ospreay",
     "Powerhouse Hobbs",
-    "Rocky Romero"
+    "Konosuke Takeshita",
+    "Sammy Guevara",
+    "Rush",
+    "Andrade El Ídolo"
    ],
    "a": [
     "Don Callis Family"
+   ],
+   "ref": [
+    {
+     "t": "Kenny Omega, Chris Jericho et Kota Ibushi contre The Don Callis Family",
+     "ev": "WrestleDream, 2023"
+    }
    ]
   },
   "elite": {
@@ -1258,15 +1276,15 @@
    "y": "depuis 2019",
    "on": 1,
    "m": [
+    "Kenny Omega",
     "Matt Jackson",
-    "Nick Jackson",
-    "Kazuchika Okada"
+    "Nick Jackson"
    ],
    "ex": [
-    "Kenny Omega",
     "Adam Page",
     "Cody Rhodes",
-    "Jack Perry"
+    "Jack Perry",
+    "Kazuchika Okada"
    ],
    "a": [
     "The Elite"
@@ -1358,7 +1376,9 @@
    "m": [
     "Bobby Lashley",
     "Shelton Benjamin",
-    "MVP",
+    "MVP"
+   ],
+   "ex": [
     "MJF"
    ]
   },
@@ -1557,11 +1577,13 @@
     "Roderick Strong",
     "Mark Briscoe",
     "Tomohiro Ishii",
-    "Marina Shafir"
+    "Hologram",
+    "Willow Nightingale"
    ],
    "a": [
     "Conglomeration"
-   ]
+   ],
+   "ex": []
   },
   "opps": {
    "n": "The Opps",
@@ -2072,10 +2094,14 @@
    "y": "depuis 2024",
    "on": 1,
    "m": [
-    "Moose",
-    "Brian Myers",
     "Eddie Edwards",
+    "Brian Myers",
     "Alisha Edwards",
+    "Cedric Alexander",
+    "Bear Bronson"
+   ],
+   "ex": [
+    "Moose",
     "JDC"
    ]
   },
@@ -2430,10 +2456,18 @@
     "Syuri",
     "Ami Sohrei",
     "Tomoka Inaba",
-    "Konami"
+    "Ranna Yagami",
+    "Hina",
+    "Lady C",
+    "Kiyoka Kotatsu"
    ],
    "a": [
     "God's Eye"
+   ],
+   "ex": [
+    "Mirai",
+    "Konami",
+    "Saki Kashima"
    ]
   },
   "h-a-t-e": {
@@ -2469,8 +2503,20 @@
    "y": "depuis 2024",
    "on": 1,
    "m": [
-    "Suzu Suzuki",
-    "Mei Seira"
+    "Starlight Kid",
+    "AZM",
+    "Mei Seira",
+    "Miyu Amasaki",
+    "Ema Maishima"
+   ],
+   "ex": [
+    "Suzu Suzuki"
+   ],
+   "ref": [
+    {
+     "t": "Neo Genesis contre Stars — par équipe à dix",
+     "ev": "Stardom, 27 juillet 2024"
+    }
    ]
   },
   "oedo-tai": {
@@ -2620,7 +2666,7 @@
    "n": "Wrathlander",
    "lg": "",
    "k": "AEW",
-   "y": "",
+   "y": "depuis 2026",
    "on": 1,
    "m": [
     "Kris Statlander",
@@ -2665,7 +2711,8 @@
    ],
    "ex": [],
    "a": [
-    "New Level"
+    "New Level",
+    "The Dangerous New Level"
    ],
    "ref": []
   },

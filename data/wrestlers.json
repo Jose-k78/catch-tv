@@ -232,7 +232,9 @@
    ],
    "disc": true,
    "era": "WWE, depuis 2013",
-   "txt": "« The Man » : elle remporte le premier main event féminin de l’histoire de WrestleMania (WrestleMania 35, face à Ronda Rousey et Charlotte Flair). Une des catcheuses les plus populaires de l’ère moderne."
+   "txt": "« The Man » : elle remporte le premier main event féminin de l’histoire de WrestleMania (WrestleMania 35, face à Ronda Rousey et Charlotte Flair). Une des catcheuses les plus populaires de l’ère moderne.",
+   "al": "face",
+   "alD": "2026-08-03"
   },
   "Will Ospreay": {
    "k": "AEW",
@@ -1040,7 +1042,9 @@
      "ev": "WrestleMania 34, 2018"
     }
    ],
-   "disc": true
+   "disc": true,
+   "al": "face",
+   "alD": "2026-05-09"
   },
   "Bianca Belair": {
    "k": "WWE",
@@ -1072,7 +1076,9 @@
      "ev": "WrestleMania XL, 2024"
     }
    ],
-   "disc": true
+   "disc": true,
+   "al": "face",
+   "alD": "2025-04-21"
   },
   "John Cena": {
    "k": "WWE",
@@ -1140,7 +1146,9 @@
      "ev": "Wrestle Kingdom 9, 2015"
     }
    ],
-   "disc": true
+   "disc": true,
+   "al": "face",
+   "alD": "2025-10-10"
   },
   "El Santo": {
    "k": "Lucha libre (Mexique)",
@@ -1207,7 +1215,9 @@
      "t": "Randy Orton contre Edge",
      "ev": "Backlash, 2020"
     }
-   ]
+   ],
+   "al": "heel",
+   "alD": "2026-03-13"
   },
   "Gabe Kidd": {
    "k": "NJPW, AEW",
@@ -2505,7 +2515,9 @@
    "debut": "2000-05-07",
    "trainer": "Serge Jodoin, Jacques Rougeau, Terry Taylor",
    "fin": "Package piledriver, Stunner",
-   "teams": "S.C.U.M. (ROH), Kevin Owens et Sami Zayn"
+   "teams": "S.C.U.M. (ROH), Kevin Owens et Sami Zayn",
+   "al": "face",
+   "alD": "2026-08-02"
   },
   "Chad Gable": {
    "k": "WWE",
