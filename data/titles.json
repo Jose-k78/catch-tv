@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -1105,28 +1105,174 @@
     },
     {
      "c": "Kenny Omega",
+     "who": [
+      "Kenny Omega"
+     ],
      "d": "2026-07-08",
-     "ev": "Dynamite: Beach Break"
+     "ev": "Dynamite: Beach Break",
+     "j": 53
     },
     {
      "c": "MJF",
+     "who": [
+      "MJF"
+     ],
      "d": "2026-05-24",
-     "ev": "Double or Nothing"
+     "ev": "Double or Nothing",
+     "j": 45
     },
     {
      "c": "Darby Allin",
+     "who": [
+      "Darby Allin"
+     ],
      "d": "2026-04-15",
-     "ev": "Dynamite: Spring BreakThru"
+     "ev": "Dynamite: Spring BreakThru",
+     "j": 39
     },
     {
      "c": "MJF",
+     "who": [
+      "MJF"
+     ],
      "d": "2025-12-27",
-     "ev": "Worlds End"
+     "ev": "Worlds End",
+     "j": 109
     },
     {
      "c": "Samoa Joe",
+     "who": [
+      "Samoa Joe"
+     ],
      "d": "2025-11-22",
-     "ev": "Full Gear"
+     "ev": "Full Gear",
+     "j": 35
+    },
+    {
+     "c": "Adam Page",
+     "who": [
+      "Adam Page"
+     ],
+     "d": "2025-07-12",
+     "ev": "All In",
+     "j": 133
+    },
+    {
+     "c": "Jon Moxley",
+     "who": [
+      "Jon Moxley"
+     ],
+     "d": "2024-10-12",
+     "ev": "WrestleDream",
+     "j": 273
+    },
+    {
+     "c": "Bryan Danielson",
+     "who": [
+      "Bryan Danielson"
+     ],
+     "d": "2024-08-25",
+     "ev": "All In",
+     "j": 48
+    },
+    {
+     "c": "Swerve Strickland",
+     "who": [
+      "Swerve Strickland"
+     ],
+     "d": "2024-04-21",
+     "ev": "Dynasty",
+     "j": 126
+    },
+    {
+     "c": "Samoa Joe",
+     "who": [
+      "Samoa Joe"
+     ],
+     "d": "2023-12-30",
+     "ev": "Worlds End",
+     "j": 113
+    },
+    {
+     "c": "MJF",
+     "who": [
+      "MJF"
+     ],
+     "d": "2022-11-19",
+     "ev": "Full Gear",
+     "j": 406
+    },
+    {
+     "c": "Jon Moxley",
+     "who": [
+      "Jon Moxley"
+     ],
+     "d": "2022-09-21",
+     "ev": "Dynamite: Grand Slam",
+     "j": 59
+    },
+    {
+     "c": "CM Punk",
+     "who": [
+      "CM Punk"
+     ],
+     "d": "2022-09-04",
+     "ev": "All Out",
+     "j": 3
+    },
+    {
+     "c": "Jon Moxley",
+     "who": [
+      "Jon Moxley"
+     ],
+     "d": "2022-08-24",
+     "ev": "Dynamite",
+     "j": 11
+    },
+    {
+     "c": "CM Punk",
+     "who": [
+      "CM Punk"
+     ],
+     "d": "2022-05-29",
+     "ev": "Double or Nothing",
+     "j": 87
+    },
+    {
+     "c": "Adam Page",
+     "who": [
+      "Adam Page"
+     ],
+     "d": "2021-11-13",
+     "ev": "Full Gear",
+     "j": 197
+    },
+    {
+     "c": "Kenny Omega",
+     "who": [
+      "Kenny Omega"
+     ],
+     "d": "2020-12-02",
+     "ev": "Dynamite: Winter Is Coming",
+     "j": 346
+    },
+    {
+     "c": "Jon Moxley",
+     "who": [
+      "Jon Moxley"
+     ],
+     "d": "2020-02-29",
+     "ev": "Revolution",
+     "j": 277
+    },
+    {
+     "c": "Chris Jericho",
+     "who": [
+      "Chris Jericho"
+     ],
+     "d": "2019-08-31",
+     "ev": "All Out",
+     "j": 182
     }
    ],
    "src": "Sports Illustrated",
@@ -1148,8 +1294,156 @@
    "hist": [
     {
      "c": "Willow Nightingale",
-     "d": "",
-     "ev": ""
+     "who": [
+      "Willow Nightingale"
+     ],
+     "d": "2026-07-26",
+     "ev": "Redemption",
+     "j": 35
+    },
+    {
+     "c": "Thekla",
+     "who": [
+      "Thekla"
+     ],
+     "d": "2026-02-11",
+     "ev": "Dynamite",
+     "j": 165
+    },
+    {
+     "c": "Kris Statlander",
+     "who": [
+      "Kris Statlander"
+     ],
+     "d": "2025-09-20",
+     "ev": "All Out",
+     "j": 144
+    },
+    {
+     "c": "Toni Storm",
+     "who": [
+      "Toni Storm"
+     ],
+     "d": "2025-02-15",
+     "ev": "Grand Slam Australia",
+     "j": 217
+    },
+    {
+     "c": "Mariah May",
+     "who": [
+      "Mariah May"
+     ],
+     "d": "2024-08-25",
+     "ev": "All In",
+     "j": 174
+    },
+    {
+     "c": "Toni Storm",
+     "who": [
+      "Toni Storm"
+     ],
+     "d": "2023-11-18",
+     "ev": "Full Gear",
+     "j": 281
+    },
+    {
+     "c": "Hikaru Shida",
+     "who": [
+      "Hikaru Shida"
+     ],
+     "d": "2023-10-10",
+     "ev": "Dynamite",
+     "j": 39
+    },
+    {
+     "c": "Saraya",
+     "who": [
+      "Saraya"
+     ],
+     "d": "2023-08-27",
+     "ev": "All In",
+     "j": 44
+    },
+    {
+     "c": "Hikaru Shida",
+     "who": [
+      "Hikaru Shida"
+     ],
+     "d": "2023-08-02",
+     "ev": "Dynamite",
+     "j": 25
+    },
+    {
+     "c": "Toni Storm",
+     "who": [
+      "Toni Storm"
+     ],
+     "d": "2023-05-28",
+     "ev": "Double or Nothing",
+     "j": 66
+    },
+    {
+     "c": "Jamie Hayter",
+     "who": [
+      "Jamie Hayter"
+     ],
+     "d": "2022-11-19",
+     "ev": "Full Gear",
+     "j": 190
+    },
+    {
+     "c": "Toni Storm",
+     "who": [
+      "Toni Storm"
+     ],
+     "d": "2022-09-04",
+     "ev": "All Out",
+     "j": 76
+    },
+    {
+     "c": "Thunder Rosa",
+     "who": [
+      "Thunder Rosa"
+     ],
+     "d": "2022-03-16",
+     "ev": "Dynamite: St. Patrick’s Day Slam",
+     "j": 172
+    },
+    {
+     "c": "Britt Baker",
+     "who": [
+      "Britt Baker"
+     ],
+     "d": "2021-05-30",
+     "ev": "Double or Nothing",
+     "j": 290
+    },
+    {
+     "c": "Hikaru Shida",
+     "who": [
+      "Hikaru Shida"
+     ],
+     "d": "2020-05-23",
+     "ev": "Double or Nothing",
+     "j": 372
+    },
+    {
+     "c": "Nyla Rose",
+     "who": [
+      "Nyla Rose"
+     ],
+     "d": "2020-02-12",
+     "ev": "Dynamite",
+     "j": 101
+    },
+    {
+     "c": "Riho",
+     "who": [
+      "Riho"
+     ],
+     "d": "2019-10-02",
+     "ev": "Dynamite",
+     "j": 133
     }
    ],
    "src": "Wikipédia",
@@ -1848,7 +2142,15 @@
    "ev": "Super Viernes",
    "hist": [],
    "src": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL"
+   "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_CMLL",
+   "defs": [
+    {
+     "d": "2026-12-15",
+     "ev": "Martes de Arena México",
+     "vs": "Brillante Jr."
+    }
+   ],
+   "def": 1
   },
   {
    "id": "cmll-nwa-welter",
@@ -2618,6 +2920,11 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_Lucha_Libre_AAA_Worldwide",
    "defs": [
     {
+     "d": "2026-12-15",
+     "ev": "NXT",
+     "vs": "BirthRight (Channing Lorenzo, Charlie Dempsey et Uriah Connors)"
+    },
+    {
      "d": "2026-12-12",
      "ev": "NXT TLC",
      "vs": "DarkState (Dion Lennox, Cutler James et Osiris Griffin)"
@@ -2628,7 +2935,7 @@
      "vs": "La Parka, Mr. Iguana et Niño Hamburguesa"
     }
    ],
-   "def": 2
+   "def": 3
   },
   {
    "id": "roh-world",
