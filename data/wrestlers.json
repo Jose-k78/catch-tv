@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Catcheurs suivis (champions, cartes annoncées, favoris des membres) et catcheurs à découvrir (disc = true, toutes fédérations et époques). txt = petit résumé en français, era = époque, ref = matchs de référence, last = 3 derniers matchs (r = résultat, spoiler), v = vidéo YouTube d'une chaîne officielle.",
  "items": {
   "Roman Reigns": {
@@ -3158,6 +3158,343 @@
      "t": "NXT United Kingdom Championship",
      "k": "WWE",
      "x": 1
+    }
+   ]
+  },
+  "Kevin Knight": {
+   "k": "AEW",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "a": [
+    "Jet Knight"
+   ],
+   "al": "heel",
+   "alD": "2026-05-24",
+   "nick": "The Jet",
+   "from": "Atlanta (Géorgie)",
+   "ht": "1,83 m",
+   "wt": "91 kg",
+   "debut": "mai 2019",
+   "fin": "UFO Splash, Springboard Lariat",
+   "teams": "The Don Callis Family (depuis juin 2026), JetSpeed (avec Mike Bailey), Intergalactic Jet Setters (avec Kushida)",
+   "trainer": "LA Dojo de la NJPW",
+   "ref": [
+    {
+     "t": "Intergalactic Jet Setters contre Catch 2/2 — titres IWGP Junior par équipe",
+     "ev": "Battle in the Valley, 2023"
+    },
+    {
+     "t": "MJF contre Kevin Knight",
+     "ev": "Dynamite, 2026"
+    }
+   ],
+   "last": [
+    {
+     "t": "Kevin Knight contre Mike Bailey",
+     "ev": "Dynamite",
+     "d": "2026-12-16",
+     "r": "Match nul à la limite de temps de 20 minutes, en Ligue Gold du Continental Classic"
+    },
+    {
+     "t": "Kevin Knight contre Orange Cassidy",
+     "ev": "Dynamite",
+     "d": "2026-12-09",
+     "r": "Victoire de Kevin Knight, première défaite de Cassidy dans la Ligue Gold"
+    }
+   ],
+   "news": [
+    {
+     "t": "Worlds End : un match à trois pour le titre TNT et une Casino Battle Royale ajoutés à la carte",
+     "u": "https://www.postwrestling.com/2026/12/16/tnt-title-match-three-way-casino-battle-royal-joins-aew-worlds-end-2026-lineup/",
+     "s": "POST Wrestling",
+     "d": "2026-12-16",
+     "tr": true
+    },
+    {
+     "t": "AEW Worlds End 2026 : carte complète, horaire et diffusion",
+     "u": "https://sports.yahoo.com/wrestling/article/aew-worlds-end-2026-full-match-card-start-time-how-to-watch-saturdays-ppv-051355539.html",
+     "s": "Yahoo Sports",
+     "d": "2026-12-17",
+     "tr": true
+    }
+   ]
+  },
+  "Mike Bailey": {
+   "k": "AEW",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "a": [
+    "Speedball Mike Bailey"
+   ],
+   "al": "face",
+   "alD": "2006-01-06",
+   "nick": "Speedball",
+   "from": "Ottawa (Ontario, Canada)",
+   "ht": "1,73 m",
+   "wt": "79 kg",
+   "debut": "2006",
+   "fin": "Ultima Weapon, Flamingo Driver, Green Tea Plunge",
+   "teams": "United Empire (depuis septembre 2026), JetSpeed (avec Kevin Knight), Speedball Mountain (avec Trent Seven), Moonlight Express (avec MAO)",
+   "ref": [
+    {
+     "t": "Will Ospreay contre Mike Bailey",
+     "ev": "Bound for Glory, 2023"
+    },
+    {
+     "t": "Josh Alexander contre Mike Bailey — titre mondial d’Impact",
+     "ev": "Impact, 2022"
+    },
+    {
+     "t": "Kenny Omega contre Ricochet contre Mike Bailey — titre International",
+     "ev": "AEW Dynasty, 2025"
+    }
+   ],
+   "last": [
+    {
+     "t": "Kevin Knight contre Mike Bailey",
+     "ev": "Dynamite",
+     "d": "2026-12-16",
+     "r": "Match nul à la limite de temps de 20 minutes, en Ligue Gold du Continental Classic"
+    },
+    {
+     "t": "Andrade El Ídolo et Mike Bailey contre Los Hermanos Calavera",
+     "ev": "Collision",
+     "d": "2026-12-12",
+     "r": "Victoire d’Andrade et Bailey après le Día de los Muertos d’Andrade"
+    }
+   ],
+   "news": [
+    {
+     "t": "Worlds End : un match à trois pour le titre TNT et une Casino Battle Royale ajoutés à la carte",
+     "u": "https://www.postwrestling.com/2026/12/16/tnt-title-match-three-way-casino-battle-royal-joins-aew-worlds-end-2026-lineup/",
+     "s": "POST Wrestling",
+     "d": "2026-12-16",
+     "tr": true
+    },
+    {
+     "t": "AEW Worlds End 2026 : carte complète, horaire et diffusion",
+     "u": "https://sports.yahoo.com/wrestling/article/aew-worlds-end-2026-full-match-card-start-time-how-to-watch-saturdays-ppv-051355539.html",
+     "s": "Yahoo Sports",
+     "d": "2026-12-17",
+     "tr": true
+    }
+   ]
+  },
+  "Orange Cassidy": {
+   "k": "AEW",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "a": [
+    "Fire Ant"
+   ],
+   "al": "face",
+   "alD": "2007-07-20",
+   "nick": "Freshly Squeezed",
+   "from": "« Whatever »",
+   "ht": "1,78 m",
+   "wt": "73 kg",
+   "debut": "2004",
+   "fin": "Beach Break, Orange Punch",
+   "teams": "The Conglomeration (depuis juin 2024), Best Friends",
+   "ref": [
+    {
+     "t": "Orange Cassidy contre PAC",
+     "ev": "Revolution, 2020"
+    },
+    {
+     "t": "Orange Cassidy contre Chris Jericho — Mimosa Mayhem",
+     "ev": "All Out 2020"
+    },
+    {
+     "t": "Will Ospreay contre Orange Cassidy — titre IWGP US",
+     "ev": "Forbidden Door, 2022"
+    },
+    {
+     "t": "Orange Cassidy contre Jon Moxley — titre International",
+     "ev": "All Out 2023"
+    },
+    {
+     "t": "Orange Cassidy contre Roderick Strong — titre International",
+     "ev": "Revolution, 2024"
+    }
+   ],
+   "last": [
+    {
+     "t": "Kevin Knight contre Orange Cassidy",
+     "ev": "Dynamite",
+     "d": "2026-12-09",
+     "r": "Défaite contre Kevin Knight, mais Cassidy termine premier de la Ligue Gold"
+    }
+   ],
+   "news": [
+    {
+     "t": "Worlds End : un match à trois pour le titre TNT et une Casino Battle Royale ajoutés à la carte",
+     "u": "https://www.postwrestling.com/2026/12/16/tnt-title-match-three-way-casino-battle-royal-joins-aew-worlds-end-2026-lineup/",
+     "s": "POST Wrestling",
+     "d": "2026-12-16",
+     "tr": true
+    },
+    {
+     "t": "AEW Worlds End 2026 : carte complète, horaire et diffusion",
+     "u": "https://sports.yahoo.com/wrestling/article/aew-worlds-end-2026-full-match-card-start-time-how-to-watch-saturdays-ppv-051355539.html",
+     "s": "Yahoo Sports",
+     "d": "2026-12-17",
+     "tr": true
+    }
+   ]
+  },
+  "Megan Bayne": {
+   "k": "AEW",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "a": [
+    "Megasus"
+   ],
+   "al": "heel",
+   "alD": "2017-11-08",
+   "nick": "The Greek Goddess, Megasus",
+   "from": "East Haven (Connecticut)",
+   "ht": "1,80 m",
+   "wt": "85 kg",
+   "debut": "2017",
+   "fin": "Fate’s Descent, MegaBomb",
+   "teams": "Divine Dominion (avec Lena Kross, depuis février 2026), MegaBad (avec Penelope Ford), Divine Kingdom (avec Maika)",
+   "ref": [
+    {
+     "t": "Toni Storm contre Megan Bayne — titre mondial féminin de la AEW",
+     "ev": "AEW Dynasty, 2025"
+    },
+    {
+     "t": "Divine Dominion contre The Brawling Birds — titres mondiaux féminins par équipe",
+     "ev": "AEW All In, 2026"
+    }
+   ],
+   "news": [
+    {
+     "t": "Trois matchs de titre et d’autres affrontements ajoutés à Worlds End",
+     "u": "https://www.fightful.com/wrestling-news/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end",
+     "s": "Fightful",
+     "d": "2026-12-16",
+     "tr": true
+    },
+    {
+     "t": "AEW Worlds End 2026 : carte complète, horaire et diffusion",
+     "u": "https://sports.yahoo.com/wrestling/article/aew-worlds-end-2026-full-match-card-start-time-how-to-watch-saturdays-ppv-051355539.html",
+     "s": "Yahoo Sports",
+     "d": "2026-12-17",
+     "tr": true
+    }
+   ]
+  },
+  "Lena Kross": {
+   "k": "AEW",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "from": "Perth (Australie)",
+   "ht": "1,83 m",
+   "debut": "27 mai 2017",
+   "teams": "Divine Dominion (avec Megan Bayne, depuis février 2026)",
+   "ref": [
+    {
+     "t": "Divine Dominion contre The Brawling Birds — titres mondiaux féminins par équipe",
+     "ev": "AEW All In, 2026"
+    },
+    {
+     "t": "Kris Statlander contre Lena Kross",
+     "ev": "Collision, 2025"
+    },
+    {
+     "t": "Willow Nightingale contre Lena Kross — titre TBS",
+     "ev": "AEW, 2026"
+    },
+    {
+     "t": "Megan Bayne contre Lena Kross — titre féminin de HOG",
+     "ev": "House of Glory, 2024"
+    },
+    {
+     "t": "Rhio contre Lena Kross — titre féminin de PROGRESS",
+     "ev": "PROGRESS, 2024"
+    }
+   ],
+   "news": [
+    {
+     "t": "Trois matchs de titre et d’autres affrontements ajoutés à Worlds End",
+     "u": "https://www.fightful.com/wrestling-news/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end",
+     "s": "Fightful",
+     "d": "2026-12-16",
+     "tr": true
+    },
+    {
+     "t": "AEW Worlds End 2026 : carte complète, horaire et diffusion",
+     "u": "https://sports.yahoo.com/wrestling/article/aew-worlds-end-2026-full-match-card-start-time-how-to-watch-saturdays-ppv-051355539.html",
+     "s": "Yahoo Sports",
+     "d": "2026-12-17",
+     "tr": true
+    }
+   ]
+  },
+  "Vader": {
+   "k": "WCW · NJPW · WWF · All Japan · NOAH",
+   "a": [
+    "Big Van Vader",
+    "Super Vader",
+    "Leon White"
+   ],
+   "era": "1985–2017",
+   "disc": true,
+   "dc": "2018-06-18",
+   "txt": "Ancien footballeur américain des Los Angeles Rams, ce colosse masqué capable d’un moonsault devient triple champion IWGP au Japon, puis triple champion du monde de la WCW. Ses duels avec Sting, Stan Hansen et Ric Flair en ont fait l’un des poids lourds les plus marquants des années 1990.",
+   "nick": "The Mastodon",
+   "from": "Les montagnes Rocheuses",
+   "ht": "1,96 m",
+   "wt": "204 kg",
+   "debut": "1985",
+   "fin": "Vader Bomb, Vadersault, Powerbomb",
+   "teams": "Vader et Bam Bam Bigelow, Vader et Stan Hansen, Vader et 2 Cold Scorpio, Camp Cornette",
+   "trainer": "Brad Rheingans",
+   "tt": [
+    {
+     "t": "IWGP Heavyweight Championship",
+     "k": "NJPW",
+     "x": 3
+    },
+    {
+     "t": "IWGP Tag Team Championship",
+     "k": "NJPW",
+     "x": 1,
+     "id": "njpw-tag"
+    }
+   ],
+   "ref": [
+    {
+     "t": "Vader contre Stan Hansen — titre IWGP Heavyweight",
+     "ev": "Super Fight in Tokyo Dome, 1990"
+    },
+    {
+     "t": "Sting contre Vader — titre mondial de la WCW",
+     "ev": "The Great American Bash, 1992"
+    },
+    {
+     "t": "Vader contre Ric Flair — titre contre carrière",
+     "ev": "Starrcade, 1993"
+    },
+    {
+     "t": "Vader contre The Undertaker",
+     "ev": "Royal Rumble, 1997"
+    },
+    {
+     "t": "Vader contre Will Ospreay",
+     "ev": "RevPro, 2016"
     }
    ]
   }
