@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Une storyline par jour (la plus récente en premier) : grandes histoires, rivalités, anecdotes de coulisses, faits marquants. txt = paragraphes écrits en français à partir des sources ; v = vidéos officielles ; q = recherches sur la chaîne officielle.",
  "items": [
+  {
+   "id": "armageddon-2006-echelles",
+   "d": "2026-12-17",
+   "type": "Fait marquant",
+   "t": "Armageddon 2006 : le match à échelles surprise qui a marqué les esprits",
+   "k": "WWE",
+   "years": "2006",
+   "hook": "Le 17 décembre 2006, un simple match pour les titres par équipe se transforme en pleine soirée en bataille d'échelles à huit… et l'un des catcheurs doit quitter le combat pour être soigné.",
+   "txt": [
+    "Le 17 décembre 2006, SmackDown! présente Armageddon à Richmond, en Virginie. C'est la dernière édition de ce rendez-vous réservée à une seule division. En haut de l'affiche, John Cena et Batista font équipe contre King Booker et Finlay.",
+    "Les champions par équipe de la WWE, Paul London et Brian Kendrick, doivent défendre leurs ceintures contre William Regal et Dave Taylor. Mais le manager général Teddy Long arrive avec un « cadeau » pour le public : il ajoute deux équipes, les Hardy Boyz et MNM (Johnny Nitro et Joey Mercury). Et ce sera un match à échelles. Rien n'avait été annoncé avant le show.",
+    "Pendant vingt minutes, les huit hommes enchaînent les prises de risque. Puis vient l'accident. Deux échelles sont installées au milieu du ring, Nitro et Mercury sont juste à côté. Jeff Hardy saute de la troisième corde sur l'une d'elles pour la faire basculer : l'autre extrémité remonte d'un coup et frappe les deux hommes.",
+    "Nitro est touché à la gorge, Mercury en plein visage. Son nez est gravement blessé et son œil gauche gonfle jusqu'à se fermer. Matt Hardy a raconté l'avoir entendu crier qu'il saignait. Mercury quitte le match pour être soigné, et Nitro continue seul.",
+    "Au bout de 20 minutes et 13 secondes, London fait tomber Matt Hardy de l'échelle et décroche les deux ceintures : les champions conservent leurs titres. Plus tard, Cena et Batista gagnent le main event, mais c'est le match à échelles que l'on retient. Le site canadien SLAM! Wrestling lui donne 9 sur 10, la meilleure note de la soirée.",
+    "La même soirée propose aussi un Inferno match, remporté par Kane contre MVP, et un Last Ride match gagné par l'Undertaker contre Mr. Kennedy. Mais vingt ans plus tard, jour pour jour, Armageddon 2006 reste surtout le show des échelles : un match spectaculaire, et un rappel des vrais dangers du métier."
+   ],
+   "key": "Jeff Hardy saute sur une échelle qui bascule et frappe Joey Mercury en plein visage.",
+   "v": [],
+   "q": [
+    "Armageddon 2006 ladder match London Kendrick Hardy Boyz MNM",
+    "WWE Hardy Boyz MNM ladder match 2006"
+   ],
+   "src": [
+    {
+     "n": "Wikipedia (anglais)",
+     "u": "https://en.wikipedia.org/wiki/Armageddon_(2006)"
+    },
+    {
+     "n": "TJR Wrestling",
+     "u": "https://tjrwrestling.net/review/wwe-armageddon-2006-review/"
+    }
+   ]
+  },
   {
    "id": "black-scorpion-1990",
    "d": "2026-12-16",
