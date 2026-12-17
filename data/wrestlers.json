@@ -1003,7 +1003,9 @@
      "ev": "Forbidden Door, 2023"
     }
    ],
-   "disc": true
+   "disc": true,
+   "al": "heel",
+   "alD": "2024-03-06"
   },
   "AJ Styles": {
    "k": "TNA / NJPW / WWE",
@@ -3497,6 +3499,91 @@
      "ev": "RevPro, 2016"
     }
    ]
+  },
+  "Queen Aminata": {
+   "k": "AEW · ROH",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "al": "face",
+   "alD": "2017-05-27",
+   "from": "Guinée",
+   "ht": "1,75 m",
+   "wt": "66 kg",
+   "debut": "27 mai 2017",
+   "fin": "Hip Attack, Off With Her Head",
+   "teams": "Mina Shirakawa et Queen Aminata (depuis mai 2026), Red Velvet et Queen Aminata (2024)",
+   "ref": [
+    {
+     "t": "Queen Aminata contre Thunder Rosa — titre TBS",
+     "ev": "Dynamite, 2026"
+    }
+   ],
+   "last": [
+    {
+     "t": "Queen Aminata contre Thunder Rosa",
+     "ev": "Dynamite",
+     "d": "2026-12-16",
+     "r": "Aminata conserve le titre TBS par tombé après Off With Her Head"
+    },
+    {
+     "t": "Queen Aminata et Thunder Rosa contre VertVixen et Candela",
+     "ev": "Collision",
+     "d": "2026-12-12",
+     "r": "Victoire d’Aminata et Rosa, tombé de Thunder Rosa"
+    }
+   ],
+   "news": [
+    {
+     "t": "Trois matchs de titre et d’autres affrontements ajoutés à Worlds End",
+     "u": "https://www.fightful.com/wrestling-news/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end",
+     "s": "Fightful",
+     "d": "2026-12-16",
+     "tr": true
+    }
+   ]
+  },
+  "Seth Rollins": {
+   "k": "WWE",
+   "sh": [
+    "Raw"
+   ],
+   "al": "face",
+   "alD": "2026-02-28"
+  },
+  "Drew McIntyre": {
+   "k": "WWE",
+   "sh": [
+    "SmackDown"
+   ],
+   "al": "heel",
+   "alD": "2023-11-13"
+  },
+  "Dominik Mysterio": {
+   "k": "WWE · AAA",
+   "sh": [
+    "Raw"
+   ],
+   "al": "heel",
+   "alD": "2026-07-25"
+  },
+  "Jey Uso": {
+   "k": "WWE",
+   "sh": [
+    "Raw"
+   ],
+   "al": "face",
+   "alD": "2026-09-28"
+  },
+  "Jamie Hayter": {
+   "k": "AEW",
+   "sh": [
+    "Dynamite",
+    "Collision"
+   ],
+   "al": "face",
+   "alD": "2023-02-08"
   }
  }
 }
