@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Champions actuels : peut révéler des résultats récents.",
  "titles": [
   {
@@ -642,10 +642,10 @@
    "k": "WWE",
    "show": "",
    "n": "Women’s Tag Team Championship (Raw et SmackDown)",
-   "c": "Tatum Paxley et Alexa Bliss",
+   "c": "Tatum Paxley et Charlotte Flair",
    "who": [
     "Tatum Paxley",
-    "Alexa Bliss"
+    "Charlotte Flair"
    ],
    "since": "2026-11-27",
    "ev": "SmackDown",
@@ -661,8 +661,8 @@
      "j": 35
     }
    ],
-   "src": "WWE.com",
-   "u": "https://www.wwe.com/shows/smackdown/2026-11-27",
+   "src": "Ringside News",
+   "u": "https://www.ringsidenews.com/title-match-added-december-18-smackdown",
    "shows": [
     "Raw",
     "SmackDown"
@@ -1064,8 +1064,14 @@
    ],
    "src": "The SmackDown Hotel",
    "u": "https://www.thesmackdownhotel.com/roster/current-champions/?promotion=wwe",
-   "defs": [],
-   "def": 0
+   "defs": [
+    {
+     "d": "2026-12-16",
+     "ev": "Evolve",
+     "vs": "Harley Riggins"
+    }
+   ],
+   "def": 1
   },
   {
    "id": "evolve-w",
@@ -1518,12 +1524,17 @@
    "u": "https://en.wikipedia.org/wiki/List_of_current_champions_in_All_Elite_Wrestling",
    "defs": [
     {
+     "d": "2026-12-16",
+     "ev": "Dynamite",
+     "vs": "Wardlow"
+    },
+    {
      "d": "2026-10-28",
      "ev": "Dynamite: Fright Night",
      "vs": "Josh Alexander"
     }
    ],
-   "def": 1
+   "def": 2
   },
   {
    "id": "aew-tbs",
@@ -1552,6 +1563,11 @@
    "u": "https://www.wrestleview.com/top-story/396143-aew-fright-night-dynamite-results-two-title-matches-10-28-26/",
    "defs": [
     {
+     "d": "2026-12-16",
+     "ev": "Dynamite",
+     "vs": "Thunder Rosa"
+    },
+    {
      "d": "2026-12-02",
      "ev": "Dynamite",
      "vs": "Billie Starkz"
@@ -1572,7 +1588,7 @@
      "vs": "Hyan et Skye Blue"
     }
    ],
-   "def": 4
+   "def": 5
   },
   {
    "id": "aew-cont",
