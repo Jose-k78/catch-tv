@@ -1,67 +1,7 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Vidéos des chaînes officielles uniquement. res = résultats (spoilers, affichés seulement à la demande). m = résumé match par match (promotions japonaises).",
  "items": {
-  "WWE|Raw|2026-11-16": {
-   "res": [
-    "LA Knight a battu The Miz (avec Kit Wilson) et devient le 4e membre de l'équipe USA pour Survivor Series.",
-    "Stephanie Vaquer a battu Jacy Jayne par disqualification après l'intervention de Fallon Henley et Lainey Reid (Fatal Influence).",
-    "IYO SKY a battu Raquel Rodriguez et remporte le titre Intercontinental féminin.",
-    "The 946 (Carmelo Hayes et Cruz Montana) ont battu The Usos (Jey et Jimmy Uso) et gagnent l'avantage pour le WarGames masculin."
-   ],
-   "seg": [
-    {
-     "k": "Annonce",
-     "t": "Adam Pearce prévient The Bloodline : toute intervention extérieure dans le match pour l'avantage du WarGames donnera l'avantage à l'autre équipe."
-    },
-    {
-     "k": "Promo",
-     "t": "Cody Rhodes parle du match à 5 contre 5 USA contre Mexique de Survivor Series ; CM Punk le rejoint, puis The Miz et Kit Wilson demandent à entrer dans l'équipe."
-    },
-    {
-     "k": "Promo",
-     "t": "LA Knight arrive et propose un match contre The Miz pour trancher ; après le match, Punk et Rhodes s'en prennent à Kit Wilson."
-    },
-    {
-     "k": "Annonce",
-     "t": "John Cena présente Liv Morgan comme nouvelle invitée de la John Cena Classic."
-    },
-    {
-     "k": "Promo",
-     "t": "Becky Lynch s'en prend à Liv Morgan et l'invite à l'attaquer ; Morgan s'échappe, un match entre elles à Survivor Series se dessine."
-    },
-    {
-     "k": "Attaque",
-     "t": "Fatal Influence attaque Stephanie Vaquer après son match ; Bayley vient l'aider mais Fatal Influence reste debout, un WarGames féminin se profile."
-    },
-    {
-     "k": "Backstage",
-     "t": "Jacob Fatu s'énerve des conditions du match pour l'avantage, Solo Sikoa tente de le calmer."
-    },
-    {
-     "k": "Promo",
-     "t": "Oba Femi annonce qu'il va s'occuper de The Vision après leur attaque sur Penta et Je'Von Evans."
-    },
-    {
-     "k": "Annonce",
-     "t": "Rey Mysterio révèle que Dragon Lee est le 4e membre de l'équipe Mexique."
-    },
-    {
-     "k": "Backstage",
-     "t": "Ethan Page, champion Intercontinental, confronte Rey Fénix, son prétendant n° 1."
-    },
-    {
-     "k": "Face-à-face",
-     "t": "Après la victoire de The 946, Solo Sikoa et Jacob Fatu rejoignent The Usos sur le ring pour un face-à-face."
-    },
-    {
-     "k": "Annonce",
-     "t": "Raw de la semaine prochaine commencera plus tôt (double enregistrement avec SmackDown) ; Sol Ruca contre Lyra Valkyria est annoncé."
-    }
-   ],
-   "s": "Wrestling Inc.",
-   "u": "https://www.wrestlinginc.com/2317253/wwe-raw-november-16-2026-results/"
-  },
   "WWE|NXT|2026-11-17": {
    "res": [
     "Kam Hendrix a battu Tony D'Angelo après une distraction de Myles Borne.",
@@ -1719,6 +1659,142 @@
    ],
    "s": "Fightful",
    "u": "https://www.fightful.com/wrestling-news/cmll-martes-de-arena-mexico-results-12-15-2026-volador-jr-vs-brillante-jr-more"
+  },
+  "AEW|Dynamite|2026-12-16": {
+   "res": [
+    "Jon Moxley a battu Nick Wayne (Continental Classic, Gold League).",
+    "Konosuke Takeshita a battu Ricochet (Continental Classic, Blue League).",
+    "Darby Allin a battu Wardlow et conserve le titre TNT de la AEW.",
+    "Queen Aminata a battu Thunder Rosa et conserve le titre TBS de la AEW.",
+    "Hangman Adam Page a battu Brody King (Continental Classic, Blue League).",
+    "Swerve Strickland, Kofi, Austin Creed et Ilja Dragunov ont battu la Don Callis Family (Mark Davis, Jake Doyle, Brian Cage et El Clon).",
+    "Kevin Knight et Mike Bailey ont fait match nul à la limite de temps de 20 minutes (Continental Classic, Gold League).",
+    "Jay White a battu Bandido (Continental Classic, Blue League).",
+    "Starlight Kid et Marina Shafir ont battu les Sisters of Sin (Julia Hart et Skye Blue)."
+   ],
+   "seg": [
+    {
+     "k": "Célébration",
+     "t": "La AEW rend hommage à Jim Ross chez lui, dans l'Oklahoma : Brian Bosworth, Bob Stoops, Mick Foley et Sting l'entourent, et il reçoit une ceinture à ses initiales."
+    },
+    {
+     "k": "Backstage",
+     "t": "MJF demande à Stokely de l'aider pour le ladder match de Worlds End. La discussion tourne mal et la sécurité doit retenir MJF."
+    },
+    {
+     "k": "Interview",
+     "t": "Les championnes par équipe Wrathlander et les Brawling Birds parlent de leur match de Worlds End. Athena les interrompt et prévient qu'elle attend son tour pour les titres."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "MJF et Kyle Fletcher s'expliquent au micro avant leur ladder match. MJF frappe avec la ceinture, Fletcher réplique, sort une échelle et décroche le titre mondial de la AEW."
+    },
+    {
+     "k": "Backstage",
+     "t": "Bandido reçoit le feu vert pour affronter Jay White, pendant que Hangman Adam Page et Brody King évoquent leur propre match."
+    },
+    {
+     "k": "Attaque",
+     "t": "Trent Beretta intervient en faveur de Wardlow pendant le match pour le titre TNT ; Steven Borden rétablit l'équilibre."
+    },
+    {
+     "k": "Attaque",
+     "t": "Divine Dominion (Megan Bayne et Lena Kross) s'en prend à Queen Aminata et à Thunder Rosa juste après leur match."
+    },
+    {
+     "k": "Interview",
+     "t": "Face à Mick Foley, Adam Copeland avoue que sa défaite contre Kazuchika Okada le hante encore et qu'il hésite sur la suite. Foley le pousse à réessayer ; Okada, lui, conseille à Copeland d'arrêter."
+    },
+    {
+     "k": "Attaque",
+     "t": "La Don Callis Family attaque ses adversaires après le match à huit."
+    },
+    {
+     "k": "Interview",
+     "t": "Les Young Bucks et les Motor City Machine Guns se lancent des piques avant leur match de Worlds End pour les titres par équipe."
+    },
+    {
+     "k": "Annonce",
+     "t": "Darby Allin propose à Mike Bailey et à Kevin Knight, éliminés du Continental Classic, un match à trois pour le titre TNT à Worlds End."
+    },
+    {
+     "k": "Annonce",
+     "t": "Les demi-finales du Continental Classic sont connues : Orange Cassidy contre Hangman Adam Page et Jay White contre Jon Moxley."
+    },
+    {
+     "k": "Autre",
+     "t": "L'épisode s'achève sur une bagarre générale entre The Cut, les Death Riders et The Conglomeration. Mercedes Moné et Jay White concluent la soirée en haut de la rampe."
+    }
+   ],
+   "s": "AEW",
+   "u": "https://www.allelitewrestling.com/news/aew-dynamite-collision-results-december-16-2026"
+  },
+  "WWE|Evolve|2026-12-16": {
+   "w": [
+    {
+     "n": "Tubi",
+     "u": "https://tubitv.com/tv-shows/200439629/s02-e41-december-16-2026"
+    }
+   ],
+   "res": [
+    "Sam Holloway a battu Cutler James par arrêt de l'arbitre.",
+    "Kenzie contre Andi Summers s'est terminé sans résultat après une intervention extérieure (match pour devenir aspirante n°1).",
+    "Harlem Lewis a battu Harley Riggins dans un match en Extreme Rules et conserve le titre WWE Evolve."
+   ],
+   "seg": [
+    {
+     "k": "Blessure",
+     "t": "Cutler James paraît sonné pendant son match contre Sam Holloway, et l'arbitre préfère arrêter le combat."
+    },
+    {
+     "k": "Attaque",
+     "t": "Sloane Jacobs et Nikkita Lyons interviennent dans le match entre Kenzie et Andi Summers, qui ne peut pas aller à son terme."
+    },
+    {
+     "k": "Autre",
+     "t": "Le Mog Squad vient s'installer derrière la table des commentateurs."
+    },
+    {
+     "k": "Backstage",
+     "t": "Laynie Luck prend Aaron Rourke en photo quand Niko Vance arrive, visiblement agacé."
+    },
+    {
+     "k": "Annonce",
+     "t": "Pour le prochain épisode, le 6 janvier, Andi Summers et Kenzie feront équipe contre Sloane Jacobs et Nikkita Lyons."
+    }
+   ],
+   "s": "Pro Wrestling Dot Net",
+   "u": "https://prowrestling.net/site/2026/12/16/wwe-evolve-results-12-16-vetters-review-of-harlem-lewis-vs-harley-riggins-in-an-extreme-rules-match-for-the-evolve-championship-headlines-the-final-episode-of-2026/"
+  },
+  "WWE|PLE|2026-12-15": {
+   "res": [
+    "Kevin Owens a battu La Parka et Myles Borne.",
+    "Dominik Mysterio et Liv Morgan ont battu Finn Bálor et Charlotte Flair, Johnny Gargano et Candice LeRae, et Jackson Drake et Myka Lockwood.",
+    "Fraxiom (Nathan Frazer et Axiom) ont battu Penta et Je’Von Evans, et Hank Walker et Tank Ledger (match sans titre en jeu).",
+    "Danhausen et Mr. Iguana ont battu Alpha Academy (Otis et Akira Tozawa), et Sean Legacy et Dorian Van Dux.",
+    "Zaria et Lizzy Rain ont battu Fatal Influence (Fallon Henley et Lainey Reid) et Las Tóxicas (Flammer et La Hiedra).",
+    "Cody Rhodes a battu El Grande Americano et Tony D’Angelo (match sans titre en jeu)."
+   ],
+   "seg": [
+    {
+     "k": "Autre",
+     "t": "Chris Hemsworth présente l'ouverture et le Docteur Fatalis (Doctor Doom) s'invite à l'écran : toute la soirée est aux couleurs du film « Avengers: Doomsday »."
+    },
+    {
+     "k": "Face-à-face",
+     "t": "Après leur match, Kevin Owens tend la main à Myles Borne, qui refuse et s'en va. La Parka, lui, l'accepte et reste danser sur le ring."
+    },
+    {
+     "k": "Autre",
+     "t": "Plusieurs catcheurs jouent le jeu des super-héros : Cody Rhodes arrive avec un bouclier de Captain America, Charlotte Flair est habillée en Mystique et Penta porte une tenue inspirée de Cyclope."
+    },
+    {
+     "k": "Attaque",
+     "t": "Pendant le match principal, Liv Morgan distrait l'arbitre et Dominik Mysterio frappe El Grande Americano avec la ceinture Mega de la AAA, quelques jours avant leur match de Guerra de Titanes."
+    }
+   ],
+   "s": "WrestlePurists",
+   "u": "https://wrestlepurists.com/wwe-worlds-collide-doomsday-results-december-16-2026/"
   }
  }
 }
