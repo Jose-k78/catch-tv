@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Membres tenus à jour par la mise à jour du soir (19 h 23).",
  "items": {
   "946": {
@@ -1753,7 +1753,8 @@
    "m": [
     "Shawn Dean",
     "Carlie Bravo",
-    "Trish Adora"
+    "Trish Adora",
+    "Christyan XO"
    ]
   },
   "house-of-truth": {
@@ -2014,7 +2015,7 @@
   "motor-city-machine-guns": {
    "n": "The Motor City Machine Guns",
    "lg": "Motor City Machine Guns",
-   "k": "TNA · ROH · WWE",
+   "k": "TNA · ROH · WWE · AEW",
    "y": "depuis 2007",
    "on": 1,
    "m": [
@@ -2034,17 +2035,17 @@
   "rascalz": {
    "n": "The Rascalz",
    "lg": "Rascalz",
-   "k": "TNA · ROH",
+   "k": "TNA · ROH · AEW",
    "y": "2019–2021, depuis 2026",
    "on": 1,
    "m": [
-    "Myron Reed",
-    "Trey Miguel",
-    "Wes Lee",
-    "Zachary Wentz"
+    "Dezmond Xavier",
+    "Zachary Wentz",
+    "Myron Reed"
    ],
    "ex": [
-    "Dezmond Xavier"
+    "Trey Miguel",
+    "Wes Lee"
    ]
   },
   "band": {
@@ -2321,7 +2322,7 @@
   "united-empire": {
    "n": "United Empire",
    "lg": "United Empire",
-   "k": "NJPW",
+   "k": "NJPW · AEW",
    "y": "depuis 2021",
    "on": 1,
    "m": [
@@ -2330,10 +2331,14 @@
     "Jake Lee",
     "Zane Jay",
     "Francesco Akira",
-    "TJP"
+    "TJP",
+    "Will Ospreay",
+    "Mike Bailey",
+    "Andrade El Ídolo",
+    "Alex Windsor",
+    "Jamie Hayter"
    ],
    "ex": [
-    "Will Ospreay",
     "Kyle Fletcher",
     "Mark Davis",
     "Jeff Cobb",
@@ -2654,13 +2659,19 @@
    "n": "The Brawling Birds",
    "lg": "",
    "k": "AEW",
-   "y": "",
+   "y": "depuis 2026",
    "on": 1,
    "m": [
     "Jamie Hayter",
     "Alex Windsor"
    ],
-   "ex": []
+   "ex": [],
+   "ref": [
+    {
+     "t": "The Brawling Birds contre Divine Dominion — titres mondiaux féminins par équipe",
+     "ev": "AEW All In, 2026"
+    }
+   ]
   },
   "wrathlander": {
    "n": "Wrathlander",
@@ -2672,7 +2683,13 @@
     "Kris Statlander",
     "Harley Cameron"
    ],
-   "ex": []
+   "ex": [],
+   "ref": [
+    {
+     "t": "Wrathlander contre Athena et Billie Starkz — titres mondiaux féminins par équipe",
+     "ev": "Collision, 2026"
+    }
+   ]
   },
   "good-bad-el-guapo": {
    "n": "The Good, The Bad & El Guapo",
@@ -4024,6 +4041,40 @@
      "t": "Black Swan contre Suzu Suzuki et Rina Yamashita — finale",
      "ev": "Goddesses of Stardom Tag League, 2026"
     }
+   ]
+  },
+  "divine-dominion": {
+   "n": "Divine Dominion",
+   "lg": "",
+   "k": "AEW",
+   "y": "depuis 2026",
+   "on": 1,
+   "m": [
+    "Megan Bayne",
+    "Lena Kross"
+   ],
+   "ex": [],
+   "ref": [
+    {
+     "t": "Divine Dominion contre The Brawling Birds — titres mondiaux féminins par équipe",
+     "ev": "AEW All In, 2026"
+    }
+   ]
+  },
+  "the-demand": {
+   "n": "The Demand",
+   "lg": "",
+   "k": "AEW",
+   "y": "depuis 2025",
+   "on": 1,
+   "m": [
+    "Ricochet",
+    "Bishop Kaun",
+    "Toa Liona"
+   ],
+   "ex": [],
+   "a": [
+    "Demand"
    ]
   }
  }
