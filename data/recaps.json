@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": {
   "WWE|PLE|2026-11-07": {
    "txt": "À Riyad. Les champions du monde de Raw et de SmackDown se croisent pour les Crown Jewel Championships, chez les hommes comme chez les femmes. Cody Rhodes et Randy Orton s’affrontent dans un Last Man Standing, et The Vision défend les titres mondiaux par équipe face à Penta et Je’Von Evans.",
@@ -197,9 +197,9 @@
    "u": "https://www.thesmackdownhotel.com/events-results/ppv-special/njpw-world-tag-league-2026-finals"
   },
   "AEW|PLE|2026-12-19": {
-   "txt": "Worlds End pose ses échelles au Target Center de Minneapolis. Kyle Fletcher et MJF se disputent le titre mondial de la AEW, laissé vacant, dans un ladder match. Les Young Bucks affrontent les Motor City Machine Guns pour les titres mondiaux par équipe, Wrathlander et les Brawling Birds s'opposent en Falls Count Anywhere pour les titres féminins par équipe, et le Continental Classic connaît ses demi-finales et sa finale le même soir.",
-   "s": "Fightful",
-   "u": "https://www.fightful.com/?p=342020"
+   "txt": "Worlds End pose ses échelles au Target Center de Minneapolis. Kyle Fletcher et MJF se disputent le titre mondial de la AEW, laissé vacant, dans un ladder match. Mercedes Moné défend son titre face à Starlight Kid, les Young Bucks affrontent les Motor City Machine Guns et Darby Allin remet en jeu le titre TNT. Le Continental Classic se termine le même soir : ses deux demi-finales, puis la finale.",
+   "s": "AEW",
+   "u": "https://www.allelitewrestling.com/news/aew-dynamite-collision-results-december-16-2026"
   },
   "AAA|PLE|2026-12-19": {
    "txt": "Guerra de Titanes revient à l'Arena Guadalajara. El Grande Americano défend le titre Mega de la AAA face à Dominik Mysterio dans un lumberjack match. Jack Cartwheel, Decibel, Takuma et Hipersónico se disputent la place d'aspirant n°1 au titre Cruiserweight, et Psycho Clown doit affronter seul Pagano et El Carnicero.",
@@ -226,11 +226,6 @@
    "s": "Pro Wrestling Dot Net",
    "u": "https://prowrestling.net/site/2026/12/09/wwe-evolve-results-12-9-vetters-review-of-the-harlem-lewis-and-harley-riggins-contract-signing-charlie-dempsey-vs-cj-valor-wendy-choo-vs-vanta-the-unknown-its-gal-vs-kale-dixon/"
   },
-  "WWE|PLE|2026-12-16": {
-   "txt": "Worlds Collide: Doomsday réunit des catcheurs de la WWE, de NXT et de la AAA dans une soirée liée au film « Avengers: Doomsday », enregistrée la veille à l'ESPN Wide World of Sports, près d'Orlando. Cody Rhodes, El Grande Americano et Tony D'Angelo s'affrontent dans un match à trois, tout comme Kevin Owens, La Parka et Myles Borne. Penta et Je'Von Evans font face à Fraxiom et à Hank & Tank, et un match mixte oppose quatre équipes, dont Finn Bálor et Charlotte Flair.",
-   "s": "Wikipédia",
-   "u": "https://en.wikipedia.org/wiki/Worlds_Collide:_Doomsday"
-  },
   "AEW|Dynamite|2026-12-16": {
    "txt": "Soirée spéciale de trois heures, avec Dynamite puis Collision, à l'OG&E Coliseum d'Oklahoma City, dernier arrêt avant Worlds End. Cinq matchs du Continental Classic décident des demi-finalistes, dont Konosuke Takeshita contre Ricochet, Jon Moxley contre Nick Wayne et Hangman Adam Page contre Brody King. Deux titres sont aussi en jeu : Darby Allin contre Wardlow pour le titre TNT et Queen Aminata contre Thunder Rosa pour le titre TBS. MJF et Kyle Fletcher se retrouvent face à face avant leur ladder match, et la AEW rend hommage à Jim Ross.",
    "s": "Fightful",
@@ -240,6 +235,26 @@
    "txt": "Impact propose une soirée inédite : uniquement des matchs de championnat, comme l'a annoncé Santino Marella. Leon Slater défend le titre mondial face à Rich Swann, et Indi Hartwell retrouve Shayna Baszler pour le titre des Knockouts, un combat reporté depuis Destination X. Jason Hotch affronte AJ Francis pour le titre International, M by Elegance remet en jeu le titre Knockouts TV face à Elayna Black et les Nemeth défendent leurs titres par équipe contre Trey Miguel et TJP.",
    "s": "Khel Now",
    "u": "https://khelnow.com/pro-wrestling/tna-impact-preview-december-17-202612"
+  },
+  "ROH|ROH TV|2026-12-17": {
+   "txt": "Adam Priest défend pour la première fois son titre mondial TV de la ROH, face à Mance Warner. L'épisode doit aussi marquer les débuts à la ROH de Steve Maclin, présenté comme « Mr Mayhem ».",
+   "s": "Catch-Newz",
+   "u": "https://catch-newz.com/aew/newz/62044-preview-roh-du-17-decembre-2026"
+  },
+  "WWE|SmackDown|2026-12-18": {
+   "txt": "SmackDown s'arrête à Hartford, dans le Connecticut, avec deux titres en jeu. Trick Williams défend le titre des États-Unis face à Damian Priest, après leur bagarre de la semaine passée. Charlotte Flair, qui a pris la place d'Alexa Bliss aux côtés de Tatum Paxley, remet en jeu les titres féminins par équipe contre Nia Jax et Lash Legend, anciennes championnes bien décidées à les récupérer.",
+   "s": "Ringside News",
+   "u": "https://www.ringsidenews.com/title-match-added-december-18-smackdown"
+  },
+  "CMLL|Viernes Espectacular|2026-12-18": {
+   "txt": "L'Arena México réunit le Sky Team d'origine, mais pour un match à trois : Místico, Andrade El Ídolo et Volador Jr. s'affrontent, 17 ans après avoir formé l'un des trios les plus marquants du CMLL. La soirée accueille aussi la deuxième éliminatoire de La Gran Alternativa 2026, avec notamment les équipes Máscara Dorada et Pantera, Neón et Biónico, Titán et Alexius, et Templario et Péndulo.",
+   "s": "La Razón de México",
+   "u": "https://www.razon.com.mx/deportes/2026/12/15/cartelera-completa-del-cmll-de-este-viernes-18-de-diciembre-donde-comprar-boletos-para-ver-el-reencuentro-del-sky-team/"
+  },
+  "WWE|PLE|2026-12-15": {
+   "txt": "Worlds Collide: Doomsday réunit des catcheurs de la WWE, de NXT et de la AAA dans une soirée liée au film « Avengers: Doomsday », enregistrée la veille à l'ESPN Wide World of Sports, près d'Orlando. Cody Rhodes, El Grande Americano et Tony D'Angelo s'affrontent dans un match à trois, tout comme Kevin Owens, La Parka et Myles Borne. Penta et Je'Von Evans font face à Fraxiom et à Hank & Tank, et un match mixte oppose quatre équipes, dont Finn Bálor et Charlotte Flair.",
+   "s": "Wikipédia",
+   "u": "https://en.wikipedia.org/wiki/Worlds_Collide:_Doomsday"
   }
  }
 }
