@@ -1,28 +1,7 @@
 {
- "at": "2026-12-16T21:37:11.719Z",
+ "at": "2026-12-17T01:54:32.167Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/61772-la-wwe-estimait-avoir-fait-un-hommage-approprie-a-bronson-reed": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61766-pas-dhommages-pour-bronson-reed-a-wwe-raw-pour-des-raisons-juridiques": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61775-izzi-dame-je-ne-sais-pas-si-jaurais-eu-le-cran-de-faire-ca": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61774-les-equipes-babyfaces-ont-gagne-tous-les-wargames-feminins-en-roster-principal": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61773-cody-rhodes-a-t-il-pris-la-bonne-decision-en-integrant-seth-rollins-dans-la-team-usa": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61771-triple-h-clarifie-le-retour-de-ses-cheveux-en-2026": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61738-carte-wwe-john-cena-classic-2026": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61765-mais-ou-est-passee-lola-vice-absente-de-wwe-raw-depuis-6-semaines": "2026-12-02",
-  "a:https://www.catch-newz.com/wwe/newz/61764-the-rock-se-defend-apres-les-critiques-sur-sa-longue-promo-dadieu-aux-survivor-series": "2026-12-02",
-  "a:https://www.catch-arena.com/la-mort-du-petit-fils-de-dustin-rhodes-fait-lobjet-dune-enquete-criminelle-en-floride/": "2026-12-02",
-  "a:https://www.catch-newz.com/international/newz/61753-carte-de-cmll-martes-de-glamour-du-1er-decembre-2026": "2026-12-02",
-  "a:https://www.catch-newz.com/international/newz/61752-carte-de-cmll-martes-populares-du-1er-decembre-2026": "2026-12-02",
-  "a:https://www.voxcatch.fr/2026/12/01/resultats-wwe-raw-30-novembre-2026/": "2026-12-02",
-  "a:https://www.catch-arena.com/un-probleme-legal-freinerait-les-hommages-a-bronson-reed-sur-wwe-raw/": "2026-12-02",
-  "a:https://www.catch-arena.com/taya-valkyrie-explique-son-depart-daew-apres-une-blessure-et-un-manque-dopportunites/": "2026-12-02",
-  "a:https://www.catch-arena.com/mark-henry-revele-limpact-physique-durable-de-la-lutte-sur-son-corps/": "2026-12-02",
-  "t:wwe-wic:2026-11-30:d1xzaw9q": "2026-12-02",
-  "t:wwe-wtt:2026-11-30:d3z562r": "2026-12-02",
-  "c:WWE:2026-12-12:1ujpywb": "2026-12-02",
-  "c:WWE:2026-12-12:1nbq0pk": "2026-12-02",
-  "c:WWE:2026-12-12:rr1x87": "2026-12-02",
   "a:https://www.catch-newz.com/aew/newz/61796-aew-revolution-2027-aura-lieu-au-sofi-stadium-en-avril": "2026-12-03",
   "a:https://www.catch-newz.com/wwe/newz/61785-grayson-waller-rend-hommage-a-bronson-reed-a-wwe-nxt": "2026-12-03",
   "a:https://www.catch-newz.com/international/newz/61801-preview-tna-impact-3-decembre-2026": "2026-12-03",
@@ -498,7 +477,23 @@
   "a:https://www.catch-arena.com/mjf-estime-quaew-ne-defiera-pas-wrestlemania-chaque-annee/": "2026-12-16",
   "a:https://www.catch-arena.com/the-rock-confirme-son-retour-a-la-wwe-apres-30-ans-avec-un-geste-symbolique/": "2026-12-16",
   "a:https://www.catch-arena.com/mjf-refuse-que-laew-affronte-wrestlemania-chaque-annee-en-avril/": "2026-12-16",
-  "fr:2026-12-16": "2026-12-16"
+  "fr:2026-12-16": "2026-12-16",
+  "a:https://www.catch-newz.com/aew/newz/62168-laew-rend-hommage-a-jim-ross-a-dynamite": "2026-12-17",
+  "a:https://www.catch-newz.com/wwe/newz/62154-sports-illustrated-awards-2026-la-wwe-sauve-lhonneur": "2026-12-17",
+  "a:https://www.catch-arena.com/les-young-bucks-saluent-limpact-des-motor-city-machine-guns-avant-worlds-end/": "2026-12-17",
+  "a:https://www.catch-arena.com/wwe-et-disney-preparent-plusieurs-collaborations-apres-worlds-collide/": "2026-12-17",
+  "a:https://www.catch-newz.com/aew/resultats/62167-aew-dynamite-16-decembre-2026": "2026-12-17"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 5 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "5 nouvelles infos"
+   }
+  ]
+ }
 }
