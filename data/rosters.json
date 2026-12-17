@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Rosters par promotion et par show (ou par division / clan). Sources : The SmackDown Hotel, Wikipédia, sites officiels.",
  "src": {
   "WWE": "https://thesmackdownhotel.com/roster/wwe/",
@@ -223,6 +223,7 @@
   },
   "AEW": {
    "Roster masculin": [
+    "Aaron Solo",
     "Ace Austin",
     "Action Andretti",
     "Adam Cole",
@@ -234,6 +235,7 @@
     "Andrade El Ídolo",
     "Angélico",
     "Angelo Parker",
+    "Anthony Bowens",
     "Anthony Henry",
     "Anthony Ogogo",
     "AR Fox",
@@ -301,6 +303,7 @@
     "Josh Woods",
     "Juice Robinson",
     "Jungle Jack Perry",
+    "Katsuyori Shibata",
     "Kazuchika Okada",
     "Kenny Omega",
     "Kevin Knight",
@@ -346,6 +349,7 @@
     "Sammy Guevara",
     "Samoa Joe",
     "Satnam Singh",
+    "Scorpio Sky",
     "Shane Taylor",
     "Shawn Dean",
     "Shelton Benjamin",
@@ -364,7 +368,6 @@
     "Wardlow",
     "Wheeler Yuta",
     "Will Ospreay",
-    "Xavier Woods",
     "Zachary Wentz",
     "Zack Gibson"
    ],
@@ -382,6 +385,7 @@
     "Emi Sakura",
     "Harley Cameron",
     "Hikaru Shida",
+    "Hyan",
     "Jamie Hayter",
     "Janai Kai",
     "Jessie McKay",
@@ -662,6 +666,7 @@
     "Vincent"
    ],
    "Knockouts": [
+    "Alisha Edwards",
     "Allie",
     "Ash By Elegance",
     "Daria Rae",
@@ -707,6 +712,7 @@
     "Calavera Jr. II",
     "Cancerbero",
     "Capitán Suicida",
+    "Carnifice",
     "Difunto",
     "El Cobarde",
     "El Coyote",
@@ -714,6 +720,7 @@
     "Esfinge",
     "Fantástico",
     "Felino Jr.",
+    "Fugaz",
     "Furia Roja",
     "Gran Guerrero",
     "Guerrero Maya Jr.",
@@ -742,10 +749,12 @@
     "Stigma",
     "Stuka Jr.",
     "Templario",
+    "Tenochca",
     "Titán",
     "Troglodita",
     "Último Guerrero",
     "Valiente Jr.",
+    "Vegas Depredador",
     "Villano III Jr.",
     "Virus",
     "Volador Jr.",

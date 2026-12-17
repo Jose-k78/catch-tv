@@ -145,13 +145,17 @@
      "t": "WrestleMania 43 — 1re soirée",
      "d": "2027-04-10",
      "w": "Riyad",
-     "v": ""
+     "h": "17:00",
+     "tz": "America/New_York",
+     "dur": 240
     },
     {
      "t": "WrestleMania 43 — 2e soirée",
      "d": "2027-04-11",
      "w": "Riyad",
-     "v": ""
+     "h": "17:00",
+     "tz": "America/New_York",
+     "dur": 240
     }
    ],
    "s": {
@@ -1134,6 +1138,13 @@
      "tour": 1
     },
     {
+     "t": "Stardom in Sendai",
+     "d": "2026-12-20",
+     "w": "Sendai",
+     "v": "Sendai PIT",
+     "tour": 1
+    },
+    {
      "t": "Year-End X’mas Night",
      "d": "2026-12-24",
      "w": "Tokyo",
@@ -1142,6 +1153,20 @@
      "h": "18:30",
      "tz": "Asia/Tokyo",
      "dur": 150
+    },
+    {
+     "t": "Stardom Fes 2026 in Akihabara — jour 1",
+     "d": "2026-12-26",
+     "w": "Tokyo",
+     "v": "Belle Salle Akihabara",
+     "tour": 1
+    },
+    {
+     "t": "Stardom Fes 2026 in Akihabara — jour 2",
+     "d": "2026-12-27",
+     "w": "Tokyo",
+     "v": "Belle Salle Akihabara",
+     "tour": 1
     },
     {
      "t": "Dream Queendom",
