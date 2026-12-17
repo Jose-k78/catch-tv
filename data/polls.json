@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "id": "p-20261217-bucks-mcmg",
+   "d": "2026-12-17",
+   "type": "",
+   "k": "AEW",
+   "q": "The Young Bucks contre Motor City Machine Guns à Worlds End, titres mondiaux par équipe : qui l'emporte ?",
+   "opts": [
+    "The Young Bucks",
+    "Motor City Machine Guns"
+   ],
+   "other": false,
+   "end": "2026-12-19"
+  },
+  {
+   "id": "p-20261217-suzu-rina",
+   "d": "2026-12-17",
+   "type": "",
+   "k": "Stardom",
+   "q": "Suzu Suzuki contre Rina à Dream Queendom, titre World of Stardom : qui l'emporte ?",
+   "opts": [
+    "Suzu Suzuki",
+    "Rina"
+   ],
+   "other": false,
+   "end": "2026-12-29"
+  },
+  {
+   "id": "p-20261217-riddle-aew",
+   "d": "2026-12-17",
+   "type": "",
+   "k": "AEW",
+   "q": "Matt Riddle se dit très emballé à l'idée de rejoindre l'AEW : qui devrait-il affronter en premier ?",
+   "opts": [
+    "Will Ospreay",
+    "MJF",
+    "Jon Moxley"
+   ],
+   "other": true,
+   "end": ""
+  },
+  {
+   "id": "p-20261217-dream-toyota-iyo",
+   "d": "2026-12-17",
+   "type": "match",
+   "k": "",
+   "q": "Dream match : Manami Toyota contre IYO SKY, qui gagne ?",
+   "opts": [
+    "Manami Toyota",
+    "IYO SKY"
+   ],
+   "other": false,
+   "end": "2026-12-20"
+  },
   {
    "id": "p-20261216-mone-starlight",
    "d": "2026-12-16",
@@ -376,60 +429,6 @@
    ],
    "other": false,
    "end": "2026-12-10"
-  },
-  {
-   "id": "p-20261207-dream-kobashi-gunther",
-   "d": "2026-12-07",
-   "type": "match",
-   "k": "",
-   "q": "Dream match : Kenta Kobashi contre Gunther, qui gagne ?",
-   "opts": [
-    "Kenta Kobashi",
-    "Gunther"
-   ],
-   "other": false,
-   "end": "2026-12-10"
-  },
-  {
-   "id": "p-20261207-ciampa",
-   "d": "2026-12-07",
-   "type": "",
-   "k": "AEW",
-   "q": "Tommaso Ciampa s'éloigne de l'AEW pour une durée indéterminée : quand va-t-il revenir ?",
-   "opts": [
-    "Avant la fin de l'hiver",
-    "Au printemps 2027",
-    "Pas avant l'été 2027"
-   ],
-   "other": false,
-   "end": ""
-  },
-  {
-   "id": "p-20261207-ecw-rivalite",
-   "d": "2026-12-07",
-   "type": "",
-   "k": "",
-   "q": "Quelle est la plus grande rivalité de l'histoire de l'ECW ?",
-   "opts": [
-    "Raven contre The Sandman",
-    "Raven contre Tommy Dreamer",
-    "Taz contre Sabu"
-   ],
-   "other": true,
-   "end": ""
-  },
-  {
-   "id": "p-20261206-zayn-owens",
-   "d": "2026-12-06",
-   "type": "",
-   "k": "WWE",
-   "q": "Sami Zayn contre Kevin Owens en main event de WrestlePalooza : qui l'emporte ?",
-   "opts": [
-    "Sami Zayn",
-    "Kevin Owens"
-   ],
-   "other": false,
-   "end": "2026-12-12"
   },
   {
    "id": "p-20261206-babies",
