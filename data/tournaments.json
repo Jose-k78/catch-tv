@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Tournois (rubrique Tournoi de l'app). items : un tournoi = { id, n, k, serie, y, st (à venir | en cours | terminé), from, to, type (bracket | blocs), about, rounds: [{ n, m: [{ a, b, w, res, v (id YouTube officiel) }] }], blocs: [{ n, rows: [{ w, pts }] }] (pts facultatif : sinon l'app compte les points d'après les matchs des rounds ; tant que le tournoi est « en cours », le classement est affiché derrière un spoiler), winner, art: { txt: [...], faits: [...], pop }, src: [{ n, u }] }. series : présentation, anciens gagnants (past : [{ y, w }]), anecdotes. Rempli par la mise à jour du soir ; liens vidéo du modo dans data/links.json (« tn:id »). Champs du modo : lock (true = verrouillé : la mise à jour du soir ne modifie ni ne supprime ce tournoi), feat (à la une), img (image), modo (date de sa dernière modif).",
  "items": [
   {
@@ -310,6 +310,10 @@
     {
      "n": "Catch-Newz (Dynamite du 16 déc.)",
      "u": "https://catch-newz.com/aew/newz/62071-preview-aew-dynamite-16-decembre-2026"
+    },
+    {
+     "n": "TPWW (classement final du 16 déc.)",
+     "u": "https://www.tpww.net/2026/12/aew-dynamite-collision-notes-updated-2026-continental-classic-standings-orange-cassidy-wins-gold-league-jay-white-wins-blue-league-and-jon-moxley-hangman-page-advances-in-continental-classic/"
     }
    ],
    "to": "2026-12-19",
@@ -323,18 +327,18 @@
       },
       {
        "w": "Jon Moxley",
-       "pts": 6
-      },
-      {
-       "w": "Kevin Knight",
-       "pts": 6
-      },
-      {
-       "w": "Nick Wayne",
-       "pts": 6
+       "pts": 9
       },
       {
        "w": "Mike Bailey",
+       "pts": 7
+      },
+      {
+       "w": "Kevin Knight",
+       "pts": 7
+      },
+      {
+       "w": "Nick Wayne",
        "pts": 6
       },
       {
@@ -347,16 +351,20 @@
      "n": "Ligue Blue",
      "rows": [
       {
+       "w": "Jay White",
+       "pts": 9
+      },
+      {
+       "w": "Adam Page",
+       "pts": 9
+      },
+      {
        "w": "Bandido",
        "pts": 7
       },
       {
-       "w": "Jay White",
-       "pts": 6
-      },
-      {
-       "w": "Adam Page",
-       "pts": 6
+       "w": "Konosuke Takeshita",
+       "pts": 7
       },
       {
        "w": "Brody King",
@@ -365,10 +373,6 @@
       {
        "w": "Ricochet",
        "pts": 6
-      },
-      {
-       "w": "Konosuke Takeshita",
-       "pts": 4
       }
      ]
     }
@@ -448,23 +452,46 @@
      "m": [
       {
        "a": "Brody King",
+       "b": "Adam Page",
+       "w": "Adam Page",
+       "res": "Ligue Blue : Page se qualifie pour les demi-finales."
+      },
+      {
+       "a": "Jay White",
+       "b": "Bandido",
+       "w": "Jay White",
+       "res": "Ligue Blue : White termine premier."
+      },
+      {
+       "a": "Konosuke Takeshita",
+       "b": "Ricochet",
+       "w": "Konosuke Takeshita",
+       "res": "Ligue Blue : victoire de Takeshita."
+      },
+      {
+       "a": "Jon Moxley",
+       "b": "Nick Wayne",
+       "w": "Jon Moxley",
+       "res": "Ligue Gold : Moxley se qualifie pour les demi-finales."
+      },
+      {
+       "a": "Kevin Knight",
+       "b": "Mike Bailey",
+       "w": "nul",
+       "res": "Ligue Gold : match nul à la limite de temps."
+      }
+     ]
+    },
+    {
+     "n": "Demi-finales · Worlds End du 19 déc. (Minneapolis)",
+     "m": [
+      {
+       "a": "Orange Cassidy",
        "b": "Adam Page"
       },
       {
        "a": "Jay White",
-       "b": "Bandido"
-      },
-      {
-       "a": "Konosuke Takeshita",
-       "b": "Ricochet"
-      },
-      {
-       "a": "Jon Moxley",
-       "b": "Nick Wayne"
-      },
-      {
-       "a": "Kevin Knight",
-       "b": "Mike Bailey"
+       "b": "Jon Moxley"
       }
      ]
     }

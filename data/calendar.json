@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "promotions": {
   "WWE": {
    "c": [
@@ -134,6 +134,24 @@
      "d": "2027-03-06",
      "w": "Orlando (Floride)",
      "v": "Kia Center"
+    },
+    {
+     "t": "Elimination Chamber",
+     "d": "2027-02-27",
+     "w": "Newark (New Jersey)",
+     "v": "Prudential Center"
+    },
+    {
+     "t": "WrestleMania 43 — 1re soirée",
+     "d": "2027-04-10",
+     "w": "Riyad",
+     "v": ""
+    },
+    {
+     "t": "WrestleMania 43 — 2e soirée",
+     "d": "2027-04-11",
+     "w": "Riyad",
+     "v": ""
     }
    ],
    "s": {
@@ -318,9 +336,13 @@
       "Titres mondiaux par équipe de la AEW : The Young Bucks (Matt Jackson et Nick Jackson) contre Motor City Machine Guns (Alex Shelley et Chris Sabin)",
       "Titres mondiaux féminins par équipe de la AEW (Falls Count Anywhere) : Wrathlander (Kris Statlander et Harley Cameron) contre The Brawling Birds (Jamie Hayter et Alex Windsor)",
       "Titres mondiaux Trios de la AEW : The Dangerous New Level (Swerve Strickland, Kofi et Austin Creed) contre The Don Callis Family (Mark Davis, Jake Doyle et Brian Cage)",
-      "Demi-finale du Continental Classic : vainqueur du bloc Gold contre 2e du bloc Blue (à déterminer)",
-      "Demi-finale du Continental Classic : vainqueur du bloc Blue contre 2e du bloc Gold (à déterminer)",
-      "Finale du Continental Classic, titre Continental de la AEW : vainqueurs des demi-finales (à déterminer)"
+      "Demi-finale du Continental Classic : Orange Cassidy contre Adam Page",
+      "Demi-finale du Continental Classic : Jay White contre Jon Moxley",
+      "Finale du Continental Classic, titre Continental de la AEW : vainqueurs des demi-finales (à déterminer)",
+      "Titre TNT de la AEW : Darby Allin contre Kevin Knight contre Mike Bailey",
+      "Titre National de la AEW : Ilja Dragunov contre Hechicero (Buy In)",
+      "Titre TBS de la AEW : Queen Aminata contre Lena Kross (Buy In)",
+      "Thunder Rosa contre Megan Bayne (Buy In)"
      ]
     },
     {
