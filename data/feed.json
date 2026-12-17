@@ -1,13 +1,14 @@
 {
- "at": "2026-12-17T08:16:51.999Z",
+ "at": "2026-12-17T15:19:00.486Z",
  "items": [
   {
-   "t": "Résultats de WWE Worlds Collide Doosmday 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62166-wwe-worlds-collide-doosmday-2026",
+   "t": "Preview : WWE SmackDown du 18 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-17",
    "tags": [
-    "WWE"
+    "WWE",
+    "SmackDown"
    ]
   },
   {
@@ -31,15 +32,6 @@
    ]
   },
   {
-   "t": "Les demi-finales du tournoi AEW Contiental Classic 2026 se confirment",
-   "u": "https://www.catch-newz.com/aew/newz/62170-les-demi-finales-du-tournoi-aew-contiental-classic-2026-se-confirment",
-   "s": "Catch-Newz",
-   "d": "2026-12-17",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
    "t": "Preview : TNA Impact du 17 décembre 2026",
    "u": "https://www.catch-newz.com/international/newz/62156-preview-tna-impact-17-decembre-2026",
    "s": "Catch-Newz",
@@ -47,6 +39,33 @@
    "tags": [
     "TNA",
     "Impact"
+   ]
+  },
+  {
+   "t": "Carte de wXw We Love Wrestling - Live In Borken du 18 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62165-carte-de-wxw-we-love-wrestling-live-in-borken-du-18-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": []
+  },
+  {
+   "t": "Résultats de WWE Worlds Collide : Doomsday",
+   "u": "https://www.voxcatch.fr/2026/12/17/resultats-wwe-worlds-collide-doomsday/",
+   "s": "VOXcatch",
+   "d": "2026-12-17",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "AEW Dynamite & Collision du 16 décembre : Derniers matchs du Continental Classic, face-à-face entre MJF et Kyle Fletcher",
+   "u": "https://www.voxcatch.fr/2026/12/17/resultats-aew-dynamite-collision-16-decembre-2026/",
+   "s": "VOXcatch",
+   "d": "2026-12-17",
+   "tags": [
+    "AEW",
+    "Dynamite",
+    "Collision"
    ]
   },
   {
@@ -66,6 +85,24 @@
    "d": "2026-12-17",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Résultats de WWE Worlds Collide Doosmday 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62166-wwe-worlds-collide-doosmday-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Les demi-finales du tournoi AEW Contiental Classic 2026 se confirment",
+   "u": "https://www.catch-newz.com/aew/newz/62170-les-demi-finales-du-tournoi-aew-contiental-classic-2026-se-confirment",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": [
+    "AEW"
    ]
   },
   {
@@ -504,43 +541,6 @@
    "tags": [
     "WWE",
     "NXT"
-   ]
-  },
-  {
-   "t": "Résultats de CMLL Martes Populares du 15 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62162-resultats-de-cmll-martes-populares-du-15-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-15",
-   "tags": [
-    "CMLL"
-   ]
-  },
-  {
-   "t": "Résultats de CMLL Martes De Glamour du 15 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62161-resultats-de-cmll-martes-de-glamour-du-15-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-15",
-   "tags": [
-    "CMLL"
-   ]
-  },
-  {
-   "t": "WWE Raw du 14 décembre : John Cena Classic",
-   "u": "https://www.voxcatch.fr/2026/12/15/resultats-wwe-raw-14-decembre-2026-john-cena-classic/",
-   "s": "VOXcatch",
-   "d": "2026-12-15",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Oba Femi revient sur la mort de Bronson Reed et évoque son retour en WWE",
-   "u": "https://www.catch-arena.com/oba-femi-revient-sur-la-mort-de-bronson-reed-et-evoque-son-retour-en-wwe/",
-   "s": "Catch Arena",
-   "d": "2026-12-15",
-   "tags": [
-    "WWE"
    ]
   }
  ],
@@ -1404,16 +1404,18 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
-   "https://www.catch-newz.com/wwe/resultats/62166-wwe-worlds-collide-doosmday-2026",
    "https://www.catch-newz.com/aew/resultats/62167-aew-dynamite-16-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62144-wwe-nxt-15-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62172-spoilers-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62171-spoilers-wwe-nxt-22-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62170-les-demi-finales-du-tournoi-aew-contiental-classic-2026-se-confirment",
    "https://www.catch-newz.com/international/newz/62156-preview-tna-impact-17-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62165-carte-de-wxw-we-love-wrestling-live-in-borken-du-18-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62162-resultats-de-cmll-martes-populares-du-15-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62163-resultats-de-invasion-indy-du-12-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62161-resultats-de-cmll-martes-de-glamour-du-15-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/62166-wwe-worlds-collide-doosmday-2026",
+   "https://www.catch-newz.com/aew/newz/62170-les-demi-finales-du-tournoi-aew-contiental-classic-2026-se-confirment",
    "https://www.catch-newz.com/aew/newz/62168-laew-rend-hommage-a-jim-ross-a-dynamite",
    "https://www.catch-newz.com/wwe/newz/62154-sports-illustrated-awards-2026-la-wwe-sauve-lhonneur",
    "https://www.catch-newz.com/international/newz/62164-carte-de-invasion-indy-producciones-sanchez-posada-de-la-neza",
@@ -1701,17 +1703,15 @@
    "https://www.catch-newz.com/wwe/newz/61777-tripleh-revele-la-chose-la-plus-importante-quil-a-apprise-de-vince-mcmahon",
    "https://www.catch-newz.com/aew/newz/61827-will-ospreay-remercie-les-fans-pour-leur-soutien-apres-lannonce-de-sa-blessure",
    "https://www.catch-newz.com/wwe/newz/61826-qui-pourrait-etre-le-dernier-adversaire-de-rey-mysterio",
-   "https://www.catch-newz.com/wwe/newz/61821-wwe-nxt-presente-ses-recrues-de-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61822-raj-dhesi-chad-gable-est-dun-tout-autre-niveau",
-   "https://www.catch-newz.com/aew/newz/61820-un-hommage-a-bronson-reed-chez-laew-au-nom-de-la-competition"
+   "https://www.catch-newz.com/wwe/newz/61821-wwe-nxt-presente-ses-recrues-de-decembre-2026"
   ]
  },
  "diag": {
   "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
-  "VOXcatch": "8 articles (7 j)",
+  "VOXcatch": "10 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "6 nouvelles vidéos",
-  "YouTube AEW": "6 nouvelles vidéos",
+  "YouTube WWE": "0 nouvelles vidéos",
+  "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
