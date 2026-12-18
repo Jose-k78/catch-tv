@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T02:38:36.122Z",
+ "at": "2026-12-18T09:21:29.407Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61825-the-rock-na-pas-termine-son-aventure-wwe-apres-survivor-series": "2026-12-04",
@@ -495,26 +495,10 @@
   "a:https://www.catch-newz.com/international/newz/62184-carte-de-aaa-producciones-irc-du-17-decembre-2026": "2026-12-18",
   "a:https://www.catch-arena.com/jade-cargill-annonce-une-nouvelle-pause-et-reste-absente-de-smackdown/": "2026-12-18",
   "a:https://www.catch-arena.com/aew-depose-la-marque-halftime-havoc-pour-son-match-du-onion-holiday-bowl/": "2026-12-18",
-  "a:https://www.catch-arena.com/wwe-envisage-delargir-le-royal-rumble-2027-a-40-participants/": "2026-12-18"
+  "a:https://www.catch-arena.com/wwe-envisage-delargir-le-royal-rumble-2027-a-40-participants/": "2026-12-18",
+  "a:https://www.catch-arena.com/kendal-grey-souligne-limpact-de-shawn-michaels-sur-sa-progression-a-wwe-nxt/": "2026-12-18",
+  "a:https://www.catch-newz.com/international/resultats/62196-tna-impact-17-decembre-2026": "2026-12-18",
+  "a:https://www.catch-newz.com/wwe/resultats/62195-wwe-main-event-17-decembre-2026": "2026-12-18"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 3 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "3 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 3 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "3 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }

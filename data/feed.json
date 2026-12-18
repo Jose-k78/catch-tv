@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T02:38:35.910Z",
+ "at": "2026-12-18T09:21:29.293Z",
  "items": [
   {
    "t": "Preview : WWE SmackDown du 18 décembre 2026",
@@ -29,6 +29,17 @@
    "tags": [
     "WWE",
     "NXT"
+   ]
+  },
+  {
+   "t": "Kendal Grey souligne l’impact de Shawn Michaels sur sa progression à WWE NXT",
+   "u": "https://www.catch-arena.com/kendal-grey-souligne-limpact-de-shawn-michaels-sur-sa-progression-a-wwe-nxt/",
+   "s": "Catch Arena",
+   "d": "2026-12-18",
+   "tags": [
+    "WWE",
+    "NXT",
+    "Impact"
    ]
   },
   {
@@ -90,6 +101,26 @@
    "s": "Catch-Newz",
    "d": "2026-12-18",
    "tags": []
+  },
+  {
+   "t": "Résultats de TNA Impact du 17 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62196-tna-impact-17-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": [
+    "TNA",
+    "Impact"
+   ]
+  },
+  {
+   "t": "Résultats de WWE Main Event du 17 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62195-wwe-main-event-17-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": [
+    "WWE",
+    "Main Event"
+   ]
   },
   {
    "t": "Carte de AAA/Producciones IRC du 17 décembre 2026",
@@ -523,29 +554,6 @@
     "WWE",
     "NXT"
    ]
-  },
-  {
-   "t": "Résultats de EVE 158: A Night On The Naughty List",
-   "u": "https://www.catch-newz.com/international/resultats/62143-resultats-de-eve-158-a-night-on-the-naughty-list",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": []
-  },
-  {
-   "t": "Jonathan Gresham sera en main event du 16 Carat Gold 2027",
-   "u": "https://www.catch-newz.com/international/newz/62140-jonathan-gresham-sera-en-main-event-du-16-carat-gold-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "Main Event"
-   ]
-  },
-  {
-   "t": "DASH Chisako annonce la naissance de son premier enfant",
-   "u": "https://www.catch-newz.com/international/newz/62139-dash-chisako-annonce-la-naissance-de-son-premier-enfant",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": []
   }
  ],
  "yt": {
@@ -1370,6 +1378,8 @@
  "seen": {
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/aew/resultats/62167-aew-dynamite-16-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62196-tna-impact-17-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/62195-wwe-main-event-17-decembre-2026",
    "https://www.catch-newz.com/international/newz/62184-carte-de-aaa-producciones-irc-du-17-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62177-resultats-et-streaming-wwe-evolve-16-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62173-wwe-live-event-a-auckland-en-nouvelle-zelande-17-decembre-2026",
@@ -1666,13 +1676,11 @@
    "https://www.catch-newz.com/international/newz/61856-carte-de-defy-8x-unknown",
    "https://www.catch-newz.com/aew/resultats/61807-aew-dynamite-2-decembre-2026",
    "https://www.catch-newz.com/culture/cineserie/61847-alexa-bliss-aura-un-role-dans-le-film-fuggedaboudit",
-   "https://www.catch-newz.com/wwe/newz/61849-la-wwe-bientot-de-retour-a-montreal-en-2027",
-   "https://www.catch-newz.com/wwe/newz/61845-des-nouvelles-sur-labsence-de-reina-volcan-a-wwe-nxt",
-   "https://www.catch-newz.com/aew/newz/61846-tony-khan-espere-revoir-will-ospreay-pour-aew-revolution-2027"
+   "https://www.catch-newz.com/wwe/newz/61849-la-wwe-bientot-de-retour-a-montreal-en-2027"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
+  "Catch-Newz": "pas de flux RSS : 11 nouveaux articles lus sur la page d'accueil (11 liens)",
   "VOXcatch": "8 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
