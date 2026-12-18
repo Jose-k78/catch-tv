@@ -1,15 +1,6 @@
 {
- "at": "2026-12-17T23:29:11.118Z",
+ "at": "2026-12-18T02:38:35.910Z",
  "items": [
-  {
-   "t": "Eugene toujours à l'hôpital, mais avec du progrès",
-   "u": "https://www.catch-newz.com/wwe/newz/62175-eugene-toujours-a-lhopital-mais-avec-du-progres",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
   {
    "t": "Preview : WWE SmackDown du 18 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
@@ -38,6 +29,43 @@
    "tags": [
     "WWE",
     "NXT"
+   ]
+  },
+  {
+   "t": "Jade Cargill annonce une nouvelle pause et reste absente de SmackDown",
+   "u": "https://www.catch-arena.com/jade-cargill-annonce-une-nouvelle-pause-et-reste-absente-de-smackdown/",
+   "s": "Catch Arena",
+   "d": "2026-12-18",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "AEW dépose la marque « Halftime Havoc » pour son match du Onion Holiday Bowl",
+   "u": "https://www.catch-arena.com/aew-depose-la-marque-halftime-havoc-pour-son-match-du-onion-holiday-bowl/",
+   "s": "Catch Arena",
+   "d": "2026-12-18",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "WWE envisage d’élargir le Royal Rumble 2027 à 40 participants",
+   "u": "https://www.catch-arena.com/wwe-envisage-delargir-le-royal-rumble-2027-a-40-participants/",
+   "s": "Catch Arena",
+   "d": "2026-12-18",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Eugene toujours à l'hôpital, mais avec du progrès",
+   "u": "https://www.catch-newz.com/wwe/newz/62175-eugene-toujours-a-lhopital-mais-avec-du-progres",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": [
+    "WWE"
    ]
   },
   {
@@ -518,29 +546,6 @@
    "s": "Catch-Newz",
    "d": "2026-12-16",
    "tags": []
-  },
-  {
-   "t": "Yuki Kamifuku connaît son dernier adversaire en simple",
-   "u": "https://www.catch-newz.com/international/newz/62141-yuki-kamifuku-connait-son-dernier-adversaire-en-simple",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": []
-  },
-  {
-   "t": "Les premières images de Batista dans ''Star Wars : Starfighter''",
-   "u": "https://www.catch-newz.com/culture/cineserie/61757-les-premieres-images-de-batista-dans-star-wars-starfighter",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": []
-  },
-  {
-   "t": "Oba Femi promet de revenir bientôt à la WWE",
-   "u": "https://www.catch-newz.com/wwe/newz/62123-oba-femi-promet-de-revenir-bientot-a-la-wwe",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "WWE"
-   ]
   }
  ],
  "yt": {
@@ -1366,7 +1371,6 @@
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/aew/resultats/62167-aew-dynamite-16-decembre-2026",
    "https://www.catch-newz.com/international/newz/62184-carte-de-aaa-producciones-irc-du-17-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/62175-eugene-toujours-a-lhopital-mais-avec-du-progres",
    "https://www.catch-newz.com/wwe/resultats/62177-resultats-et-streaming-wwe-evolve-16-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62173-wwe-live-event-a-auckland-en-nouvelle-zelande-17-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
@@ -1374,6 +1378,7 @@
    "https://www.catch-newz.com/wwe/resultats/62171-spoilers-wwe-nxt-22-decembre-2026",
    "https://www.catch-newz.com/international/newz/62192-preview-mlw-fusion-du-17-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62193-resultats-de-mlw-fusion-du-3-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62175-eugene-toujours-a-lhopital-mais-avec-du-progres",
    "https://www.catch-newz.com/international/resultats/62191-resultats-du-jour-6-de-la-goddesses-of-stardom-tag-league-2026",
    "https://www.catch-newz.com/international/newz/62190-carte-de-beyond-wrestling-open-series-259",
    "https://www.catch-newz.com/international/newz/62189-carte-de-new-texas-pro-wrestling-super-texas-contenders-series-xiv",
@@ -1667,7 +1672,7 @@
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 13 nouveaux articles lus sur la page d'accueil (13 liens)",
+  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
   "VOXcatch": "8 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
