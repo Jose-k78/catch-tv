@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T09:21:29.293Z",
+ "at": "2026-12-18T15:55:00.795Z",
  "items": [
   {
    "t": "Preview : WWE SmackDown du 18 décembre 2026",
@@ -12,24 +12,59 @@
    ]
   },
   {
-   "t": "Spoilers de WWE NXT du 29 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62172-spoilers-wwe-nxt-29-decembre-2026",
+   "t": "L'AEW et TrillerTV s'entendent sur un jugement de 5,2 millions de dollars",
+   "u": "https://www.catch-newz.com/aew/newz/62201-laew-et-trillertv-sentendent-sur-un-jugement-de-5-2-millions-de-dollars",
    "s": "Catch-Newz",
    "d": "2026-12-18",
    "tags": [
-    "WWE",
-    "NXT"
+    "AEW"
    ]
   },
   {
-   "t": "Spoilers de WWE NXT du 22 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62171-spoilers-wwe-nxt-22-decembre-2026",
+   "t": "Carte de CMLL Viernes Espectacular du 18 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62200-carte-de-cmll-viernes-espectacular-du-18-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": [
+    "CMLL",
+    "Viernes Espectacular"
+   ]
+  },
+  {
+   "t": "Preview : WWE RAW du 21 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62179-preview-wwe-raw-21-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-18",
    "tags": [
     "WWE",
-    "NXT"
+    "Raw"
    ]
+  },
+  {
+   "t": "Will Ospreay toujours incertain pour Wrestle Kingdom 21",
+   "u": "https://www.catch-newz.com/aew/newz/62198-will-ospreay-toujours-incertain-pour-wrestle-kingdom-21",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": [
+    "AEW",
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Résultats du jour 7 de la Goddesses Of Stardom Tag League 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62197-resultats-du-jour-7-de-la-goddesses-of-stardom-tag-league-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": [
+    "Stardom"
+   ]
+  },
+  {
+   "t": "Carte de wXw 26th Anniversary",
+   "u": "https://www.catch-newz.com/international/newz/62194-carte-de-wxw-26th-anniversary",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": []
   },
   {
    "t": "Kendal Grey souligne l’impact de Shawn Michaels sur sa progression à WWE NXT",
@@ -68,6 +103,26 @@
    "d": "2026-12-18",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Spoilers de WWE NXT du 29 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62172-spoilers-wwe-nxt-29-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": [
+    "WWE",
+    "NXT"
+   ]
+  },
+  {
+   "t": "Spoilers de WWE NXT du 22 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62171-spoilers-wwe-nxt-22-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-18",
+   "tags": [
+    "WWE",
+    "NXT"
    ]
   },
   {
@@ -132,20 +187,13 @@
    ]
   },
   {
-   "t": "Résultats du WWE Live Event à Auckland en Nouvelle-Zélande du 17 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62173-wwe-live-event-a-auckland-en-nouvelle-zelande-17-decembre-2026",
+   "t": "Résultats de CMLL Jueves Arena Coliseo du 17 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62199-resultats-de-cmll-jueves-arena-coliseo-du-17-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-17",
    "tags": [
-    "WWE"
+    "CMLL"
    ]
-  },
-  {
-   "t": "Preview : MLW Fusion du 17 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62192-preview-mlw-fusion-du-17-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-17",
-   "tags": []
   },
   {
    "t": "Résultats de WWE Worlds Collide : Doomsday",
@@ -206,6 +254,22 @@
    "tags": [
     "WWE"
    ]
+  },
+  {
+   "t": "Résultats du WWE Live Event à Auckland en Nouvelle-Zélande du 17 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62173-wwe-live-event-a-auckland-en-nouvelle-zelande-17-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Preview : MLW Fusion du 17 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62192-preview-mlw-fusion-du-17-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-17",
+   "tags": []
   },
   {
    "t": "La WWE annule le retour de Logan Paul prévu pour décembre",
@@ -489,70 +553,6 @@
    "d": "2026-12-16",
    "tags": [
     "AEW"
-   ]
-  },
-  {
-   "t": "Rey Mysterio prend le micro et fait un discours touchant à Brisbane, dans un live event en Australie",
-   "u": "https://www.catch-newz.com/wwe/newz/62151-rey-mysterio-prend-le-micro-et-fait-un-discours-touchant-a-brisbane-dans-un-live-event-en-australie",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Will Ospreay confiant pour revenir dès début 2027",
-   "u": "https://www.catch-newz.com/aew/newz/62117-will-ospreay-confiant-pour-revenir-des-debut-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Regardez WWE Worlds Collide Doomsday 2026 gratuitement",
-   "u": "https://www.catch-newz.com/wwe/newz/62129-regardez-wwe-worlds-collide-doomsday-2026-gratuitement",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Les titres par équipe de la EVE seront défendus à la STARDOM",
-   "u": "https://www.catch-newz.com/international/newz/62142-les-titres-par-equipe-de-la-eve-seront-defendus-a-la-stardom",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "Stardom"
-   ]
-  },
-  {
-   "t": "Iyo Sky blessée suite à une attaque au Performance Center",
-   "u": "https://www.catch-newz.com/wwe/newz/62146-iyo-sky-blessee-suite-a-une-attaque-au-performance-center",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Spoilers de WWE Worlds Collide Doomsday 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62148-spoilers-wwe-worlds-collide-doomsday-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Trois matchs de championnats s'annoncent pour NXT le 22 décembre",
-   "u": "https://www.catch-newz.com/wwe/newz/62147-trois-matchs-de-championnats-sannoncent-pour-nxt-le-22-decembre",
-   "s": "Catch-Newz",
-   "d": "2026-12-16",
-   "tags": [
-    "WWE",
-    "NXT"
    ]
   }
  ],
@@ -1366,6 +1366,12 @@
     "id": "4eLVzvDwXSM",
     "t": "Hangman Page contre Brody King"
    }
+  ],
+  "TNA|Impact|2026-12-17": [
+   {
+    "id": "UAIyaP9Nv1k",
+    "t": "Leon Slater contre Rich Swann for the TNA World Title"
+   }
   ]
  },
  "rss": {
@@ -1377,13 +1383,20 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62167-aew-dynamite-16-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62201-laew-et-trillertv-sentendent-sur-un-jugement-de-5-2-millions-de-dollars",
+   "https://www.catch-newz.com/international/newz/62200-carte-de-cmll-viernes-espectacular-du-18-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62179-preview-wwe-raw-21-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62198-will-ospreay-toujours-incertain-pour-wrestle-kingdom-21",
    "https://www.catch-newz.com/international/resultats/62196-tna-impact-17-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62195-wwe-main-event-17-decembre-2026",
    "https://www.catch-newz.com/international/newz/62184-carte-de-aaa-producciones-irc-du-17-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62177-resultats-et-streaming-wwe-evolve-16-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62199-resultats-de-cmll-jueves-arena-coliseo-du-17-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62197-resultats-du-jour-7-de-la-goddesses-of-stardom-tag-league-2026",
+   "https://www.catch-newz.com/international/newz/62194-carte-de-wxw-26th-anniversary",
    "https://www.catch-newz.com/wwe/resultats/62173-wwe-live-event-a-auckland-en-nouvelle-zelande-17-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62172-spoilers-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62171-spoilers-wwe-nxt-22-decembre-2026",
    "https://www.catch-newz.com/international/newz/62192-preview-mlw-fusion-du-17-decembre-2026",
@@ -1669,25 +1682,18 @@
    "https://www.catch-newz.com/wwe/newz/61860-wwe-smackdown-chelsea-green-rive-les-epaules-de-tiffany-stratton-et-pourra-se-venger-a-wrestlepalooza",
    "https://www.catch-newz.com/international/newz/61854-carte-de-uprising-women-athletes-10",
    "https://www.catch-newz.com/wwe/newz/61840-preview-aaa-lucha-libre-5-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/61839-tna-impact-3-decembre-2026",
-   "https://www.catch-newz.com/international/newz/61855-carte-de-action-wrestling-bangers-only-7",
-   "https://www.catch-newz.com/international/resultats/61858-resultats-de-beyond-wrestling-open-ri-77",
-   "https://www.catch-newz.com/international/resultats/61857-resultats-de-ccw-vice-city-slam-6",
-   "https://www.catch-newz.com/international/newz/61856-carte-de-defy-8x-unknown",
-   "https://www.catch-newz.com/aew/resultats/61807-aew-dynamite-2-decembre-2026",
-   "https://www.catch-newz.com/culture/cineserie/61847-alexa-bliss-aura-un-role-dans-le-film-fuggedaboudit",
-   "https://www.catch-newz.com/wwe/newz/61849-la-wwe-bientot-de-retour-a-montreal-en-2027"
+   "https://www.catch-newz.com/international/resultats/61839-tna-impact-3-decembre-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 11 nouveaux articles lus sur la page d'accueil (11 liens)",
+  "Catch-Newz": "pas de flux RSS : 13 nouveaux articles lus sur la page d'accueil (13 liens)",
   "VOXcatch": "8 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
-  "YouTube TNA": "0 nouvelles vidéos",
+  "YouTube TNA": "1 nouvelles vidéos",
   "YouTube NJPW": "0 nouvelles vidéos",
   "YouTube Stardom": "0 nouvelles vidéos",
   "YouTube Marigold": "chaîne introuvable"
