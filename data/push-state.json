@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T19:15:42.579Z",
+ "at": "2026-12-19T22:28:48.137Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61860-wwe-smackdown-chelsea-green-rive-les-epaules-de-tiffany-stratton-et-pourra-se-venger-a-wrestlepalooza": "2026-12-05",
@@ -482,7 +482,38 @@
   "a:https://www.catch-arena.com/austin-aries-remporte-lopera-cup-2026-et-prepare-sa-retraite-en-2033/": "2026-12-19",
   "a:https://www.catch-arena.com/jbl-estime-que-billy-gunn-meriterait-le-titre-mondial-aew-des-maintenant/": "2026-12-19",
   "a:https://www.catch-arena.com/kendal-grey-vise-a-battre-le-record-de-longevite-avec-le-titre-nxt-feminin/": "2026-12-19",
-  "a:https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026": "2026-12-19"
+  "a:https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026": "2026-12-19",
+  "a:https://www.catch-newz.com/wwe/newz/62229-regardez-la-nuit-1-de-aaa-guerra-de-titanes-2026-gratuitement": "2026-12-19",
+  "pick:AEW:2026-12-19": "2026-12-19",
+  "pick:AAA:2026-12-19": "2026-12-19",
+  "fr:2026-12-19": "2026-12-19"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 Nouvelle info · Catch-Newz",
+    "body": "Ouvre TCC TV pour la lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "1 nouvelle info"
+   },
+   {
+    "cat": "info",
+    "title": "🎯 Pronostics de Worlds End",
+    "body": "Derniers instants : fermeture à 01 h 00 (heure de Paris)",
+    "url": "#/pronostic/AEW/2026-12-19",
+    "tag": "pick",
+    "short": "🎯 Pronostics de Worlds End"
+   },
+   {
+    "cat": "info",
+    "title": "🎯 Pronostics de Guerra de Titanes",
+    "body": "Derniers instants : fermeture à 01 h 00 (heure de Paris)",
+    "url": "#/pronostic/AAA/2026-12-19",
+    "tag": "pick",
+    "short": "🎯 Pronostics de Guerra de Titanes"
+   }
+  ]
+ }
 }

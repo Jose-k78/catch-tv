@@ -1,16 +1,6 @@
 {
- "at": "2026-12-19T19:15:42.532Z",
+ "at": "2026-12-19T22:28:48.086Z",
  "items": [
-  {
-   "t": "Chelsea Green réellement blessée suite à SmackDown du 18 décembre",
-   "u": "https://www.catch-newz.com/wwe/newz/62226-chelsea-green-reellement-blessee-suite-a-smackdown-du-18-decembre",
-   "s": "Catch-Newz",
-   "d": "2026-12-19",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
   {
    "t": "Preview : AAA Guerra De Titanes du 19 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62209-preview-aaa-guerra-de-titanes-19-decembre-2026",
@@ -22,31 +12,13 @@
    ]
   },
   {
-   "t": "L'AEW entre sur le marché des Blu-Rays et DVDs",
-   "u": "https://www.catch-newz.com/aew/newz/62228-laew-entre-sur-le-marche-des-blu-rays-et-dvds",
-   "s": "Catch-Newz",
-   "d": "2026-12-19",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Leon Slater en route pour la WWE ?",
-   "u": "https://www.catch-newz.com/international/newz/62227-leon-slater-en-route-pour-la-wwe",
-   "s": "Catch-Newz",
-   "d": "2026-12-19",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "WWE SmackDown de retour à trois heures le 1er janvier 2027",
-   "u": "https://www.catch-newz.com/wwe/newz/62205-wwe-smackdown-de-retour-a-trois-heures-le-1er-janvier-2027",
+   "t": "Regardez la Nuit 1 de AAA Guerra de Titanes 2026 gratuitement",
+   "u": "https://www.catch-newz.com/wwe/newz/62229-regardez-la-nuit-1-de-aaa-guerra-de-titanes-2026-gratuitement",
    "s": "Catch-Newz",
    "d": "2026-12-19",
    "tags": [
     "WWE",
-    "SmackDown"
+    "AAA"
    ]
   },
   {
@@ -110,6 +82,44 @@
    "d": "2026-12-19",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Chelsea Green réellement blessée suite à SmackDown du 18 décembre",
+   "u": "https://www.catch-newz.com/wwe/newz/62226-chelsea-green-reellement-blessee-suite-a-smackdown-du-18-decembre",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "L'AEW entre sur le marché des Blu-Rays et DVDs",
+   "u": "https://www.catch-newz.com/aew/newz/62228-laew-entre-sur-le-marche-des-blu-rays-et-dvds",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Leon Slater en route pour la WWE ?",
+   "u": "https://www.catch-newz.com/international/newz/62227-leon-slater-en-route-pour-la-wwe",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "WWE SmackDown de retour à trois heures le 1er janvier 2027",
+   "u": "https://www.catch-newz.com/wwe/newz/62205-wwe-smackdown-de-retour-a-trois-heures-le-1er-janvier-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "WWE",
+    "SmackDown"
    ]
   },
   {
@@ -543,15 +553,6 @@
    "tags": [
     "WWE",
     "Main Event"
-   ]
-  },
-  {
-   "t": "Carte de AAA/Producciones IRC du 17 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62184-carte-de-aaa-producciones-irc-du-17-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-17",
-   "tags": [
-    "AAA"
    ]
   }
  ],
@@ -1334,6 +1335,10 @@
    {
     "id": "UAIyaP9Nv1k",
     "t": "Leon Slater contre Rich Swann for the TNA World Title"
+   },
+   {
+    "id": "K9n2uwjiWYg",
+    "t": "Jeff Hardy contre Leon Slater Goes Down January 7"
    }
   ],
   "WWE|Main Event|2026-12-17": [
@@ -1395,15 +1400,16 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
-   "https://www.catch-newz.com/wwe/newz/62226-chelsea-green-reellement-blessee-suite-a-smackdown-du-18-decembre",
    "https://www.catch-newz.com/wwe/resultats/62210-wwe-smackdown-18-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/62209-preview-aaa-guerra-de-titanes-19-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62228-laew-entre-sur-le-marche-des-blu-rays-et-dvds",
-   "https://www.catch-newz.com/international/newz/62227-leon-slater-en-route-pour-la-wwe",
+   "https://www.catch-newz.com/wwe/newz/62229-regardez-la-nuit-1-de-aaa-guerra-de-titanes-2026-gratuitement",
    "https://www.catch-newz.com/wwe/resultats/62206-wwe-holiday-tour-a-trenton-new-jersey-17-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/62205-wwe-smackdown-de-retour-a-trois-heures-le-1er-janvier-2027",
    "https://www.catch-newz.com/international/newz/62224-carte-de-cmll-sabado-de-coliseo-du-19-decembre-2025",
    "https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62226-chelsea-green-reellement-blessee-suite-a-smackdown-du-18-decembre",
+   "https://www.catch-newz.com/aew/newz/62228-laew-entre-sur-le-marche-des-blu-rays-et-dvds",
+   "https://www.catch-newz.com/international/newz/62227-leon-slater-en-route-pour-la-wwe",
+   "https://www.catch-newz.com/wwe/newz/62205-wwe-smackdown-de-retour-a-trois-heures-le-1er-janvier-2027",
    "https://www.catch-newz.com/wwe/newz/62220-smackdown-damian-priest-nouveau-champion-de-justesse",
    "https://www.catch-newz.com/wwe/newz/62176-aj-styles-honore-par-sports-illustrated-avec-le-legacy-award-2026",
    "https://www.catch-newz.com/wwe/newz/62221-un-nouveau-champion-couronne-lors-des-enregistrements-de-la-tna",
@@ -1693,19 +1699,18 @@
    "https://www.catch-newz.com/wwe/newz/61890-carte-aaa-guerra-de-titanes-2026",
    "https://www.catch-newz.com/wwe/newz/61887-sol-ruca-bayley-cest-lune-des-meilleures-personnes-que-jai-jamais-rencontrees-dans-le-monde-du-catch",
    "https://www.catch-newz.com/wwe/newz/61886-comment-candice-lerae-a-vecu-le-retour-de-johnny-gargano-sur-les-rings-contre-cm-punk-en-septembre-dernier",
-   "https://www.catch-newz.com/wwe/resultats/61881-wwe-holiday-tour-a-rockford-3-decembre-2026",
-   "https://www.catch-newz.com/international/newz/61868-carte-de-cmll-sabado-de-coliseo-du-5-decembre-2026"
+   "https://www.catch-newz.com/wwe/resultats/61881-wwe-holiday-tour-a-rockford-3-decembre-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
+  "Catch-Newz": "pas de flux RSS : 6 nouveaux articles lus sur la page d'accueil (6 liens)",
   "VOXcatch": "9 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
-  "YouTube TNA": "0 nouvelles vidéos",
+  "YouTube TNA": "1 nouvelles vidéos",
   "YouTube NJPW": "0 nouvelles vidéos",
   "YouTube Stardom": "0 nouvelles vidéos",
   "YouTube Marigold": "chaîne introuvable"
