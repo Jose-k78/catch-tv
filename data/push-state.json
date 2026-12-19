@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:45:36.189Z",
+ "at": "2026-12-19T10:36:41.128Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61860-wwe-smackdown-chelsea-green-rive-les-epaules-de-tiffany-stratton-et-pourra-se-venger-a-wrestlepalooza": "2026-12-05",
@@ -456,18 +456,18 @@
   "a:https://www.catch-newz.com/wwe/newz/62209-preview-aaa-guerra-de-titanes-19-decembre-2026": "2026-12-19",
   "a:https://www.catch-newz.com/international/newz/62218-carte-du-jour-1-de-njpw-road-to-tokyo-dome-2026": "2026-12-19",
   "a:https://www.catch-newz.com/international/resultats/62216-resultats-du-jour-8-de-la-goddesses-of-stardom-tag-league-2026": "2026-12-19",
-  "a:https://www.voxcatch.fr/2026/12/19/resultats-wwe-smackdown-18-decembre-2026/": "2026-12-19"
+  "a:https://www.voxcatch.fr/2026/12/19/resultats-wwe-smackdown-18-decembre-2026/": "2026-12-19",
+  "a:https://www.catch-arena.com/matt-riddle-signe-un-ko-spectaculaire-lors-de-son-retour-en-mma-face-a-un-ex-wwe/": "2026-12-19",
+  "ple:AEW:2026-12-19": "2026-12-19",
+  "ple:AAA:2026-12-19": "2026-12-19",
+  "ple:Stardom:2026-12-19": "2026-12-19",
+  "ple:Marigold:2026-12-19": "2026-12-19",
+  "c:NJPW:2027-01-04:2bxjc8": "2026-12-19",
+  "c:NJPW:2027-01-04:nzttlt": "2026-12-19",
+  "c:NJPW:2027-01-04:3jjo5i": "2026-12-19",
+  "c:NJPW:2027-01-04:9dqn3w": "2026-12-19",
+  "c:NJPW:2027-01-04:1itk506": "2026-12-19",
+  "c:NJPW:2027-01-04:yjwte5": "2026-12-19"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 5 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "5 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
