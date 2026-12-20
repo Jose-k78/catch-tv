@@ -1,19 +1,19 @@
 {
- "at": "2026-12-20T17:54:38.489Z",
+ "at": "2026-12-20T21:22:13.592Z",
  "items": [
   {
-   "t": "Dominik Mysterio fait ses adieux à la AAA ?",
-   "u": "https://www.catch-newz.com/wwe/newz/62238-dominik-mysterio-fait-ses-adieux-a-la-aaa",
+   "t": "Preview : WWE NXT du 22 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62145-preview-wwe-nxt-22-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-20",
    "tags": [
     "WWE",
-    "AAA"
+    "NXT"
    ]
   },
   {
-   "t": "Swerve Strickland blessé suite à AEW Worlds End",
-   "u": "https://www.catch-newz.com/aew/newz/62237-swerve-strickland-blesse-suite-a-aew-worlds-end",
+   "t": "Le rêve de Kyle Fletcher pour AEW Revolution 2027",
+   "u": "https://www.catch-newz.com/aew/newz/62240-le-reve-de-kyle-fletcher-pour-aew-revolution-2027",
    "s": "Catch-Newz",
    "d": "2026-12-20",
    "tags": [
@@ -21,12 +21,12 @@
    ]
   },
   {
-   "t": "La WWE va bientôt faire le point sur l'avenir de Iyo Sky",
-   "u": "https://www.catch-newz.com/wwe/newz/62236-la-wwe-va-bientot-adresser-le-futur-de-iyo-sky",
+   "t": "Le Dream Match opposant New Level aux Young Bucks approche",
+   "u": "https://www.catch-newz.com/aew/newz/62239-le-dream-match-opposant-new-level-aux-young-bucks-approche",
    "s": "Catch-Newz",
    "d": "2026-12-20",
    "tags": [
-    "WWE"
+    "AEW"
    ]
   },
   {
@@ -38,6 +38,29 @@
     "WWE",
     "SmackDown"
    ]
+  },
+  {
+   "t": "Carte de OVW Christmas Chaos 2026",
+   "u": "https://www.catch-newz.com/international/newz/62250-carte-de-ovw-christmas-chaos-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": []
+  },
+  {
+   "t": "Résultats du jour 2 de NJPW Road To Tokyo Dome 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62246-resultats-du-jour-2-de-njpw-road-to-tokyo-dome-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Résultats de NOAH Thanksgiving 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62245-resultats-de-noah-thanksgiving-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": []
   },
   {
    "t": "Résultats de AEW Worlds End 2026",
@@ -124,6 +147,34 @@
    ]
   },
   {
+   "t": "Dominik Mysterio fait ses adieux à la AAA ?",
+   "u": "https://www.catch-newz.com/wwe/newz/62238-dominik-mysterio-fait-ses-adieux-a-la-aaa",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "WWE",
+    "AAA"
+   ]
+  },
+  {
+   "t": "Swerve Strickland blessé suite à AEW Worlds End",
+   "u": "https://www.catch-newz.com/aew/newz/62237-swerve-strickland-blesse-suite-a-aew-worlds-end",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "La WWE va bientôt faire le point sur l'avenir de Iyo Sky",
+   "u": "https://www.catch-newz.com/wwe/newz/62236-la-wwe-va-bientot-adresser-le-futur-de-iyo-sky",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
    "t": "AEW Worlds End : MJF est le nouveau champion mondial",
    "u": "https://www.catch-newz.com/aew/newz/62233-aew-worlds-end-mjf-est-le-nouveau-champion-mondial",
    "s": "Catch-Newz",
@@ -178,6 +229,22 @@
     "WWE",
     "AAA"
    ]
+  },
+  {
+   "t": "Résultats de CMLL Sabado De Coliseo du 19 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "CMLL"
+   ]
+  },
+  {
+   "t": "Résultats de NOAH Lethal Odyssey Tour du 19 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62244-resultats-de-noah-lethal-odyssey-tour-du-19-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": []
   },
   {
    "t": "PFL Lyon : à quelle heure et sur quelle chaîne regarder le combat entre Taylor Lapilus et Mitch McKee ?",
@@ -482,81 +549,6 @@
    "d": "2026-12-18",
    "tags": [
     "AEW"
-   ]
-  },
-  {
-   "t": "WWE envisage d’élargir le Royal Rumble 2027 à 40 participants",
-   "u": "https://www.catch-arena.com/wwe-envisage-delargir-le-royal-rumble-2027-a-40-participants/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Preview : WWE SmackDown du 18 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62169-preview-wwe-smackdown-18-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "Carte de CMLL Viernes Espectacular du 18 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62200-carte-de-cmll-viernes-espectacular-du-18-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "CMLL",
-    "Viernes Espectacular"
-   ]
-  },
-  {
-   "t": "The Rock réagit au combat entre Squeezie et Amine à Finalslam",
-   "u": "https://www.catch-newz.com/wwe/newz/62208-the-rock-reagit-au-combat-entre-squeezie-et-amine-a-finalslam",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Jade Cargill reste absente suite aux WWE Survivor Series 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62207-jade-cargill-reste-absente-suite-aux-wwe-survivor-series-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Cody Rhodes ne peut plus faire son cadeau habituel aux fans",
-   "u": "https://www.catch-newz.com/wwe/newz/62204-cody-rhodes-ne-peut-plus-faire-son-cadeau-habituel-aux-fans",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "La WWE n'est pas ravie par la sortie du prochain documentaire sur Vince McMahon",
-   "u": "https://www.catch-newz.com/wwe/newz/62203-la-wwe-nest-pas-ravie-par-la-sortie-du-prochain-documentaire-sur-vince-mcmahon",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "TNA Impact sera diffusé sur StarTimes en Afrique",
-   "u": "https://www.catch-newz.com/international/newz/62202-tna-impact-sera-diffuse-sur-startimes-en-afrique",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "TNA",
-    "Impact"
    ]
   }
  ],
@@ -1439,10 +1431,18 @@
  "seen": {
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62145-preview-wwe-nxt-22-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62240-le-reve-de-kyle-fletcher-pour-aew-revolution-2027",
+   "https://www.catch-newz.com/aew/newz/62239-le-dream-match-opposant-new-level-aux-young-bucks-approche",
+   "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62250-carte-de-ovw-christmas-chaos-2026",
+   "https://www.catch-newz.com/international/resultats/62246-resultats-du-jour-2-de-njpw-road-to-tokyo-dome-2026",
+   "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62244-resultats-de-noah-lethal-odyssey-tour-du-19-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62245-resultats-de-noah-thanksgiving-2026",
    "https://www.catch-newz.com/wwe/newz/62238-dominik-mysterio-fait-ses-adieux-a-la-aaa",
    "https://www.catch-newz.com/aew/newz/62237-swerve-strickland-blesse-suite-a-aew-worlds-end",
    "https://www.catch-newz.com/wwe/newz/62236-la-wwe-va-bientot-adresser-le-futur-de-iyo-sky",
-   "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
    "https://www.catch-newz.com/international/newz/62224-carte-de-cmll-sabado-de-coliseo-du-19-decembre-2025",
    "https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62233-aew-worlds-end-mjf-est-le-nouveau-champion-mondial",
@@ -1729,19 +1729,11 @@
    "https://www.catch-newz.com/international/newz/61913-produce-defy-joey-janela-et-autres-sajoutent-au-weekend-de-aew-revolution",
    "https://www.catch-newz.com/wwe/resultats/61884-resultats-et-streaming-aaa-lucha-libre-5-decembre-2026",
    "https://www.catch-newz.com/international/resultats/61912-resultats-de-la-finale-de-la-ajpw-real-world-tag-league-2026",
-   "https://www.catch-newz.com/international/resultats/61905-resultats-de-mpw-better-watch-out",
-   "https://www.catch-newz.com/international/resultats/61911-resultats-de-muchas-luchas-el-regreso",
-   "https://www.catch-newz.com/wwe/newz/61861-trois-matchs-officialises-pour-wrestlepalooza-en-australie-le-12-decembre-2026",
-   "https://www.catch-newz.com/wwe/resultats/61848-wwe-smackdown-4-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61896-spoiler-sur-ladversaire-de-kiana-james-pour-ses-debuts-a-la-aaa",
-   "https://www.catch-newz.com/wwe/newz/61895-the-rock-remercie-les-fans-pour-ce-moment-eternel-aux-survivor-series",
-   "https://www.catch-newz.com/international/newz/61910-les-saito-brothers-sadjugent-la-real-world-tag-league-2026",
-   "https://www.catch-newz.com/international/newz/61909-carte-de-mi-sagrada-lucha-libre-du-6-decembre-2026",
-   "https://www.catch-newz.com/international/newz/61908-carte-de-xmw-du-6-decembre-2026"
+   "https://www.catch-newz.com/international/resultats/61905-resultats-de-mpw-better-watch-out"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 7 nouveaux articles lus sur la page d'accueil (7 liens)",
+  "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
   "VOXcatch": "8 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
