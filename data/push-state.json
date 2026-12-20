@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T01:20:45.766Z",
+ "at": "2026-12-20T06:58:20.310Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61882-pour-matt-riddle-la-wwe-est-responsable-a-100-du-deces-de-bronson-reed": "2026-12-06",
@@ -460,7 +460,14 @@
   "a:https://www.voxcatch.fr/2026/12/20/resultats-aew-worlds-end-2026/": "2026-12-20",
   "a:https://www.catch-arena.com/bron-breakker-ne-quitte-pas-la-wwe-malgre-son-absence-prolongee/": "2026-12-20",
   "a:https://www.catch-arena.com/damian-priest-remporte-le-titre-des-etats-unis-sur-wwe-smackdown/": "2026-12-20",
-  "a:https://www.catch-arena.com/mjf-conserve-son-titre-en-ladder-match-face-a-kyle-fletcher-a-aew-worlds-end/": "2026-12-20"
+  "a:https://www.catch-arena.com/mjf-conserve-son-titre-en-ladder-match-face-a-kyle-fletcher-a-aew-worlds-end/": "2026-12-20",
+  "a:https://www.catch-newz.com/aew/newz/62233-aew-worlds-end-mjf-est-le-nouveau-champion-mondial": "2026-12-20",
+  "a:https://www.catch-newz.com/aew/newz/62232-jon-moxley-remporte-le-aew-continental-classic-2026": "2026-12-20",
+  "a:https://www.catch-newz.com/aew/resultats/62231-aew-worlds-end-2026": "2026-12-20",
+  "a:https://www.catch-newz.com/wwe/newz/62235-rusev-fait-ses-debuts-a-la-aaa-a-guerra-de-titanes": "2026-12-20",
+  "a:https://www.catch-newz.com/international/newz/62234-les-hardy-boyz-signent-a-la-tna-pour-toute-lannee-2027": "2026-12-20",
+  "a:https://www.catch-arena.com/eric-bischoff-revient-sur-la-collaboration-avec-bill-watts-et-ses-methodes-old-school/": "2026-12-20",
+  "a:https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026": "2026-12-20"
  },
  "pend": {
   "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
@@ -495,6 +502,14 @@
     "url": "#/",
     "tag": "art",
     "short": "4 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "📰 7 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "7 nouvelles infos"
    }
   ]
  }
