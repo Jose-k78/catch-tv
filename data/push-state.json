@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T06:58:20.310Z",
+ "at": "2026-12-20T13:09:37.464Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61882-pour-matt-riddle-la-wwe-est-responsable-a-100-du-deces-de-bronson-reed": "2026-12-06",
@@ -467,50 +467,11 @@
   "a:https://www.catch-newz.com/wwe/newz/62235-rusev-fait-ses-debuts-a-la-aaa-a-guerra-de-titanes": "2026-12-20",
   "a:https://www.catch-newz.com/international/newz/62234-les-hardy-boyz-signent-a-la-tna-pour-toute-lannee-2027": "2026-12-20",
   "a:https://www.catch-arena.com/eric-bischoff-revient-sur-la-collaboration-avec-bill-watts-et-ses-methodes-old-school/": "2026-12-20",
-  "a:https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026": "2026-12-20"
+  "a:https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026": "2026-12-20",
+  "a:https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026": "2026-12-20",
+  "a:https://www.catch-arena.com/cody-rhodes-affronte-baron-corbin-en-cage-au-wwe-holiday-live-tour-du-26-decembre/": "2026-12-20",
+  "ple:NJPW:2026-12-20": "2026-12-20",
+  "ple:Stardom:2026-12-20": "2026-12-20"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 Nouvelle info · Catch-Newz",
-    "body": "Ouvre TCC TV pour la lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "1 nouvelle info"
-   },
-   {
-    "cat": "info",
-    "title": "🎯 Pronostics de Worlds End",
-    "body": "Derniers instants : fermeture à 01 h 00 (heure de Paris)",
-    "url": "#/pronostic/AEW/2026-12-19",
-    "tag": "pick",
-    "short": "🎯 Pronostics de Worlds End"
-   },
-   {
-    "cat": "info",
-    "title": "🎯 Pronostics de Guerra de Titanes",
-    "body": "Derniers instants : fermeture à 01 h 00 (heure de Paris)",
-    "url": "#/pronostic/AAA/2026-12-19",
-    "tag": "pick",
-    "short": "🎯 Pronostics de Guerra de Titanes"
-   },
-   {
-    "cat": "info",
-    "title": "📰 4 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "4 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 7 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "7 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
