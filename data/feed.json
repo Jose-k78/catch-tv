@@ -1,14 +1,72 @@
 {
- "at": "2026-12-20T21:22:13.592Z",
+ "at": "2026-12-21T00:39:21.199Z",
  "items": [
   {
    "t": "Preview : WWE NXT du 22 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62145-preview-wwe-nxt-22-decembre-2026",
    "s": "Catch-Newz",
-   "d": "2026-12-20",
+   "d": "2026-12-21",
    "tags": [
     "WWE",
     "NXT"
+   ]
+  },
+  {
+   "t": "Preview : WWE SmackDown du 25 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-21",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "Callum Newman mis à l'amende par la NJPW",
+   "u": "https://www.catch-newz.com/international/newz/62259-callum-newman-mis-a-lamende-par-la-njpw",
+   "s": "Catch-Newz",
+   "d": "2026-12-21",
+   "tags": [
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Résultats du jour 1 de DG King Of Gate 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62257-resultats-du-jour-1-de-dg-king-of-gate-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-21",
+   "tags": []
+  },
+  {
+   "t": "Carte du jour 3 de NJPW Road To Tokyo Dome 2026",
+   "u": "https://www.catch-newz.com/international/newz/62256-carte-du-jour-3-de-njpw-road-to-tokyo-dome-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-21",
+   "tags": [
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Yuto-Ice, OSKAR et Jeff Cobb conservent les titres NEVER Openweight 6 Man Tag Team",
+   "u": "https://www.catch-newz.com/international/newz/62255-yuto-ice-oskar-et-jeff-cobb-conservent-les-titres-never-openweight-6-man-tag-team",
+   "s": "Catch-Newz",
+   "d": "2026-12-21",
+   "tags": []
+  },
+  {
+   "t": "Carte de IWRG Funcion Espectacular du 20 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62252-carte-de-iwrg-funcion-espectacular-du-20-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": []
+  },
+  {
+   "t": "Résultats de AEW Worlds End 2026",
+   "u": "https://www.voxcatch.fr/2026/12/20/resultats-aew-worlds-end-2026/",
+   "s": "VOXcatch",
+   "d": "2026-12-20",
+   "tags": [
+    "AEW"
    ]
   },
   {
@@ -27,16 +85,6 @@
    "d": "2026-12-20",
    "tags": [
     "AEW"
-   ]
-  },
-  {
-   "t": "Preview : WWE SmackDown du 25 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": [
-    "WWE",
-    "SmackDown"
    ]
   },
   {
@@ -61,15 +109,6 @@
    "s": "Catch-Newz",
    "d": "2026-12-20",
    "tags": []
-  },
-  {
-   "t": "Résultats de AEW Worlds End 2026",
-   "u": "https://www.voxcatch.fr/2026/12/20/resultats-aew-worlds-end-2026/",
-   "s": "VOXcatch",
-   "d": "2026-12-20",
-   "tags": [
-    "AEW"
-   ]
   },
   {
    "t": "Charlotte Flair se souvient de sa première vraie mémoire liée au catch avec Ric Flair",
@@ -231,22 +270,6 @@
    ]
   },
   {
-   "t": "Résultats de CMLL Sabado De Coliseo du 19 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-19",
-   "tags": [
-    "CMLL"
-   ]
-  },
-  {
-   "t": "Résultats de NOAH Lethal Odyssey Tour du 19 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62244-resultats-de-noah-lethal-odyssey-tour-du-19-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-19",
-   "tags": []
-  },
-  {
    "t": "PFL Lyon : à quelle heure et sur quelle chaîne regarder le combat entre Taylor Lapilus et Mitch McKee ?",
    "u": "https://www.voxcatch.fr/2026/12/19/pfl-lyon-a-quelle-heure-et-sur-quelle-chaine-regarder-le-combat-entre-taylor-lapilus-et-mitch-mckee/",
    "s": "VOXcatch",
@@ -262,6 +285,22 @@
     "WWE",
     "SmackDown"
    ]
+  },
+  {
+   "t": "Résultats de CMLL Sabado De Coliseo du 19 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "CMLL"
+   ]
+  },
+  {
+   "t": "Résultats de NOAH Lethal Odyssey Tour du 19 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62244-resultats-de-noah-lethal-odyssey-tour-du-19-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": []
   },
   {
    "t": "Austin Aries remporte l’Opera Cup 2026 et prépare sa retraite en 2033",
@@ -500,102 +539,9 @@
     "WWE",
     "SmackDown"
    ]
-  },
-  {
-   "t": "Oba Femi devrait faire son retour à Raw le 11 janvier selon un rapport",
-   "u": "https://www.catch-arena.com/oba-femi-devrait-faire-son-retour-a-raw-le-11-janvier-selon-un-rapport/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Tony Khan réagit à WrestleMania 43 programmé le même jour qu’AEW Revolution",
-   "u": "https://www.catch-arena.com/tony-khan-reagit-a-wrestlemania-43-programme-le-meme-jour-quaew-revolution/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE",
-    "AEW"
-   ]
-  },
-  {
-   "t": "Kendal Grey souligne l’impact de Shawn Michaels sur sa progression à WWE NXT",
-   "u": "https://www.catch-arena.com/kendal-grey-souligne-limpact-de-shawn-michaels-sur-sa-progression-a-wwe-nxt/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE",
-    "NXT",
-    "Impact"
-   ]
-  },
-  {
-   "t": "Jade Cargill annonce une nouvelle pause et reste absente de SmackDown",
-   "u": "https://www.catch-arena.com/jade-cargill-annonce-une-nouvelle-pause-et-reste-absente-de-smackdown/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "AEW dépose la marque « Halftime Havoc » pour son match du Onion Holiday Bowl",
-   "u": "https://www.catch-arena.com/aew-depose-la-marque-halftime-havoc-pour-son-match-du-onion-holiday-bowl/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "AEW"
-   ]
   }
  ],
  "yt": {
-  "WWE|SmackDown|2026-11-20": [
-   {
-    "id": "8XmYXsQNUtc",
-    "t": "Haku helps War Raiders defeat Bakusai: SmackDown highlights, Nov. 20, 2026",
-    "sp": true
-   },
-   {
-    "id": "Dvuqd_4-m6A",
-    "t": "Jade Cargill earns WarGames Advantage: SmackDown highlights, Nov. 20, 2026"
-   },
-   {
-    "id": "_K5AsrzSEr4",
-    "t": "Tiffany Stratton steals Chelsea Green's Crown Jewel ring again: SmackDown highlights, Nov. 20, 2026"
-   },
-   {
-    "id": "1LD93n9rDRk",
-    "t": "Gunther interrupts Kevin Owens: SmackDown highlights, Nov. 20, 2026"
-   },
-   {
-    "id": "oXSP23KRSh0",
-    "t": "Kevin Owens contre Gunther"
-   },
-   {
-    "id": "St7m-ZPTC6U",
-    "t": "Danhausen attempts to join Team USA: SmackDown highlights, Nov. 20, 2026"
-   },
-   {
-    "id": "u4j9QT5UYNQ",
-    "t": "Rey Fenix takes down Kit Wilson: SmackDown highlights, Nov. 20, 2026"
-   },
-   {
-    "id": "JV4XhX_h9mg",
-    "t": "Damian Priest injures Trick Williams’ knee: SmackDown highlights, Nov. 20, 2026"
-   },
-   {
-    "id": "JOyxbl2OubM",
-    "t": "Full SmackDown highlights: Nov. 20, 2026"
-   },
-   {
-    "id": "vpRHGn2KNk0",
-    "t": "“Hacksaw” Jim Duggan refuses to join Team USA: SmackDown highlights, Nov. 20, 2026"
-   }
-  ],
   "AAA|Lucha Libre AAA|2026-11-21": [
    {
     "id": "9RsTFfj5jIw",
@@ -1432,9 +1378,14 @@
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/62145-preview-wwe-nxt-22-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62259-callum-newman-mis-a-lamende-par-la-njpw",
+   "https://www.catch-newz.com/international/resultats/62257-resultats-du-jour-1-de-dg-king-of-gate-2026",
+   "https://www.catch-newz.com/international/newz/62256-carte-du-jour-3-de-njpw-road-to-tokyo-dome-2026",
+   "https://www.catch-newz.com/international/newz/62255-yuto-ice-oskar-et-jeff-cobb-conservent-les-titres-never-openweight-6-man-tag-team",
+   "https://www.catch-newz.com/international/newz/62252-carte-de-iwrg-funcion-espectacular-du-20-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62240-le-reve-de-kyle-fletcher-pour-aew-revolution-2027",
    "https://www.catch-newz.com/aew/newz/62239-le-dream-match-opposant-new-level-aux-young-bucks-approche",
-   "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
    "https://www.catch-newz.com/international/newz/62250-carte-de-ovw-christmas-chaos-2026",
    "https://www.catch-newz.com/international/resultats/62246-resultats-du-jour-2-de-njpw-road-to-tokyo-dome-2026",
    "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026",
@@ -1724,18 +1675,13 @@
    "https://www.catch-newz.com/wwe/newz/61918-les-fans-californiens-etaient-heureux-de-voir-rusev-de-retour-sur-les-rings-lors-dun-live-event-nxt-ce-week-end",
    "https://www.catch-newz.com/international/newz/61915-carte-du-jour-13-de-la-njpw-world-tag-league-2026",
    "https://www.catch-newz.com/international/resultats/61924-resultats-de-la-finale-du-noah-junior-grand-prix-2-legacy-rise-2026",
-   "https://www.catch-newz.com/international/resultats/61919-resultats-de-iwrg-funcion-espectacular-du-6-decembre-2026",
-   "https://www.catch-newz.com/culture/cineserie/61929-les-premieres-images-de-batista-dans-le-film-road-house-2",
-   "https://www.catch-newz.com/international/newz/61913-produce-defy-joey-janela-et-autres-sajoutent-au-weekend-de-aew-revolution",
-   "https://www.catch-newz.com/wwe/resultats/61884-resultats-et-streaming-aaa-lucha-libre-5-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/61912-resultats-de-la-finale-de-la-ajpw-real-world-tag-league-2026",
-   "https://www.catch-newz.com/international/resultats/61905-resultats-de-mpw-better-watch-out"
+   "https://www.catch-newz.com/international/resultats/61919-resultats-de-iwrg-funcion-espectacular-du-6-decembre-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
+  "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
   "VOXcatch": "8 articles (7 j)",
-  "Catch Arena": "10 articles (7 j)",
+  "Catch Arena": "0 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
