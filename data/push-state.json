@@ -1,18 +1,7 @@
 {
- "at": "2026-12-21T16:47:26.833Z",
+ "at": "2026-12-21T23:30:21.437Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/61788-preview-wwe-nxt-8-decembre-2026": "2026-12-07",
-  "a:https://www.catch-newz.com/wwe/newz/61896-spoiler-sur-ladversaire-de-kiana-james-pour-ses-debuts-a-la-aaa": "2026-12-07",
-  "a:https://www.catch-newz.com/wwe/newz/61895-the-rock-remercie-les-fans-pour-ce-moment-eternel-aux-survivor-series": "2026-12-07",
-  "a:https://www.catch-newz.com/international/newz/61902-carte-de-cmll-domingo-familiar-du-6-decembre-2026": "2026-12-07",
-  "a:https://www.catch-newz.com/international/newz/61913-produce-defy-joey-janela-et-autres-sajoutent-au-weekend-de-aew-revolution": "2026-12-07",
-  "a:https://www.catch-arena.com/mjf-devoile-ses-cinq-plats-preferes-des-fetes-juives/": "2026-12-07",
-  "t:aew-women:2026-12-05:d3773cd": "2026-12-07",
-  "poll:p-20261207-dream-kobashi-gunther": "2026-12-07",
-  "poll:p-20261207-ciampa": "2026-12-07",
-  "poll:p-20261207-ecw-rivalite": "2026-12-07",
-  "story:raven-sandman-1996": "2026-12-07",
   "a:https://www.catch-newz.com/wwe/newz/61927-wwe-raw-sarrete-a-montreal-le-15-mars-2027": "2026-12-08",
   "a:https://www.catch-newz.com/aew/newz/61889-preview-aew-dynamite-special-winter-is-coming-9-decembre-2026": "2026-12-08",
   "a:https://www.catch-newz.com/wwe/newz/61898-asuka-toujours-loin-de-la-retraite": "2026-12-08",
@@ -460,7 +449,25 @@
   "a:https://www.catch-newz.com/international/resultats/62262-resultats-du-jour-3-de-njpw-road-to-tokyo-dome-2026": "2026-12-21",
   "a:https://www.catch-newz.com/international/newz/62264-le-dernier-match-de-lannee-de-la-njpw-sest-termine-sans-vainqueur": "2026-12-21",
   "a:https://www.catch-arena.com/thea-hail-revele-son-combat-contre-lalopecia-en-se-rasant-la-tete-a-nxt/": "2026-12-21",
-  "ple:NJPW:2026-12-21": "2026-12-21"
+  "ple:NJPW:2026-12-21": "2026-12-21",
+  "a:https://www.catch-newz.com/aew/newz/62261-mjf-attaque-oiwa-et-met-son-titre-aew-en-jeu-au-tokyo-dome": "2026-12-22",
+  "a:https://www.catch-newz.com/aew/newz/62280-nick-wayne-wardlow-et-konosuke-takeshita-saffronteront-a-aew-dynamite-holiday-bash": "2026-12-22",
+  "a:https://www.catch-newz.com/aew/newz/62267-enzo-amore-clarifie-pourquoi-il-na-jamais-voulu-rejoindre-laew-ou-la-tna": "2026-12-22",
+  "a:https://www.catch-newz.com/aew/newz/62276-bryan-danielson-tease-un-match-pour-aew-revolution-2027": "2026-12-22",
+  "a:https://www.catch-newz.com/aew/newz/62128-la-vente-de-billets-est-lancee-pour-aew-revolution-2027": "2026-12-22",
+  "a:https://www.catch-newz.com/culture/gaming/62271-wwe-fight-or-ride-debarque-sur-roblox": "2026-12-22",
+  "a:https://www.catch-arena.com/aew-a-modifie-ses-plans-pour-le-titre-mondial-apres-la-blessure-de-will-ospreay/": "2026-12-22"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 7 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "7 nouvelles infos"
+   }
+  ]
+ }
 }
