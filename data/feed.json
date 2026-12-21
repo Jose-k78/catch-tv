@@ -1,6 +1,35 @@
 {
- "at": "2026-12-21T00:39:21.199Z",
+ "at": "2026-12-21T07:05:08.056Z",
  "items": [
+  {
+   "t": "WWE avait prévu Mickie James comme manager de CM Punk avant de changer ses plans",
+   "u": "https://www.catch-arena.com/wwe-avait-prevu-mickie-james-comme-manager-de-cm-punk-avant-de-changer-ses-plans/",
+   "s": "Catch Arena",
+   "d": "2026-12-21",
+   "tags": [
+    "WWE",
+    "Raw"
+   ]
+  },
+  {
+   "t": "MJF conclut 2026 en champion et prépare AEW pour un grand 2027",
+   "u": "https://www.catch-arena.com/mjf-conclut-2026-en-champion-et-prepare-aew-pour-un-grand-2027/",
+   "s": "Catch Arena",
+   "d": "2026-12-21",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Big Cass revient sur son expérience et son apprentissage avec Chris Jericho en AEW",
+   "u": "https://www.catch-arena.com/big-cass-revient-sur-son-experience-et-son-apprentissage-avec-chris-jericho-en-aew/",
+   "s": "Catch Arena",
+   "d": "2026-12-21",
+   "tags": [
+    "WWE",
+    "AEW"
+   ]
+  },
   {
    "t": "Preview : WWE NXT du 22 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62145-preview-wwe-nxt-22-decembre-2026",
@@ -54,13 +83,6 @@
    "tags": []
   },
   {
-   "t": "Carte de IWRG Funcion Espectacular du 20 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62252-carte-de-iwrg-funcion-espectacular-du-20-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": []
-  },
-  {
    "t": "Résultats de AEW Worlds End 2026",
    "u": "https://www.voxcatch.fr/2026/12/20/resultats-aew-worlds-end-2026/",
    "s": "VOXcatch",
@@ -68,47 +90,6 @@
    "tags": [
     "AEW"
    ]
-  },
-  {
-   "t": "Le rêve de Kyle Fletcher pour AEW Revolution 2027",
-   "u": "https://www.catch-newz.com/aew/newz/62240-le-reve-de-kyle-fletcher-pour-aew-revolution-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Le Dream Match opposant New Level aux Young Bucks approche",
-   "u": "https://www.catch-newz.com/aew/newz/62239-le-dream-match-opposant-new-level-aux-young-bucks-approche",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Carte de OVW Christmas Chaos 2026",
-   "u": "https://www.catch-newz.com/international/newz/62250-carte-de-ovw-christmas-chaos-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": []
-  },
-  {
-   "t": "Résultats du jour 2 de NJPW Road To Tokyo Dome 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62246-resultats-du-jour-2-de-njpw-road-to-tokyo-dome-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": [
-    "NJPW"
-   ]
-  },
-  {
-   "t": "Résultats de NOAH Thanksgiving 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62245-resultats-de-noah-thanksgiving-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-20",
-   "tags": []
   },
   {
    "t": "Charlotte Flair se souvient de sa première vraie mémoire liée au catch avec Ric Flair",
@@ -175,6 +156,54 @@
     "WWE",
     "SmackDown"
    ]
+  },
+  {
+   "t": "Carte de IWRG Funcion Espectacular du 20 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62252-carte-de-iwrg-funcion-espectacular-du-20-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": []
+  },
+  {
+   "t": "Le rêve de Kyle Fletcher pour AEW Revolution 2027",
+   "u": "https://www.catch-newz.com/aew/newz/62240-le-reve-de-kyle-fletcher-pour-aew-revolution-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Le Dream Match opposant New Level aux Young Bucks approche",
+   "u": "https://www.catch-newz.com/aew/newz/62239-le-dream-match-opposant-new-level-aux-young-bucks-approche",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Carte de OVW Christmas Chaos 2026",
+   "u": "https://www.catch-newz.com/international/newz/62250-carte-de-ovw-christmas-chaos-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": []
+  },
+  {
+   "t": "Résultats du jour 2 de NJPW Road To Tokyo Dome 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62246-resultats-du-jour-2-de-njpw-road-to-tokyo-dome-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": [
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Résultats de NOAH Thanksgiving 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62245-resultats-de-noah-thanksgiving-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-20",
+   "tags": []
   },
   {
    "t": "MJF conserve son titre en ladder match face à Kyle Fletcher à AEW Worlds End",
@@ -260,16 +289,6 @@
    ]
   },
   {
-   "t": "Résultats et streaming de AAA Guerra de Titanes du 19 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-19",
-   "tags": [
-    "WWE",
-    "AAA"
-   ]
-  },
-  {
    "t": "PFL Lyon : à quelle heure et sur quelle chaîne regarder le combat entre Taylor Lapilus et Mitch McKee ?",
    "u": "https://www.voxcatch.fr/2026/12/19/pfl-lyon-a-quelle-heure-et-sur-quelle-chaine-regarder-le-combat-entre-taylor-lapilus-et-mitch-mckee/",
    "s": "VOXcatch",
@@ -284,6 +303,16 @@
    "tags": [
     "WWE",
     "SmackDown"
+   ]
+  },
+  {
+   "t": "Résultats et streaming de AAA Guerra de Titanes du 19 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62230-resultats-et-streaming-aaa-guerra-de-titanes-19-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-19",
+   "tags": [
+    "WWE",
+    "AAA"
    ]
   },
   {
@@ -510,35 +539,6 @@
    "s": "Catch-Newz",
    "d": "2026-12-19",
    "tags": []
-  },
-  {
-   "t": "Résultats de CMLL Viernes Espectacular du 18 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "CMLL",
-    "Viernes Espectacular"
-   ]
-  },
-  {
-   "t": "WWE modifie le dernier match de Rey Mysterio au Madison Square Garden",
-   "u": "https://www.catch-arena.com/wwe-modifie-le-dernier-match-de-rey-mysterio-au-madison-square-garden/",
-   "s": "Catch Arena",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Résultats de WWE SmackDown du 18 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62210-wwe-smackdown-18-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-18",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
   }
  ],
  "yt": {
@@ -1679,9 +1679,9 @@
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
+  "Catch-Newz": "pas de flux RSS : 0 nouveaux articles lus sur la page d'accueil (0 liens)",
   "VOXcatch": "8 articles (7 j)",
-  "Catch Arena": "0 articles (7 j)",
+  "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
