@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T23:30:21.437Z",
+ "at": "2026-12-22T04:05:28.206Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61927-wwe-raw-sarrete-a-montreal-le-15-mars-2027": "2026-12-08",
@@ -456,7 +456,12 @@
   "a:https://www.catch-newz.com/aew/newz/62276-bryan-danielson-tease-un-match-pour-aew-revolution-2027": "2026-12-22",
   "a:https://www.catch-newz.com/aew/newz/62128-la-vente-de-billets-est-lancee-pour-aew-revolution-2027": "2026-12-22",
   "a:https://www.catch-newz.com/culture/gaming/62271-wwe-fight-or-ride-debarque-sur-roblox": "2026-12-22",
-  "a:https://www.catch-arena.com/aew-a-modifie-ses-plans-pour-le-titre-mondial-apres-la-blessure-de-will-ospreay/": "2026-12-22"
+  "a:https://www.catch-arena.com/aew-a-modifie-ses-plans-pour-le-titre-mondial-apres-la-blessure-de-will-ospreay/": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/newz/62292-la-wwe-confirme-la-blessure-de-iyo-sky": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/newz/62293-joe-hendry-de-retour-a-wwe-raw-le-21-decembre": "2026-12-22",
+  "a:https://www.catch-arena.com/iyo-sky-blessee-ceinture-intercontinentale-feminine-vacante-a-wwe-raw/": "2026-12-22",
+  "a:https://www.catch-arena.com/rey-mysterio-depose-la-marque-the-last-619-avant-sa-retraite-wwe/": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/resultats/62274-wwe-raw-21-decembre-2026": "2026-12-22"
  },
  "pend": {
   "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
@@ -467,6 +472,14 @@
     "url": "#/",
     "tag": "art",
     "short": "7 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "📰 5 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "5 nouvelles infos"
    }
   ]
  }
