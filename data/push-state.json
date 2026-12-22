@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T04:05:28.206Z",
+ "at": "2026-12-22T11:21:12.503Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61927-wwe-raw-sarrete-a-montreal-le-15-mars-2027": "2026-12-08",
@@ -461,26 +461,16 @@
   "a:https://www.catch-newz.com/wwe/newz/62293-joe-hendry-de-retour-a-wwe-raw-le-21-decembre": "2026-12-22",
   "a:https://www.catch-arena.com/iyo-sky-blessee-ceinture-intercontinentale-feminine-vacante-a-wwe-raw/": "2026-12-22",
   "a:https://www.catch-arena.com/rey-mysterio-depose-la-marque-the-last-619-avant-sa-retraite-wwe/": "2026-12-22",
-  "a:https://www.catch-newz.com/wwe/resultats/62274-wwe-raw-21-decembre-2026": "2026-12-22"
+  "a:https://www.catch-newz.com/wwe/resultats/62274-wwe-raw-21-decembre-2026": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/resultats/62288-spoilers-wwe-smackdown-25-decembre-2026": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/newz/62299-solo-sikoa-bientot-a-hollywood": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/newz/62295-quels-etaient-les-plans-de-la-wwe-pour-iyo-sky-avant-sa-blessure": "2026-12-22",
+  "a:https://www.catch-newz.com/wwe/newz/62296-spoiler-smackdown-un-ancien-catcheur-wwe-de-retour-pour-noel": "2026-12-22",
+  "a:https://www.catch-newz.com/international/resultats/62298-resultats-du-jour-10-de-la-goddesses-of-stardom-tag-league-2026": "2026-12-22",
+  "a:https://www.voxcatch.fr/2026/12/22/resultats-wwe-raw-21-decembre-2026/": "2026-12-22",
+  "a:https://www.catch-arena.com/joe-hendry-fait-son-retour-a-wwe-raw-et-affrontera-ethan-page-fin-decembre/": "2026-12-22",
+  "a:https://www.catch-arena.com/tyrus-explique-comment-sa-carriere-a-fox-news-a-complique-son-retour-en-wwe/": "2026-12-22",
+  "a:https://www.catch-newz.com/international/resultats/62300-resultats-de-cmll-lunes-clasico-du-21-decembre-2026": "2026-12-22"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 7 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "7 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 5 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "5 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
