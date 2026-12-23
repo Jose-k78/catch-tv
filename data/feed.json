@@ -1,6 +1,15 @@
 {
- "at": "2026-12-23T17:48:17.878Z",
+ "at": "2026-12-23T22:45:42.061Z",
  "items": [
+  {
+   "t": "L'AEW est fortement intéressée envers Bayley",
+   "u": "https://www.catch-newz.com/aew/newz/62335-laew-est-fortement-interessee-envers-bayley",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": [
+    "AEW"
+   ]
+  },
   {
    "t": "Preview : AEW Dynamite du 23 décembre 2026",
    "u": "https://www.catch-newz.com/aew/newz/62241-preview-aew-dynamite-23-decembre-2026",
@@ -9,32 +18,6 @@
    "tags": [
     "AEW",
     "Dynamite"
-   ]
-  },
-  {
-   "t": "Spoilers de WWE SmackDown du 25 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62288-spoilers-wwe-smackdown-25-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "Aalyah Mysterio s'est fiancée",
-   "u": "https://www.catch-newz.com/culture/gossip/62331-aalyah-mysterio-sest-fiancee",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": []
-  },
-  {
-   "t": "Nouvel horaire de diffusion en 2027 pour l'AEW sur Warner TV",
-   "u": "https://www.catch-newz.com/aew/newz/62330-nouvel-horaire-de-diffusion-en-2027-pour-laew-sur-warner-tv",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "AEW"
    ]
   },
   {
@@ -48,31 +31,31 @@
    ]
   },
   {
-   "t": "Esfinge conserve le CMLL Mexican National Heavyweight Championship face à Niebla Roja",
-   "u": "https://www.catch-newz.com/international/newz/62328-esfinge-conserve-le-cmll-mexican-national-heavyweight-championship-face-a-niebla-roja",
+   "t": "Crowbar opéré de la hanche avec succès",
+   "u": "https://www.catch-newz.com/international/newz/62345-crowbar-opere-de-la-hanche-avec-succes",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": []
+  },
+  {
+   "t": "Carte de Stardom YEAREND X’mas NIGHT 2026",
+   "u": "https://www.catch-newz.com/international/newz/62338-carte-de-stardom-yearend-xmas-night-2026",
    "s": "Catch-Newz",
    "d": "2026-12-23",
    "tags": [
-    "CMLL"
+    "Stardom"
    ]
   },
   {
-   "t": "La GLEAT se met en pause pour 2027",
-   "u": "https://www.catch-newz.com/international/newz/62329-la-gleat-se-met-en-pause-pour-2027",
+   "t": "Les Saito Brothers défendront le World Tag Team Championship face à Go Shiozaki et Suwama",
+   "u": "https://www.catch-newz.com/international/newz/62336-les-saito-brothers-defendront-le-world-tag-team-championship-face-a-go-shiozaki-et-suwama",
    "s": "Catch-Newz",
    "d": "2026-12-23",
    "tags": []
   },
   {
-   "t": "Résultats de IHP Wrestle Storm",
-   "u": "https://www.catch-newz.com/international/resultats/62315-resultats-de-ihp-wrestle-storm",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": []
-  },
-  {
-   "t": "Carte de Beyond Wrestling DC's No Presents For Christmas Eve 2026",
-   "u": "https://www.catch-newz.com/international/newz/62319-carte-de-beyond-wrestling-dcs-no-presents-for-christmas-eve-2026",
+   "t": "Carte de AJPW Zennichi New Year’s Eve 2026",
+   "u": "https://www.catch-newz.com/international/newz/62337-carte-de-ajpw-zennichi-new-years-eve-2026",
    "s": "Catch-Newz",
    "d": "2026-12-23",
    "tags": []
@@ -142,6 +125,62 @@
     "WWE",
     "NJPW"
    ]
+  },
+  {
+   "t": "Spoilers de WWE SmackDown du 25 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62288-spoilers-wwe-smackdown-25-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "Aalyah Mysterio s'est fiancée",
+   "u": "https://www.catch-newz.com/culture/gossip/62331-aalyah-mysterio-sest-fiancee",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": []
+  },
+  {
+   "t": "Nouvel horaire de diffusion en 2027 pour l'AEW sur Warner TV",
+   "u": "https://www.catch-newz.com/aew/newz/62330-nouvel-horaire-de-diffusion-en-2027-pour-laew-sur-warner-tv",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Esfinge conserve le CMLL Mexican National Heavyweight Championship face à Niebla Roja",
+   "u": "https://www.catch-newz.com/international/newz/62328-esfinge-conserve-le-cmll-mexican-national-heavyweight-championship-face-a-niebla-roja",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": [
+    "CMLL"
+   ]
+  },
+  {
+   "t": "La GLEAT se met en pause pour 2027",
+   "u": "https://www.catch-newz.com/international/newz/62329-la-gleat-se-met-en-pause-pour-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": []
+  },
+  {
+   "t": "Résultats de IHP Wrestle Storm",
+   "u": "https://www.catch-newz.com/international/resultats/62315-resultats-de-ihp-wrestle-storm",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": []
+  },
+  {
+   "t": "Carte de Beyond Wrestling DC's No Presents For Christmas Eve 2026",
+   "u": "https://www.catch-newz.com/international/newz/62319-carte-de-beyond-wrestling-dcs-no-presents-for-christmas-eve-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": []
   },
   {
    "t": "Un projet de téléréalité pour Chelsea Green et Matt Cardona",
@@ -282,6 +321,15 @@
    "tags": [
     "WWE",
     "NXT"
+   ]
+  },
+  {
+   "t": "Résultats de CMLL Martes De Glamour du 22 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62347-resultats-de-cmll-martes-de-glamour-du-22-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-22",
+   "tags": [
+    "CMLL"
    ]
   },
   {
@@ -479,57 +527,6 @@
    "d": "2026-12-22",
    "tags": [
     "CMLL"
-   ]
-  },
-  {
-   "t": "Résultats de Sendai Girls Pro Wrestling 20th Anniversary Tour In Osaka",
-   "u": "https://www.catch-newz.com/international/resultats/62287-resultats-de-sendai-girls-pro-wrestling-20th-anniversary-tour-in-osaka",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": []
-  },
-  {
-   "t": "Solo Sikoa bientôt à Hollywood ?",
-   "u": "https://www.catch-newz.com/wwe/newz/62299-solo-sikoa-bientot-a-hollywood",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Quels étaient les plans de la WWE pour Iyo Sky avant sa blessure ?",
-   "u": "https://www.catch-newz.com/wwe/newz/62295-quels-etaient-les-plans-de-la-wwe-pour-iyo-sky-avant-sa-blessure",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Spoiler SmackDown : Un ancien catcheur WWE de retour pour Noël",
-   "u": "https://www.catch-newz.com/wwe/newz/62296-spoiler-smackdown-un-ancien-catcheur-wwe-de-retour-pour-noel",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "Seleziya Sparx remporte le titre féminin de la Demand Lucha",
-   "u": "https://www.catch-newz.com/international/newz/62285-seleziya-sparx-remporte-le-titre-feminin-de-la-demand-lucha",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": []
-  },
-  {
-   "t": "Résultats du jour 10 de la Goddesses Of Stardom Tag League 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62298-resultats-du-jour-10-de-la-goddesses-of-stardom-tag-league-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "Stardom"
    ]
   }
  ],
@@ -1384,12 +1381,18 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/aew/newz/62335-laew-est-fortement-interessee-envers-bayley",
    "https://www.catch-newz.com/aew/newz/62241-preview-aew-dynamite-23-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62312-wwe-nxt-22-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62309-smackdown-de-retour-a-toronto-le-12-mars-2027",
+   "https://www.catch-newz.com/international/newz/62345-crowbar-opere-de-la-hanche-avec-succes",
+   "https://www.catch-newz.com/international/resultats/62347-resultats-de-cmll-martes-de-glamour-du-22-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62338-carte-de-stardom-yearend-xmas-night-2026",
+   "https://www.catch-newz.com/international/newz/62336-les-saito-brothers-defendront-le-world-tag-team-championship-face-a-go-shiozaki-et-suwama",
+   "https://www.catch-newz.com/international/newz/62337-carte-de-ajpw-zennichi-new-years-eve-2026",
    "https://www.catch-newz.com/wwe/resultats/62288-spoilers-wwe-smackdown-25-decembre-2026",
    "https://www.catch-newz.com/culture/gossip/62331-aalyah-mysterio-sest-fiancee",
    "https://www.catch-newz.com/aew/newz/62330-nouvel-horaire-de-diffusion-en-2027-pour-laew-sur-warner-tv",
-   "https://www.catch-newz.com/wwe/newz/62309-smackdown-de-retour-a-toronto-le-12-mars-2027",
    "https://www.catch-newz.com/international/newz/62328-esfinge-conserve-le-cmll-mexican-national-heavyweight-championship-face-a-niebla-roja",
    "https://www.catch-newz.com/international/newz/62329-la-gleat-se-met-en-pause-pour-2027",
    "https://www.catch-newz.com/international/resultats/62315-resultats-de-ihp-wrestle-storm",
@@ -1677,17 +1680,11 @@
    "https://www.catch-newz.com/wwe/newz/61992-orlando-vise-wrestlemania-46-en-2030",
    "https://www.catch-newz.com/wwe/newz/61995-la-wwe-cherche-une-facon-de-repondre-a-aew-revolution",
    "https://www.catch-newz.com/wwe/newz/61994-le-groupe-tko-pourrait-acheter-la-formule-1",
-   "https://www.catch-newz.com/wwe/newz/61991-la-wwe-a-toujours-un-plan-pour-kelani-jordan-au-roster-principal",
-   "https://www.catch-newz.com/international/newz/61990-les-hardy-boyz-ont-re-signe-a-court-terme-avec-la-tna-en-2027",
-   "https://www.catch-newz.com/culture/gaming/61988-rhea-ripley-confirme-quelle-nest-pas-dans-gta-6",
-   "https://www.catch-newz.com/aew/resultats/61987-spoilers-de-aew-collision-12-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/61986-cruz-montana-na-pas-subi-de-tombe-depuis-quil-a-signe-a-la-wwe-en-juillet-2026",
-   "https://www.catch-newz.com/wwe/newz/61985-le-bilan-tres-mitige-de-lannee-2026-de-candice-lerae-a-la-wwe",
-   "https://www.catch-newz.com/international/newz/62007-carte-du-jour-15-de-la-njpw-world-tag-league-2026"
+   "https://www.catch-newz.com/wwe/newz/61991-la-wwe-a-toujours-un-plan-pour-kelani-jordan-au-roster-principal"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
+  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
   "VOXcatch": "9 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
