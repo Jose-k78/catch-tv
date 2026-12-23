@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T03:33:14.555Z",
+ "at": "2026-12-23T10:45:25.928Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61959-dorian-van-dux-de-retour-de-blessure-a-wwe-nxt": "2026-12-09",
@@ -454,26 +454,13 @@
   "a:https://www.catch-newz.com/international/newz/62305-will-ospreay-sexcuse-pour-son-absence-a-wrestle-kingdom-21": "2026-12-23",
   "a:https://www.catch-newz.com/wwe/newz/62321-la-wwe-annonce-le-retour-delio-lefleur-a-nxt": "2026-12-23",
   "a:https://www.catch-arena.com/will-ospreay-progresse-mais-reste-incertain-pour-wrestle-kingdom-21/": "2026-12-23",
-  "a:https://www.catch-newz.com/wwe/resultats/62312-wwe-nxt-22-decembre-2026": "2026-12-23"
+  "a:https://www.catch-newz.com/wwe/resultats/62312-wwe-nxt-22-decembre-2026": "2026-12-23",
+  "a:https://www.catch-newz.com/wwe/newz/62324-un-projet-de-telerealite-pour-chelsea-green-et-matt-cardona": "2026-12-23",
+  "a:https://www.catch-newz.com/wwe/newz/62323-la-reaction-a-linterne-suite-a-lerreur-de-diffusion-a-raw-le-21-decembre": "2026-12-23",
+  "a:https://www.catch-newz.com/wwe/newz/62322-blake-monroe-va-devenir-une-priorite-pour-la-wwe": "2026-12-23",
+  "a:https://www.voxcatch.fr/2026/12/23/resultats-wwe-nxt-22-decembre-2026/": "2026-12-23",
+  "a:https://www.catch-arena.com/vanity-project-obtient-une-revanche-pour-les-titres-par-equipes-nxt-la-semaine-prochaine/": "2026-12-23",
+  "a:https://www.catch-newz.com/international/resultats/62327-resultats-de-cmll-martes-populares-du-22-decembre-2026": "2026-12-23"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 4 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "4 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 3 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "3 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
