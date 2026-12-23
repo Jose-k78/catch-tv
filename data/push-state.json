@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T23:29:02.731Z",
+ "at": "2026-12-23T03:33:14.555Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61959-dorian-van-dux-de-retour-de-blessure-a-wwe-nxt": "2026-12-09",
@@ -451,7 +451,10 @@
   "a:https://www.catch-newz.com/wwe/newz/62309-smackdown-de-retour-a-toronto-le-12-mars-2027": "2026-12-23",
   "a:https://www.catch-newz.com/international/newz/62308-john-skyler-signe-a-la-tna-pour-2027": "2026-12-23",
   "a:https://www.catch-newz.com/aew/newz/62307-peter-avalon-fait-son-retour-a-laew-en-decembre-2026": "2026-12-23",
-  "a:https://www.catch-newz.com/international/newz/62305-will-ospreay-sexcuse-pour-son-absence-a-wrestle-kingdom-21": "2026-12-23"
+  "a:https://www.catch-newz.com/international/newz/62305-will-ospreay-sexcuse-pour-son-absence-a-wrestle-kingdom-21": "2026-12-23",
+  "a:https://www.catch-newz.com/wwe/newz/62321-la-wwe-annonce-le-retour-delio-lefleur-a-nxt": "2026-12-23",
+  "a:https://www.catch-arena.com/will-ospreay-progresse-mais-reste-incertain-pour-wrestle-kingdom-21/": "2026-12-23",
+  "a:https://www.catch-newz.com/wwe/resultats/62312-wwe-nxt-22-decembre-2026": "2026-12-23"
  },
  "pend": {
   "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
@@ -462,6 +465,14 @@
     "url": "#/",
     "tag": "art",
     "short": "4 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "📰 3 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "3 nouvelles infos"
    }
   ]
  }
