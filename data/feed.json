@@ -1,13 +1,61 @@
 {
- "at": "2026-12-24T10:06:57.912Z",
+ "at": "2026-12-24T17:12:00.968Z",
  "items": [
   {
-   "t": "Mustafa Ali est officiellement All Elite",
-   "u": "https://www.catch-newz.com/aew/newz/62352-mustafa-ali-est-officiellement-all-elite",
+   "t": "Stephanie Vaquer retirée du Live Event au Madison Square Garden",
+   "u": "https://www.catch-newz.com/wwe/newz/62357-stephanie-vaquer-retiree-du-live-event-au-madison-square-garden",
    "s": "Catch-Newz",
    "d": "2026-12-24",
    "tags": [
-    "AEW"
+    "WWE"
+   ]
+  },
+  {
+   "t": "Kairi Sane explique pourquoi elle a fait son retour à la Stardom",
+   "u": "https://www.catch-newz.com/international/newz/62356-kairi-sane-explique-pourquoi-elle-a-fait-son-retour-a-la-stardom",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "Stardom"
+   ]
+  },
+  {
+   "t": "Spoilers de AEW Collision du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/resultats/62355-spoilers-aew-collision-26-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "AEW",
+    "Collision"
+   ]
+  },
+  {
+   "t": "KAIRI de retour à la Stardom",
+   "u": "https://www.catch-newz.com/international/newz/62354-kairi-de-retour-a-la-stardom",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "Stardom"
+   ]
+  },
+  {
+   "t": "Preview : WWE RAW du 28 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "WWE",
+    "Raw"
+   ]
+  },
+  {
+   "t": "Preview : TNA Impact du 24 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62333-preview-tna-impact-24-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "TNA",
+    "Impact"
    ]
   },
   {
@@ -20,8 +68,8 @@
    ]
   },
   {
-   "t": "Preview : AEW Collision du 25 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-25-decembre-2026",
+   "t": "Preview : AEW Collision du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-24",
    "tags": [
@@ -30,21 +78,13 @@
    ]
   },
   {
-   "t": "Jeffery Kavanaugh, ancien ring announcer de la TNA, est décédé",
-   "u": "https://www.catch-newz.com/international/newz/62343-jeffery-kavanaugh-ancien-ring-announcer-de-la-tna-est-decede",
-   "s": "Catch-Newz",
+   "t": "AEW Dynamite Holiday Bash du 23 décembre : Konosuke Takeshita met en garde MJF, Mustafa Ali rejoint FTR",
+   "u": "https://www.voxcatch.fr/2026/12/24/aew-dynamite-holiday-bash-du-23-decembre-konosuke-takeshita-met-en-garde-mjf-mustafa-ali-rejoint-ftr/",
+   "s": "VOXcatch",
    "d": "2026-12-24",
    "tags": [
-    "TNA"
-   ]
-  },
-  {
-   "t": "Carte de CMLL Funcion Especial de Navidad 2026",
-   "u": "https://www.catch-newz.com/international/newz/62318-carte-de-cmll-funcion-especial-de-navidad-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-24",
-   "tags": [
-    "CMLL"
+    "AEW",
+    "Dynamite"
    ]
   },
   {
@@ -74,6 +114,43 @@
    "tags": [
     "WWE",
     "AAA"
+   ]
+  },
+  {
+   "t": "Mustafa Ali est officiellement All Elite",
+   "u": "https://www.catch-newz.com/aew/newz/62352-mustafa-ali-est-officiellement-all-elite",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Preview : AEW Collision du 25 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-25-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "AEW",
+    "Collision"
+   ]
+  },
+  {
+   "t": "Jeffery Kavanaugh, ancien ring announcer de la TNA, est décédé",
+   "u": "https://www.catch-newz.com/international/newz/62343-jeffery-kavanaugh-ancien-ring-announcer-de-la-tna-est-decede",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "TNA"
+   ]
+  },
+  {
+   "t": "Carte de CMLL Funcion Especial de Navidad 2026",
+   "u": "https://www.catch-newz.com/international/newz/62318-carte-de-cmll-funcion-especial-de-navidad-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "CMLL"
    ]
   },
   {
@@ -127,16 +204,6 @@
    "tags": [
     "WWE",
     "Main Event"
-   ]
-  },
-  {
-   "t": "Preview : AEW Dynamite du 23 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/newz/62241-preview-aew-dynamite-23-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "AEW",
-    "Dynamite"
    ]
   },
   {
@@ -203,6 +270,16 @@
    "tags": [
     "WWE",
     "NJPW"
+   ]
+  },
+  {
+   "t": "Preview : AEW Dynamite du 23 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/62241-preview-aew-dynamite-23-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-23",
+   "tags": [
+    "AEW",
+    "Dynamite"
    ]
   },
   {
@@ -448,85 +525,6 @@
    "d": "2026-12-22",
    "tags": [
     "WWE"
-   ]
-  },
-  {
-   "t": "AEW Revolution peine à dépasser 30 000 billets vendus selon Dave Meltzer",
-   "u": "https://www.catch-arena.com/aew-revolution-peine-a-depasser-30-000-billets-vendus-selon-dave-meltzer/",
-   "s": "Catch Arena",
-   "d": "2026-12-22",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Résultats de WWE NXT du 22 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62312-wwe-nxt-22-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE",
-    "NXT"
-   ]
-  },
-  {
-   "t": "Résultats de CMLL Martes De Glamour du 22 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62347-resultats-de-cmll-martes-de-glamour-du-22-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "CMLL"
-   ]
-  },
-  {
-   "t": "Roman Reigns pourrait faire son retour prochainement lors d’un Raw spécial",
-   "u": "https://www.catch-arena.com/roman-reigns-pourrait-faire-son-retour-prochainement-lors-dun-raw-special/",
-   "s": "Catch Arena",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Shiloh Hill pourrait bénéficier d’un gros push dès son arrivée à SmackDown",
-   "u": "https://www.catch-arena.com/shiloh-hill-pourrait-beneficier-dun-gros-push-des-son-arrivee-a-smackdown/",
-   "s": "Catch Arena",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "NXT TLC attire 420 000 spectateurs, en hausse face à AEW Collision",
-   "u": "https://www.catch-arena.com/nxt-tlc-attire-420-000-spectateurs-en-hausse-face-a-aew-collision/",
-   "s": "Catch Arena",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE",
-    "AEW",
-    "NXT",
-    "Collision"
-   ]
-  },
-  {
-   "t": "Preview : WWE NXT du 22 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62145-preview-wwe-nxt-22-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "WWE",
-    "NXT"
-   ]
-  },
-  {
-   "t": "Résultats de CMLL Martes Populares du 22 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62327-resultats-de-cmll-martes-populares-du-22-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-22",
-   "tags": [
-    "CMLL"
    ]
   }
  ],
@@ -1337,6 +1335,16 @@
     "id": "sGz5H5ZaKag",
     "t": "Triangle of Madness contre Wrathlander & Marina Shafir"
    }
+  ],
+  "WWE|Main Event|2026-12-23": [
+   {
+    "id": "VICLtSnq2aQ",
+    "t": "Big Cass brutalizes Joe Hendry: WWE Main Event highlights, Dec. 23, 2026"
+   },
+   {
+    "id": "1XiVNpcobEQ",
+    "t": "Shiloh Hill takes down Kit Wilson: WWE Main Event highlights, Dec. 23, 2026"
+   }
   ]
  },
  "rss": {
@@ -1348,12 +1356,19 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
-   "https://www.catch-newz.com/aew/newz/62352-mustafa-ali-est-officiellement-all-elite",
    "https://www.catch-newz.com/aew/resultats/62349-aew-dynamite-23-decembre-2026",
+   "https://www.catch-newz.com/wwe/newz/62357-stephanie-vaquer-retiree-du-live-event-au-madison-square-garden",
+   "https://www.catch-newz.com/international/newz/62356-kairi-sane-explique-pourquoi-elle-a-fait-son-retour-a-la-stardom",
+   "https://www.catch-newz.com/aew/resultats/62355-spoilers-aew-collision-26-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62354-kairi-de-retour-a-la-stardom",
+   "https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62333-preview-tna-impact-24-decembre-2026",
    "https://www.catch-newz.com/international/newz/62344-preview-roh-du-24-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/62351-wwe-main-event-23-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62352-mustafa-ali-est-officiellement-all-elite",
    "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-25-decembre-2026",
    "https://www.catch-newz.com/international/newz/62343-jeffery-kavanaugh-ancien-ring-announcer-de-la-tna-est-decede",
-   "https://www.catch-newz.com/wwe/resultats/62351-wwe-main-event-23-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62241-preview-aew-dynamite-23-decembre-2026",
    "https://www.catch-newz.com/international/newz/62318-carte-de-cmll-funcion-especial-de-navidad-2026",
    "https://www.catch-newz.com/wwe/newz/62350-chelsea-green-est-passee-sous-le-bistouri-pour-sa-cheville",
@@ -1640,22 +1655,15 @@
    "https://www.catch-newz.com/wwe/newz/62013-la-wwe-rend-hommage-a-bronson-reed-a-wwe-smackdown-daustralie",
    "https://www.catch-newz.com/wwe/newz/62009-seth-rollins-annonce-son-partenaire-mystere-de-wrestlepalooza",
    "https://www.catch-newz.com/wwe/resultats/62008-wwe-smackdown-11-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62023-laew-a-devoile-laffiche-de-aew-revolution-2027",
-   "https://www.catch-newz.com/wwe/newz/62021-chad-gable-nannule-pas-son-match-a-wwe-wrestlepalooza-malgre-une-blessure",
-   "https://www.catch-newz.com/wwe/newz/62022-les-dernieres-altercations-avant-wrestlepalooza-le-kickoff-a-eu-lieu-quelques-heures-apres-smackdown-a-perth",
-   "https://www.catch-newz.com/wwe/newz/62020-rhea-ripley-cest-sans-aucun-doute-lun-des-moments-les-plus-speciaux-de-ma-carriere",
-   "https://www.catch-newz.com/international/newz/62019-trey-miguel-prolonge-son-aventure-avec-la-tna-2027",
-   "https://www.catch-newz.com/aew/newz/62015-bandido-possiblement-retire-du-aew-continental-classic-2026",
-   "https://www.catch-newz.com/wwe/newz/62011-carte-wwe-worlds-collide-doomsday-2026",
-   "https://www.catch-newz.com/wwe/newz/62012-wwe-worlds-collide-doomsday-sera-diffuse-mercredi"
+   "https://www.catch-newz.com/aew/newz/62023-laew-a-devoile-laffiche-de-aew-revolution-2027"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
-  "VOXcatch": "8 articles (7 j)",
+  "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
+  "VOXcatch": "9 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "0 nouvelles vidéos",
-  "YouTube AEW": "4 nouvelles vidéos",
+  "YouTube WWE": "2 nouvelles vidéos",
+  "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
