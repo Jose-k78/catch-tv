@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T03:06:30.572Z",
+ "at": "2026-12-24T10:06:57.956Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61984-logan-paul-bronson-etait-lun-des-meilleurs-dentre-nous": "2026-12-10",
@@ -441,18 +441,15 @@
   "a:https://www.catch-newz.com/aew/resultats/62349-aew-dynamite-23-decembre-2026": "2026-12-24",
   "a:https://www.catch-newz.com/wwe/resultats/62351-wwe-main-event-23-decembre-2026": "2026-12-24",
   "a:https://www.catch-newz.com/aew/newz/62335-laew-est-fortement-interessee-envers-bayley": "2026-12-24",
-  "a:https://www.catch-newz.com/international/newz/62338-carte-de-stardom-yearend-xmas-night-2026": "2026-12-24"
+  "a:https://www.catch-newz.com/international/newz/62338-carte-de-stardom-yearend-xmas-night-2026": "2026-12-24",
+  "a:https://www.catch-newz.com/aew/newz/62352-mustafa-ali-est-officiellement-all-elite": "2026-12-24",
+  "a:https://www.catch-newz.com/international/newz/62344-preview-roh-du-24-decembre-2026": "2026-12-24",
+  "a:https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-25-decembre-2026": "2026-12-24",
+  "a:https://www.catch-newz.com/international/newz/62343-jeffery-kavanaugh-ancien-ring-announcer-de-la-tna-est-decede": "2026-12-24",
+  "a:https://www.catch-newz.com/international/newz/62318-carte-de-cmll-funcion-especial-de-navidad-2026": "2026-12-24",
+  "a:https://www.catch-arena.com/aew-dynamite-holiday-bash-konosuke-takeshita-defie-mjf-apres-sa-victoire/": "2026-12-24",
+  "a:https://www.catch-newz.com/culture/cineserie/61950-les-premieres-images-du-film-dynamite-kid": "2026-12-24",
+  "ple:Stardom:2026-12-24": "2026-12-24"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 7 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "7 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
