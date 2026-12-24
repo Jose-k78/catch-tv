@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T17:12:01.017Z",
+ "at": "2026-12-24T22:09:18.880Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61984-logan-paul-bronson-etait-lun-des-meilleurs-dentre-nous": "2026-12-10",
@@ -457,7 +457,26 @@
   "a:https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026": "2026-12-24",
   "a:https://www.catch-newz.com/international/newz/62333-preview-tna-impact-24-decembre-2026": "2026-12-24",
   "a:https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026": "2026-12-24",
-  "a:https://www.voxcatch.fr/2026/12/24/aew-dynamite-holiday-bash-du-23-decembre-konosuke-takeshita-met-en-garde-mjf-mustafa-ali-rejoint-ftr/": "2026-12-24"
+  "a:https://www.voxcatch.fr/2026/12/24/aew-dynamite-holiday-bash-du-23-decembre-konosuke-takeshita-met-en-garde-mjf-mustafa-ali-rejoint-ftr/": "2026-12-24",
+  "a:https://www.catch-newz.com/international/newz/62358-aj-francis-et-mr-elegance-poursuivent-avec-la-tna-en-2027": "2026-12-24",
+  "a:https://www.catch-newz.com/international/newz/62320-retrospective-de-lannee-2026-a-la-njpw-mars-callum-newman-prince-du-printemps": "2026-12-24",
+  "a:https://www.catch-arena.com/bully-ray-sinquiete-du-booking-de-gunther-et-de-sa-perte-daura-a-la-wwe/": "2026-12-24",
+  "a:https://www.catch-arena.com/sol-ruca-premiere-participante-annoncee-pour-le-ladder-match-feminin-a-raw/": "2026-12-24",
+  "a:https://www.catch-arena.com/austin-creed-espere-voir-tyler-breeze-signer-en-aew-apres-ses-debuts-en-roh/": "2026-12-24",
+  "a:https://www.catch-arena.com/chelsea-green-operee-paige-pressentie-pour-defier-tiffany-stratton-a-smackdown/": "2026-12-24",
+  "a:https://www.catch-arena.com/mercedes-mone-lance-un-defi-a-toutes-les-catcheuses-avant-aew-revolution/": "2026-12-24",
+  "fr:2026-12-24": "2026-12-24"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 7 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "7 nouvelles infos"
+   }
+  ]
+ }
 }
