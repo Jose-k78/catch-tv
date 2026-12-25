@@ -267,3 +267,7 @@ function noNested(v, inArr) { if (Array.isArray(v)) { if (inArr) throw new Error
 export function qsjSave(uid, d) { noNested(d, false); return qsjSave2(uid, d); }
 async function qsjSave2(uid, d) { DB.qsjp = DB.qsjp || {}; DB.qsjp[uid] = Object.assign(clone(d), { at: Date.now() }); save(); }
 export async function qsjList() { return Object.keys(DB.qsjp || {}).map(uid => { const d = DB.qsjp[uid]; return { uid: uid, name: d.name || "", pts: d.pts || 0, n: d.n || 0, g: d.g || 0 }; }).sort((a, b) => b.pts - a.pts).slice(0, 100); }
+// TCC Deck (25 déc.)
+export async function tdeckGet(uid) { return DB.tdeck && DB.tdeck[uid] ? clone(DB.tdeck[uid]) : null; }
+export function tdeckSave(uid, d) { noNested(d, false); DB.tdeck = DB.tdeck || {}; DB.tdeck[uid] = Object.assign(clone(d), { at: Date.now() }); save(); return Promise.resolve(); }
+export async function tdeckList() { return Object.keys(DB.tdeck || {}).map(uid => Object.assign(clone(DB.tdeck[uid]), { uid: uid })); }

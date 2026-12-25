@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "id": "2026-12-25-tcc-deck",
+   "d": "2026-12-25",
+   "mod": true,
+   "t": "Nouveau jeu : TCC Deck (modo d’abord)",
+   "txt": [
+    "🃏 Dans Jeux, la tuile « Coming soon » devient TCC Deck : un jeu de cartes à deck. Tu construis un deck de 20 cartes avec tes cartes TCCCG et tu gagnes 2 tombés sur 3.",
+    "🛠️ Construction en 4 étapes : le plan (type principal et style Rush, Contrôle, Faction ou Équilibré), le cœur (8 à 16 catcheurs, des segments et des coups bas, 2 exemplaires au plus), la courbe (graphique des coûts, avec des conseils) et le banc (5 cartes à échanger entre deux tombés). Un bouton « Deck conseillé » fait un deck pour toi et explique pourquoi.",
+    "🎤 En match : la Hype monte d’un cran à chaque tour (8 au plus), un catcheur coûte sa rareté (N 1 … LR 6), 2 catcheurs sur le ring, le cycle des types du TCCCG, le finisher quand la jauge est pleine, et le tombé « 1… 2… » où tu peux dégager contre 2 Hype.",
+    "🤖 Adversaires : l’IA en Rookie, Pro ou Légende, et les decks des autres membres (joués par l’IA). Classement de la semaine et méta (les decks les plus joués, et ce que le tien vaut contre eux).",
+    "🎁 Récompenses dans ta partie TCCCG : gimmicks, médailles d’un catcheur adverse dès le niveau Pro, parfois un objet d’éveil (5 victoires récompensées par jour). Ta partie TCCCG ne perd jamais rien.",
+    "🆓 Moins de 8 catcheurs dans ta partie TCCCG ? Un deck de prêt te permet de jouer quand même."
+   ]
+  },
   {
    "id": "2026-11-22-puro-indy",
    "d": "2026-11-22",

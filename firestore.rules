@@ -1,6 +1,7 @@
 rules_version = '2';
 
-// Règles de sécurité TCC TV (version 13 : jeu « Qui suis-je ? » — choix du modo et partie de chaque joueur).
+// Règles de sécurité TCC TV (version 14 : jeu « TCC Deck » — deck et classement de chaque joueur).
+// (version 13 : jeu « Qui suis-je ? » — choix du modo et partie de chaque joueur).
 // (version 12 : sauvegardes TCCCG — une partie ne peut plus « reculer », copies du robot lisibles).
 // (version 11 : TCCCG ouvert à tous — échanges, enchères et défis entre membres).
 // (version 10 : notes de 0 à 5,5 par demi-étoile).
@@ -442,6 +443,18 @@ service cloud.firestore {
       allow update: if isAdmin() || (isMe(uid) && qsjOk(request.resource.data)
         && request.resource.data.pts >= resource.data.pts && request.resource.data.pts <= resource.data.pts + 30);
       allow delete: if isAdmin();
+    }
+
+    // ---------- TCC Deck (version 14) : le deck de chaque joueur (lu par tous pour jouer contre), points de la semaine ----------
+    match /tdeck/{uid} {
+      function tdOk(d) {
+        return d.keys().hasOnly(['name','deck','wk','tot','rw','at'])
+          && str(d.name, 40) && d.deck is map && d.wk is map && d.tot is map && d.rw is map
+          && (!('pts' in d.wk) || (d.wk.pts is int && d.wk.pts >= 0)) && d.at == request.time;
+      }
+      allow read: if signedIn();
+      allow create, update: if isMe(uid) && tdOk(request.resource.data);
+      allow delete: if isAdmin() || isMe(uid);
     }
 
     // ---------- Annonces du modérateur : tout le monde les lit, seul l'admin les publie ----------

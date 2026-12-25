@@ -300,6 +300,24 @@ admin (modérateur) `gYOlkXsJc3WedSykoBNyeWg2ELx1`.
   d'événements NOAH / TJPW ; groupes NOAH (Team 2000X, Team Noah, Passion Ratel’s, White Raven Sqwad, Los Tranquilos de Japón) et TJPW (Up Up Girls).
   Les logos des shows des promotions de l'app venaient déjà du même dossier Beyond\logos (rien à changer). Sans photo dans les dossiers : Owadasan,
   Hiroto Tsuruya, Midori Takahashi, Katsumi Inahata, Yuto Koyanagi, Chieri Sakimori, Momo Sato, Yui Musubi.
+- **TCC Deck** (25 déc., « heure du codage » ; idée faite avec le skill `build-tcg-deck` ; modo seulement au début : `S.realAdmin`, tuile « Bientôt »
+  pour les autres, à la place de « Coming soon » dans Jeux) : `js/deck/rules.js` (moteur sans écran : `wCard` carte catcheur d'après une carte TCCCG
+  — coût = rareté `COST`, ⚔ = moyenne des 2 meilleures stats × 1,2, ♥ = somme des stats × 1,5 —, `ACARDS` 7 segments + 6 coups bas, `PLANS`,
+  `checkDeck`, `suggest` (deck conseillé + explication), `aiDeck` (IA niveaux `LEVELS` Rookie / Pro / Légende), `newMatch` / `play` / `attack` /
+  `endTurn` / `answerKick` / `swap` / `nextFall` / `forfeit`, IA `aiStep`, `autoPlay` pour les tests) et `js/deck/view.js` (`#/deck`, `#/deck/deck/
+  <plan|coeur|courbe|banc>`, `#/deck/match`, `#/deck/meta`, `#/deck/regles` ; `body.tdeck`, plein écran `body.dkfull` en match ; CSS bloc « TCC Deck »
+  à la fin de style.css, classes toutes préfixées `dk` — attention, `.seg`, `.empty`, `.fav`, `.act` sont déjà pris par TCC TV).
+  - Règles : deck de 20 (8 à 16 catcheurs, 2 exemplaires au plus deck + banc), banc de 5, Hype = n° du tour (max 8), 2 catcheurs sur le ring, un tour
+    avant de frapper, types ×1,3 / ×0,75, même groupe sur le ring +15 %, jauge de finisher (+35 coup donné, +20 coup reçu, pleine = ×2), tombé à
+    endurance 0 avec dégagement contre 2 Hype (une fois par catcheur, repart à 20 %), décompte à l'extérieur (un cran par tour, 3 = tombé), limite
+    de temps 15 tours chacun, 2 tombés sur 3 (5 tombés au plus). Mesuré (120 parties IA par duel) : tombé = 5 à 7 tours chacun ; Rookie bat Pro 4 %,
+    Pro bat Légende 21 %, Rookie bat Légende 0 %.
+  - Données : Firestore `tdeck/{uid}` (règles v14) = { name, deck { n, p, ty, loan, c: [entrées], b: [banc] }, wk { id = lundi de la semaine, pts, w, l },
+    tot { w, l }, rw { d, n, l } } ; entrée = { i: iid de l'exemplaire TCCCG, c, r, lv, st: "5 stats" } (copie figée pour les adversaires) ou { a: id action } ;
+    `B.tdeckGet` / `tdeckSave` / `tdeckList` (firebase + démo). Match en cours sur le téléphone `ctv.deck.m.<uid>` (« Reprendre »).
+  - Récompenses (`pay`) : victoire Rookie 20 / Pro 40 / Légende et membres 70 gimmicks, médaille d'un catcheur adverse dès Pro, objet d'éveil
+    (30 %) en Légende / membres ; 5 victoires et 5 défaites (5 gimmicks) récompensées par jour ; points de la semaine 1 / 2 / 3. Abandon = défaite
+    sans rien. Deck de prêt (`loanDeck`) si moins de 8 catcheurs dans la partie TCCCG. Tests : /tmp/claude-0/t/tdeck.cjs, tdk2.cjs, dksim.cjs.
 - **Lot du 22 nov. (heure du codage) : base de données du jeu de Jose** (Pro Wrestling Simulator, sauvegarde `StardustWrestling.db`, monde
   « 2026.11 - Chronicles », lue en lecture seule sur son PC ; images de ses dossiers People / Beyond\people, Logos, Stables) :
   - rosters `DDT`, `AJPW`, `Dragon Gate`, `GCW`, `MLW`, `JCW`, `RevPro`, `PROGRESS`, `wXw`, `C4`, `MLP`, `DEFY`, `Marvelous`, `Sendai Girls`,
@@ -502,7 +520,7 @@ admin (modérateur) `gYOlkXsJc3WedSykoBNyeWg2ELx1`.
   `push/{uid}` ; bandeau « Installer l'app ». `data/push.json` = { vapid (clé publique), url (service Cloudflare) }.
 - `cloudflare/` : service des notifications instantanées (messages privés, feuds, annonces), installé par
   `.github/workflows/push-worker.yml`. `cloudflare/push-core.mjs` est partagé avec le robot.
-- `firestore.rules` : règles (version 13 : jeu « Qui suis-je ? », collections `qsj` et `qsjp` ; version 12 : partie TCCCG qui ne recule pas, collection `tcgbak` ; version 11 : collection `tcgx` pour échanges / enchères / défis, champs `name` et `esc` de `tcg` ;
+- `firestore.rules` : règles (version 14 : TCC Deck, collection `tdeck` ; version 13 : jeu « Qui suis-je ? », collections `qsj` et `qsjp` ; version 12 : partie TCCCG qui ne recule pas, collection `tcgbak` ; version 11 : collection `tcgx` pour échanges / enchères / défis, champs `name` et `esc` de `tcg` ;
   version 10 : notes = nombre de 0 à 5,5). À chaque changement, donner le texte complet à Jose pour qu'il le colle
   dans Firebase › Firestore › Règles › Publier.
 

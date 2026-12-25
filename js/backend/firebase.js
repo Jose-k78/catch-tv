@@ -406,3 +406,7 @@ export function qsjSetDay(day, o) { return o ? F.setDoc(F.doc(db, "qsj", day), o
 export async function qsjGet(uid) { const s = await F.getDoc(F.doc(db, "qsjp", uid)); return s.exists() ? data(s) : null; }
 export function qsjSave(uid, d) { return F.setDoc(F.doc(db, "qsjp", uid), Object.assign({}, d, { at: F.serverTimestamp() })); }
 export async function qsjList() { const r = await F.getDocs(F.query(F.collection(db, "qsjp"), F.orderBy("pts", "desc"), F.limit(100))); return r.docs.map(s => { const d = data(s); return { uid: s.id, name: d.name || "", pts: d.pts || 0, n: d.n || 0, g: d.g || 0 }; }); }
+// ---- TCC Deck (25 déc.) : tdeck/{uid} = deck du joueur (copie figée des cartes pour que les autres jouent contre), classement de la semaine ----
+export async function tdeckGet(uid) { const s = await F.getDoc(F.doc(db, "tdeck", uid)); return s.exists() ? data(s) : null; }
+export function tdeckSave(uid, d) { return F.setDoc(F.doc(db, "tdeck", uid), Object.assign({}, d, { at: F.serverTimestamp() })); }
+export async function tdeckList() { const r = await F.getDocs(F.query(F.collection(db, "tdeck"), F.limit(300))); return r.docs.map(s => Object.assign(data(s), { uid: s.id })); }

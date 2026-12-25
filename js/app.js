@@ -50,6 +50,7 @@ import "./share.js";
 import { wantView, syncWants } from "./want.js";
 import { jeuxView, GAMES_ICON } from "./views/jeux.js";
 import { qsjView } from "./views/qsj.js";
+import { deckView } from "./deck/view.js";
 import { universView, univOn } from "./views/univers.js";
 
 let route = { name: "home" }, routeSubs = [], userSubs = [], dirty = false, searchFocused = false;
@@ -64,7 +65,7 @@ const REL = {
   members: ["activity", "areplies", "polls", "pollVotes", "picks", "content", "history", "users", "friends", "feuds", "blocks", "profiles", "auth", "tick"], favs: ["profile", "profiles", "friends", "auth", "content"], hl: ["history", "spoil", "content"],
   event: ["event", "history", "auth", "activity", "links", "profiles", "content"], want: ["history", "auth", "content", "tick"], cal: ["content", "history", "auth", "images", "spoil", "tick", "picks"],
   polls: ["polls", "pollVotes", "auth", "blocks", "hof", "content", "profiles"], picks: ["content", "picks", "profiles", "auth", "blocks", "tick"], pick: ["content", "picks", "profiles", "auth", "blocks", "tick"],
-  ideas: ["ideas", "profiles", "auth", "blocks"], jeux: ["auth", "qsj"], univers: ["univ", "auth"], qsj: ["auth", "qsj", "content", "profile"],
+  ideas: ["ideas", "profiles", "auth", "blocks"], jeux: ["auth", "qsj"], univers: ["univ", "auth"], qsj: ["auth", "qsj", "content", "profile"], deck: ["auth", "tdeck", "tcg", "content", "profile"],
   trophies: ["profile", "profiles", "history", "pollVotes", "picks", "friends", "feuds", "ideas", "myact", "slammys", "auth", "content"],
 };
 
@@ -90,6 +91,7 @@ function parse() {
     case "autre": return { name: "autre" };
     case "jeux": return { name: "jeux" };
     case "qsj": return { name: "qsj", tab: parts[1] || "" };
+    case "deck": return { name: "deck", a: parts[1] || "", b: parts[2] || "" };
     case "univers": return { name: "univers", a: parts[1] || "", b: parts[2] || "", c: parts[3] || "" };
     case "passes": return { name: "passes", k: parts[1] || "", n: parts[2] || "" };
     case "tournois": return parts[1] ? { name: "serie", id: parts[1] } : { name: "tournois" };
@@ -192,6 +194,8 @@ function render() {
   document.body.classList.toggle("tccg", tgOn());
   document.body.classList.toggle("univ", route.name === "univers" && univOn()); // mode Univers : plein écran, sa propre barre latérale
   document.body.classList.toggle("tgfull", (route.name === "tccg" && route.tab === "combat") || !!document.querySelector(".tsum2, .ttrain")); // combat : barres cachées
+  document.body.classList.toggle("tdeck", route.name === "deck"); // TCC Deck (25 déc.) : son thème ; en match, plein écran
+  document.body.classList.toggle("dkfull", route.name === "deck" && route.a === "match");
   let h = "";
   const waiting = NEEDS_USER[route.name] && !S.user;
   if (waiting) h = '<p class="empty">Chargement…</p>';
@@ -217,6 +221,7 @@ function render() {
     case "autre": h = autreView(); break;
     case "jeux": h = jeuxView(); break;
     case "qsj": h = qsjView(route.tab); break;
+    case "deck": h = deckView(route.a, route.b); break;
     case "univers": h = universView(route.a, route.b, route.c); break;
     case "passes": h = pastView(route.k, route.n); break;
     case "tournois": h = tournoisView(); break;
@@ -264,7 +269,7 @@ function navOn(id) {
   if (id === "home") return r === "home" || r === "promo" || r === "titles" || r === "title" || r === "matches" || r === "hl" || r === "polls" || r === "picks" || r === "pick" || r === "cal";
   if (id === "search") return r === "search" || r === "wrestler" || r === "event";
   if (id === "player") return r === "player";
-  if (id === "jeux") return r === "jeux" || r === "univers" || r === "qsj";
+  if (id === "jeux") return r === "jeux" || r === "univers" || r === "qsj" || r === "deck";
   if (id === "members") return r === "members" || (r === "profile" && S.user && route.uid && route.uid !== S.user.uid);
   if (id === "chat") return r === "chat" || r === "conv" || r === "newchat" || r === "convinfo";
   if (id === "me") return (r === "profile" && (!S.user || !route.uid || route.uid === S.user.uid)) || r === "settings" || r === "editprofile" || r === "auth" || r === "ideas" || r === "trophies";

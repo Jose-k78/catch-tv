@@ -1,6 +1,6 @@
 // Jeux (18 nov., demande de Jose) : l'onglet « Jeux » de la barre du bas remplace « TCCCG ».
 // On choisit à quoi jouer : TCCCG (jeu de cartes), Univers (GM d'une fédération, modo seulement pour l'instant), Qui suis-je ? (21 nov.),
-// Coming soon.
+// TCC Deck (25 déc., à la place de « Coming soon »).
 import { S } from "../state.js";
 import { metaAll } from "../univers/save.js";
 import { qsjDone, qsjLoad } from "./qsj.js";
@@ -13,6 +13,7 @@ export function jeuxView() {
   const tiles = '<span class="jxt t1">?</span><span class="jxt t2">?</span><span class="jxt t3"><b>5</b></span>';
   const card = (cls, href, title, sub, art, extra) => (href ? '<a class="jx ' + cls + '" href="' + href + '">' : '<div class="jx ' + cls + '" aria-disabled="true">') +
     '<div class="jxart" aria-hidden="true">' + art + '</div><div class="jxtx"><h2>' + title + "</h2><p>" + sub + "</p>" + (extra || "") + "</div>" + (href ? "</a>" : "</div>");
+  const deckArt = '<span class="jxd d1"><b>1</b></span><span class="jxd d2"><b>3</b></span><span class="jxd d3"><b>6</b></span>';
   const fan = '<span class="jxc c1"></span><span class="jxc c2"></span><span class="jxc c3"><b>SSR</b></span>';
   const globe = '<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="44"></circle><ellipse cx="60" cy="60" rx="20" ry="44"></ellipse><path d="M16 60h88M24 38h72M24 82h72"></path><rect class="jxring" x="34" y="34" width="52" height="52" rx="3"></rect></svg>';
   return '<section class="jeux"><h1>Jeux</h1><p class="jxlead">Choisis ton jeu.</p><div class="jxgrid">' +
@@ -20,6 +21,8 @@ export function jeuxView() {
     (uni ? card("uni", "#/univers", "Univers", "Deviens GM : signe des catcheurs, écris les storylines, fais la meilleure audience de l’année.", globe, '<span class="jxgo">' + (saves ? "Continuer" : "Commencer") + "</span>")
       : card("uni off", "", "Univers", "Deviens GM de ta propre fédération.", globe, '<span class="jxsoon">Bientôt</span>')) +
     card("qsj", "#/qsj", "Qui suis-je ?", "3 catcheurs à deviner chaque jour : moins tu retournes de tuiles, plus tu marques.", tiles, '<span class="jxgo">' + (done === 3 ? "✓ Fait aujourd’hui" : done ? done + " / 3 aujourd’hui" : "Jouer") + "</span>") +
-    card("soon", "", "Coming soon", "Un nouveau jeu arrive.", '<span class="jxq">?</span>', "") +
+    // TCC Deck (25 déc.) : à la place de « Coming soon » ; modo seulement au début, comme Univers
+    (uni ? card("dkj", "#/deck", "TCC Deck", "Construis ton deck de 20 cartes avec tes cartes TCCCG et gagne 2 tombés sur 3.", deckArt, '<span class="jxgo">Jouer</span>')
+      : card("dkj off", "", "TCC Deck", "Le jeu de cartes à deck arrive.", deckArt, '<span class="jxsoon">Bientôt</span>')) +
     "</div></section>";
 }
