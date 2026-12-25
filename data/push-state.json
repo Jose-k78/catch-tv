@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T17:12:43.653Z",
+ "at": "2026-12-25T22:07:31.946Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61993-tout-est-en-pause-pour-oba-femi-a-la-wwe": "2026-12-11",
@@ -455,7 +455,26 @@
   "a:https://www.catch-newz.com/aew/resultats/62366-resultats-de-roh-du-24-decembre-2026": "2026-12-25",
   "a:https://www.catch-newz.com/aew/newz/62370-tyler-breeze-fait-ses-debuts-a-la-roh-le-24-decembre": "2026-12-25",
   "a:https://www.catch-newz.com/aew/newz/62367-preview-roh-du-31-decembre-2026": "2026-12-25",
-  "a:https://www.catch-newz.com/international/resultats/62364-resultats-de-la-finale-de-la-goddesses-of-stardom-tag-league-2026": "2026-12-25"
+  "a:https://www.catch-newz.com/international/resultats/62364-resultats-de-la-finale-de-la-goddesses-of-stardom-tag-league-2026": "2026-12-25",
+  "a:https://www.catch-newz.com/wwe/newz/62373-john-cena-et-oba-femi-seront-de-retour-a-wwe-raw-le-11-janvier": "2026-12-25",
+  "a:https://www.catch-newz.com/wwe/newz/62374-preview-aaa-guerra-de-titanes-26-decembre-2026": "2026-12-25",
+  "a:https://www.catch-newz.com/international/newz/62361-retrospective-de-lannee-2026-a-la-njpw-avril-callum-newman-sur-le-toit-de-la-njpw": "2026-12-25",
+  "a:https://www.catch-arena.com/athena-depasse-hulk-hogan-avec-un-regne-record-de-1-475-jours-a-la-roh/": "2026-12-25",
+  "a:https://www.catch-arena.com/seth-rollins-simplique-dans-la-bataille-de-the-bloodline-a-wwe-raw/": "2026-12-25",
+  "a:https://www.catch-arena.com/harley-cameron-et-kris-statlander-defendent-la-violence-des-matchs-blood-guts-en-aew/": "2026-12-25",
+  "a:https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026": "2026-12-25",
+  "fr:2026-12-25": "2026-12-25"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 7 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "7 nouvelles infos"
+   }
+  ]
+ }
 }

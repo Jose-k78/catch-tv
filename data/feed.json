@@ -1,6 +1,16 @@
 {
- "at": "2026-12-25T17:12:43.606Z",
+ "at": "2026-12-25T22:07:31.896Z",
  "items": [
+  {
+   "t": "John Cena et Oba Femi seront de retour à WWE RAW le 11 janvier",
+   "u": "https://www.catch-newz.com/wwe/newz/62373-john-cena-et-oba-femi-seront-de-retour-a-wwe-raw-le-11-janvier",
+   "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": [
+    "WWE",
+    "Raw"
+   ]
+  },
   {
    "t": "Preview : WWE SmackDown du 25 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
@@ -12,20 +22,13 @@
    ]
   },
   {
-   "t": "Syuri défendra l’IWGP Women’s Championship face à Marina Shafir",
-   "u": "https://www.catch-newz.com/international/newz/62369-syuri-defendra-liwgp-womens-championship-face-a-marina-shafir",
-   "s": "Catch-Newz",
-   "d": "2026-12-25",
-   "tags": []
-  },
-  {
-   "t": "Tyler Breeze fait ses débuts à la ROH le 24 décembre",
-   "u": "https://www.catch-newz.com/aew/newz/62370-tyler-breeze-fait-ses-debuts-a-la-roh-le-24-decembre",
+   "t": "Preview : AAA Guerra De Titanes du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62374-preview-aaa-guerra-de-titanes-26-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-25",
    "tags": [
-    "AEW",
-    "ROH"
+    "WWE",
+    "AAA"
    ]
   },
   {
@@ -49,9 +52,35 @@
    ]
   },
   {
-   "t": "Preview : WWE RAW du 28 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026",
+   "t": "Résultats de PWH Live x Boom Chicago",
+   "u": "https://www.catch-newz.com/international/resultats/62368-resultats-de-pwh-live-x-boom-chicago",
    "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": []
+  },
+  {
+   "t": "Rétrospective de l'année 2026 à la NJPW - Avril : Callum Newman sur le toit de la NJPW",
+   "u": "https://www.catch-newz.com/international/newz/62361-retrospective-de-lannee-2026-a-la-njpw-avril-callum-newman-sur-le-toit-de-la-njpw",
+   "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": [
+    "NJPW"
+   ]
+  },
+  {
+   "t": "Athena dépasse Hulk Hogan avec un règne record de 1 475 jours à la ROH",
+   "u": "https://www.catch-arena.com/athena-depasse-hulk-hogan-avec-un-regne-record-de-1-475-jours-a-la-roh/",
+   "s": "Catch Arena",
+   "d": "2026-12-25",
+   "tags": [
+    "WWE",
+    "ROH"
+   ]
+  },
+  {
+   "t": "Seth Rollins s’implique dans la bataille de The Bloodline à WWE Raw",
+   "u": "https://www.catch-arena.com/seth-rollins-simplique-dans-la-bataille-de-the-bloodline-a-wwe-raw/",
+   "s": "Catch Arena",
    "d": "2026-12-25",
    "tags": [
     "WWE",
@@ -59,12 +88,12 @@
    ]
   },
   {
-   "t": "Résultats de la Finale de la Goddesses Of Stardom Tag League 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62364-resultats-de-la-finale-de-la-goddesses-of-stardom-tag-league-2026",
-   "s": "Catch-Newz",
+   "t": "Harley Cameron et Kris Statlander défendent la violence des matchs Blood & Guts en AEW",
+   "u": "https://www.catch-arena.com/harley-cameron-et-kris-statlander-defendent-la-violence-des-matchs-blood-guts-en-aew/",
+   "s": "Catch Arena",
    "d": "2026-12-25",
    "tags": [
-    "Stardom"
+    "AEW"
    ]
   },
   {
@@ -93,6 +122,42 @@
    "d": "2026-12-25",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Syuri défendra l’IWGP Women’s Championship face à Marina Shafir",
+   "u": "https://www.catch-newz.com/international/newz/62369-syuri-defendra-liwgp-womens-championship-face-a-marina-shafir",
+   "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": []
+  },
+  {
+   "t": "Tyler Breeze fait ses débuts à la ROH le 24 décembre",
+   "u": "https://www.catch-newz.com/aew/newz/62370-tyler-breeze-fait-ses-debuts-a-la-roh-le-24-decembre",
+   "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": [
+    "AEW",
+    "ROH"
+   ]
+  },
+  {
+   "t": "Preview : WWE RAW du 28 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": [
+    "WWE",
+    "Raw"
+   ]
+  },
+  {
+   "t": "Résultats de la Finale de la Goddesses Of Stardom Tag League 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62364-resultats-de-la-finale-de-la-goddesses-of-stardom-tag-league-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-25",
+   "tags": [
+    "Stardom"
    ]
   },
   {
@@ -140,6 +205,16 @@
    ]
   },
   {
+   "t": "Résultats de TNA Impact du 24 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "TNA",
+    "Impact"
+   ]
+  },
+  {
    "t": "Résultats de ROH du 24 décembre 2026",
    "u": "https://www.catch-newz.com/aew/resultats/62366-resultats-de-roh-du-24-decembre-2026",
    "s": "Catch-Newz",
@@ -147,16 +222,6 @@
    "tags": [
     "AEW",
     "ROH"
-   ]
-  },
-  {
-   "t": "Preview : TNA Impact du 24 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62333-preview-tna-impact-24-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-24",
-   "tags": [
-    "TNA",
-    "Impact"
    ]
   },
   {
@@ -206,6 +271,16 @@
    "tags": [
     "WWE",
     "SmackDown"
+   ]
+  },
+  {
+   "t": "Preview : TNA Impact du 24 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62333-preview-tna-impact-24-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-24",
+   "tags": [
+    "TNA",
+    "Impact"
    ]
   },
   {
@@ -479,71 +554,6 @@
    "tags": [
     "AEW",
     "Dynamite"
-   ]
-  },
-  {
-   "t": "L'AEW est fortement intéressée envers Bayley",
-   "u": "https://www.catch-newz.com/aew/newz/62335-laew-est-fortement-interessee-envers-bayley",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Crowbar opéré de la hanche avec succès",
-   "u": "https://www.catch-newz.com/international/newz/62345-crowbar-opere-de-la-hanche-avec-succes",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": []
-  },
-  {
-   "t": "Carte de Stardom YEAREND X’mas NIGHT 2026",
-   "u": "https://www.catch-newz.com/international/newz/62338-carte-de-stardom-yearend-xmas-night-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "Stardom"
-   ]
-  },
-  {
-   "t": "Les Saito Brothers défendront le World Tag Team Championship face à Go Shiozaki et Suwama",
-   "u": "https://www.catch-newz.com/international/newz/62336-les-saito-brothers-defendront-le-world-tag-team-championship-face-a-go-shiozaki-et-suwama",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": []
-  },
-  {
-   "t": "Carte de AJPW Zennichi New Year’s Eve 2026",
-   "u": "https://www.catch-newz.com/international/newz/62337-carte-de-ajpw-zennichi-new-years-eve-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": []
-  },
-  {
-   "t": "Spoilers de WWE SmackDown du 25 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62288-spoilers-wwe-smackdown-25-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "WWE",
-    "SmackDown"
-   ]
-  },
-  {
-   "t": "Aalyah Mysterio s'est fiancée",
-   "u": "https://www.catch-newz.com/culture/gossip/62331-aalyah-mysterio-sest-fiancee",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": []
-  },
-  {
-   "t": "Nouvel horaire de diffusion en 2027 pour l'AEW sur Warner TV",
-   "u": "https://www.catch-newz.com/aew/newz/62330-nouvel-horaire-de-diffusion-en-2027-pour-laew-sur-warner-tv",
-   "s": "Catch-Newz",
-   "d": "2026-12-23",
-   "tags": [
-    "AEW"
    ]
   }
  ],
@@ -1339,17 +1349,22 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/wwe/newz/62373-john-cena-et-oba-femi-seront-de-retour-a-wwe-raw-le-11-janvier",
    "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62349-aew-dynamite-23-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62369-syuri-defendra-liwgp-womens-championship-face-a-marina-shafir",
-   "https://www.catch-newz.com/aew/newz/62370-tyler-breeze-fait-ses-debuts-a-la-roh-le-24-decembre",
+   "https://www.catch-newz.com/wwe/newz/62374-preview-aaa-guerra-de-titanes-26-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62367-preview-roh-du-31-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62366-resultats-de-roh-du-24-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62348-resultats-de-roh-du-17-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62355-spoilers-aew-collision-26-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62368-resultats-de-pwh-live-x-boom-chicago",
+   "https://www.catch-newz.com/international/newz/62361-retrospective-de-lannee-2026-a-la-njpw-avril-callum-newman-sur-le-toit-de-la-njpw",
+   "https://www.catch-newz.com/international/resultats/62341-resultats-de-pro-wrestling-evolution-du-20-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62369-syuri-defendra-liwgp-womens-championship-face-a-marina-shafir",
+   "https://www.catch-newz.com/aew/newz/62370-tyler-breeze-fait-ses-debuts-a-la-roh-le-24-decembre",
    "https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026",
    "https://www.catch-newz.com/international/newz/62333-preview-tna-impact-24-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62341-resultats-de-pro-wrestling-evolution-du-20-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62364-resultats-de-la-finale-de-la-goddesses-of-stardom-tag-league-2026",
    "https://www.catch-newz.com/aew/newz/62362-le-contrat-de-kazuchika-okada-avec-laew-se-termine-bientot",
    "https://www.catch-newz.com/international/newz/62344-preview-roh-du-24-decembre-2026",
@@ -1633,12 +1648,7 @@
    "https://www.catch-newz.com/wwe/newz/62054-la-superfan-de-bayley-prend-sa-retraite",
    "https://www.catch-newz.com/aew/newz/61982-preview-aew-collision-12-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62042-resultats-de-roh-du-10-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62039-carte-de-cmll-sabado-de-coliseo-du-12-decembre-2026",
-   "https://www.catch-newz.com/wwe/newz/62046-wwe-wrestlepalooza-tiffany-stratton-repart-de-perth-championne-grace-a-laide-de-blake-monroe",
-   "https://www.catch-newz.com/wwe/newz/62043-wwe-wrestlepalooza-le-demon-finn-balor-obtient-la-victoire-face-a-son-rival-gunther",
-   "https://www.catch-newz.com/international/newz/62058-carte-de-invasion-indy-du-12-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62056-carte-de-tew-ccp-podcasting-wreck-the-halls",
-   "https://www.catch-newz.com/international/newz/62059-carte-de-pwk-game-over"
+   "https://www.catch-newz.com/international/newz/62039-carte-de-cmll-sabado-de-coliseo-du-12-decembre-2026"
   ]
  },
  "diag": {
