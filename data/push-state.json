@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T02:44:35.046Z",
+ "at": "2026-12-25T10:07:26.330Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/61993-tout-est-en-pause-pour-oba-femi-a-la-wwe": "2026-12-11",
@@ -449,26 +449,10 @@
   "a:https://www.catch-newz.com/wwe/newz/62334-kelani-jordan-revele-les-conseils-de-john-cena-apres-le-john-cena-classic": "2026-12-25",
   "a:https://www.catch-arena.com/logan-paul-denonce-les-fans-qui-traquent-ses-vols-prives-avant-raw/": "2026-12-25",
   "a:https://www.catch-arena.com/le-contrat-de-kazuchika-okada-avec-aew-arrive-bientot-a-expiration/": "2026-12-25",
-  "a:https://www.catch-arena.com/logan-paul-prepare-un-retour-spectaculaire-en-wwe-apres-sa-chirurgie-au-triceps/": "2026-12-25"
+  "a:https://www.catch-arena.com/logan-paul-prepare-un-retour-spectaculaire-en-wwe-apres-sa-chirurgie-au-triceps/": "2026-12-25",
+  "a:https://www.catch-newz.com/aew/newz/62362-le-contrat-de-kazuchika-okada-avec-laew-se-termine-bientot": "2026-12-25",
+  "a:https://www.catch-newz.com/international/resultats/62363-resultats-du-jour-11-de-la-goddesses-of-stardom-tag-league-2026": "2026-12-25",
+  "a:https://www.catch-newz.com/aew/resultats/62366-resultats-de-roh-du-24-decembre-2026": "2026-12-25"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 7 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "7 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 4 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "4 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }
