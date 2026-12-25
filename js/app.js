@@ -119,7 +119,9 @@ function parse() {
 // mode TCCCG « collant » : on reste en noir et doré en passant par le profil, les paramètres ou les trophées
 let tgMode = false;
 const TG_KEEP = { profile: 1, settings: 1, editprofile: 1, trophies: 1 };
-const tgOn = () => !!S.user && (route.name === "tccg" || (tgMode && !!TG_KEEP[route.name] && (!route.uid || !S.user || route.uid === S.user.uid)));
+// TCC Deck (25 déc., 2e version) : dans le cadre du TCCCG (en-tête avec les ressources, barre du bas du TCCCG), seulement pour le modo
+const deckTg = () => route.name === "deck" && !!S.realAdmin;
+const tgOn = () => !!S.user && (route.name === "tccg" || deckTg() || (tgMode && !!TG_KEEP[route.name] && (!route.uid || !S.user || route.uid === S.user.uid)));
 ACT.editmode = () => {
   if (!S.realAdmin) return;
   S.isAdmin = !S.isAdmin; lsSet("ctv.edit", S.isAdmin ? "1" : null);
@@ -131,7 +133,7 @@ function onRoute() {
   routeSubs.forEach(u => u()); routeSubs = []; dirty = false;
   const prevName = route.name;
   route = parse();
-  if (route.name === "tccg") tgMode = true; else if (!TG_KEEP[route.name]) tgMode = false;
+  if (route.name === "tccg" || route.name === "deck") tgMode = true; else if (!TG_KEEP[route.name]) tgMode = false;
   if (route.name !== "search" || prevName !== "search") searchFocused = false;
   if (NEEDS_USER[route.name] && !S.user) {
     if (S.authReady) { if (route.name === "chat" || route.name === "conv") toast("Connecte-toi pour discuter"); location.replace("#/connexion"); return; }
@@ -193,9 +195,8 @@ function render() {
   document.body.classList.toggle("wide", route.name === "home");
   document.body.classList.toggle("tccg", tgOn());
   document.body.classList.toggle("univ", route.name === "univers" && univOn()); // mode Univers : plein écran, sa propre barre latérale
-  document.body.classList.toggle("tgfull", (route.name === "tccg" && route.tab === "combat") || !!document.querySelector(".tsum2, .ttrain")); // combat : barres cachées
-  document.body.classList.toggle("tdeck", route.name === "deck"); // TCC Deck (25 déc.) : son thème ; en match, plein écran
-  document.body.classList.toggle("dkfull", route.name === "deck" && route.a === "match");
+  document.body.classList.toggle("tgfull", (route.name === "tccg" && route.tab === "combat") || (route.name === "deck" && route.a === "match" && !!S.dk && !!S.dk.M && (S.dk.M.phase === "play" || S.dk.M.phase === "pend")) || !!document.querySelector(".tsum2, .ttrain")); // combat : barres cachées
+  document.body.classList.toggle("tdeck", route.name === "deck"); // TCC Deck (25 déc.)
   let h = "";
   const waiting = NEEDS_USER[route.name] && !S.user;
   if (waiting) h = '<p class="empty">Chargement…</p>';
@@ -285,7 +286,7 @@ function updateHeader() {
     if (tg) { if (!top.dataset.tv) top.dataset.tv = top.innerHTML; top.innerHTML = tccgTop(); }
     else if (top.dataset.tv) { top.innerHTML = top.dataset.tv; delete top.dataset.tv; }
   }
-  if (nav && tg) { const np = tcgPending(); nav.innerHTML = TNAV.map(x => '<a class="bn' + (navTab(route.tab) === x[0] ? " on" : "") + '" href="#/tccg' + (x[0] ? "/" + x[0] : "") + '"><span class="bni">' + TICON[x[2]] + (x[0] === "echange" && np ? '<i class="bdot">' + np + "</i>" : "") + "</span><small>" + x[1] + "</small></a>").join(""); }
+  if (nav && tg) { const np = tcgPending(); nav.innerHTML = TNAV.map(x => '<a class="bn' + ((route.name === "deck" ? "match" : navTab(route.tab)) === x[0] ? " on" : "") + '" href="#/tccg' + (x[0] ? "/" + x[0] : "") + '"><span class="bni">' + TICON[x[2]] + (x[0] === "echange" && np ? '<i class="bdot">' + np + "</i>" : "") + "</span><small>" + x[1] + "</small></a>").join(""); }
   else if (nav) nav.innerHTML = NAV.map(x => {
     const badge = x[0] === "chat" ? n : x[0] === "members" ? soc : 0, pdot = x[0] === "me" && S.user && pnNew();
     const href = x[0] === "me" && !S.user ? "#/connexion" : x[1];

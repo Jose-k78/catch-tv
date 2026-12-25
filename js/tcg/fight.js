@@ -77,6 +77,8 @@ export function matchView(sub) {
   const d = me(), tab = sub === "membres" ? "membres" : "";
   let h = '<section class="tccghead"><h1>Match</h1><small>Monte sur le ring quand tu veux</small></section>' + resumeBox() +
     '<button class="tquick" data-act="tcgprep" data-k="quick"><b>⚡ MATCH RAPIDE</b><small>Un adversaire au hasard, une IA moins forte · petits gains : argent, objets, équipement, parfois une carte</small></button>' +
+    // TCC Deck (25 déc.) : le jeu à deck, dans le cadre du TCCCG (modo seulement au début)
+    (S.realAdmin ? '<a class="tquick tdkq" href="#/deck"><b>🃏 TCC DECK</b><small>Ton deck de 20 cartes TCCCG · 2 tombés sur 3 · gimmicks et médailles à gagner</small></a>' : "") +
     '<nav class="tsub"><a class="' + (tab ? "" : "on") + '" href="#/tccg/match">🎲 Catcheurs au hasard</a><a class="' + (tab ? "on" : "") + '" href="#/tccg/match/membres">👥 Contre les membres</a></nav>';
   if (tab === "membres") {
     const L = (S.tcgAll || []).filter(o => o.uid !== (S.user && S.user.uid) && Object.keys(o.cards || {}).length >= 1);

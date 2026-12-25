@@ -315,6 +315,13 @@ admin (modérateur) `gYOlkXsJc3WedSykoBNyeWg2ELx1`.
   - Données : Firestore `tdeck/{uid}` (règles v14) = { name, deck { n, p, ty, loan, c: [entrées], b: [banc] }, wk { id = lundi de la semaine, pts, w, l },
     tot { w, l }, rw { d, n, l } } ; entrée = { i: iid de l'exemplaire TCCCG, c, r, lv, st: "5 stats" } (copie figée pour les adversaires) ou { a: id action } ;
     `B.tdeckGet` / `tdeckSave` / `tdeckList` (firebase + démo). Match en cours sur le téléphone `ctv.deck.m.<uid>` (« Reprendre »).
+  - **2e version de l'interface** (25 déc. au soir, demande de Jose « plus dynamique et proche du TCCCG ») : `#/deck` s'affiche DANS le cadre du TCCCG
+    (`deckTg` de app.js → `body.tccg`, en-tête `tccgTop`, barre `TNAV` avec Match allumé, `body.tgfull` pendant le match) ; bouton `.tquick.tdkq`
+    « TCC DECK » dans Match (fight.js, modo seulement) ; vraies cartes TCCCG (`cardHTML`) dans l'accueil (éventail `.dkfan`) et la construction (`.dkpc`) ;
+    match = arène `.tbat.dkarena` (cartes `.dkc` au cadre métal par rareté, `.dkring`, `.dkhand`, `.dkmid` écran géant) ; intro 3-2-1 + cloche (`intro`,
+    `K.intro`), bandeaux `banner()` dans `#dkfxl` (hors de #app), effets d'après `M.fx` dans `afterRender` (élan `.dklunge-*`, `.dkhit`, `.dkquake`, Phaser
+    `burst` / `flash` / `confetti` / `fireworks`, `SFX`), IA une action toutes les 0,85 s (`aiRun`, 1,3 s en début de tour). CSS : bloc « TCC Deck (25 déc. ;
+    2e version…) » à la fin de style.css (couleurs Design B). « Animations simples » (`ctv.tgfx`) coupe les animations.
   - Récompenses (`pay`) : victoire Rookie 20 / Pro 40 / Légende et membres 70 gimmicks, médaille d'un catcheur adverse dès Pro, objet d'éveil
     (30 %) en Légende / membres ; 5 victoires et 5 défaites (5 gimmicks) récompensées par jour ; points de la semaine 1 / 2 / 3. Abandon = défaite
     sans rien. Deck de prêt (`loanDeck`) si moins de 8 catcheurs dans la partie TCCCG. Tests : /tmp/claude-0/t/tdeck.cjs, tdk2.cjs, dksim.cjs.

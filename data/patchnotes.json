@@ -2,6 +2,18 @@
  "updated": "2026-12-25",
  "items": [
   {
+   "id": "2026-12-25-tcc-deck-v2",
+   "d": "2026-12-25",
+   "mod": true,
+   "t": "TCC Deck : nouvelle interface façon TCCCG",
+   "txt": [
+    "🏟️ TCC Deck s’ouvre maintenant dans le TCCCG : même en-tête avec tes ressources, même barre du bas (onglet Match), mêmes couleurs « Dans l’arène ». Dans Match, un gros bouton « TCC DECK » y mène aussi.",
+    "🃏 Tes catcheurs s’affichent avec leurs vraies cartes TCCCG (accueil du jeu, construction du deck), et ton deck est montré en éventail.",
+    "🔔 Le match se joue sur le ring en plein écran : décompte 3-2-1 et cloche au début, bandeaux « À toi ! », « Tombé 2 », « FINISHER ! », coups bas et décompte à l’extérieur annoncés en grand.",
+    "💥 Plus vivant : le catcheur qui frappe s’élance, celui qui encaisse tremble, le ring tremble sur un finisher, étincelles, sons du TCCCG, cartes qui arrivent dans ta main, confettis et feu d’artifice à la victoire. Le réglage « Animations simples » du TCCCG calme tout ça."
+   ]
+  },
+  {
    "id": "2026-12-25-tcc-deck",
    "d": "2026-12-25",
    "mod": true,
