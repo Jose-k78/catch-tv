@@ -1,27 +1,7 @@
 {
- "at": "2026-12-24T22:09:18.880Z",
+ "at": "2026-12-25T02:44:35.046Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/61984-logan-paul-bronson-etait-lun-des-meilleurs-dentre-nous": "2026-12-10",
-  "a:https://www.catch-newz.com/wwe/newz/61983-la-rivalite-ethan-page-chad-gable-une-bouffee-dair-frais": "2026-12-10",
-  "a:https://www.catch-newz.com/aew/newz/61982-preview-aew-collision-12-decembre-2026": "2026-12-10",
-  "a:https://www.catch-newz.com/wwe/newz/61978-cody-rhodes-et-baron-corbin-vont-saffronter-a-smackdown-daustralie": "2026-12-10",
-  "a:https://www.catch-newz.com/wwe/newz/61976-wwe-wrestlepalooza-2026-heure-et-chaine-pour-regarder-le-show-en-direct": "2026-12-10",
-  "a:https://www.catch-newz.com/international/resultats/61968-resultats-du-jour-13-de-la-njpw-world-tag-league-2026": "2026-12-10",
-  "a:https://www.catch-newz.com/international/resultats/61973-resultats-du-jour-1-de-la-goddesses-of-stardom-tag-league-2026": "2026-12-10",
-  "a:https://www.voxcatch.fr/2026/12/10/resultats-aew-dynamite-winter-is-coming-9-decembre-2026/": "2026-12-10",
-  "a:https://www.catch-arena.com/terri-runnels-ancienne-star-de-la-wwe-interrogee-apres-la-mort-tragique-de-son-petit-fils/": "2026-12-10",
-  "a:https://www.catch-arena.com/aew-dynamite-rend-hommage-a-jim-ross-avec-sting-et-mick-foley-a-okc/": "2026-12-10",
-  "a:https://www.catch-newz.com/aew/resultats/61977-aew-dynamite-special-winter-is-coming-9-decembre-2026": "2026-12-10",
-  "a:https://www.catch-newz.com/wwe/resultats/61981-wwe-main-event-9-decembre-2026": "2026-12-10",
-  "a:https://www.catch-arena.com/rhea-ripley-dement-avec-humour-les-rumeurs-de-grossesse-pendant-sa-convalescence/": "2026-12-10",
-  "ple:NJPW:2026-12-10": "2026-12-10",
-  "ple:Stardom:2026-12-10": "2026-12-10",
-  "poll:p-20261210-darkstate-trios": "2026-12-10",
-  "poll:p-20261210-hardys-tna": "2026-12-10",
-  "poll:p-20261210-dream-nakano-ripley": "2026-12-10",
-  "poll:p-20261210-babies": "2026-12-10",
-  "story:terry-funk-nwa-1975": "2026-12-10",
   "a:https://www.catch-newz.com/wwe/newz/61993-tout-est-en-pause-pour-oba-femi-a-la-wwe": "2026-12-11",
   "a:https://www.catch-newz.com/wwe/newz/61989-rhea-ripley-fait-le-point-sur-son-retour-a-la-wwe": "2026-12-11",
   "a:https://www.catch-newz.com/wwe/newz/61979-la-prevente-de-wwe-raw-2027-a-montreal-est-lancee": "2026-12-11",
@@ -465,7 +445,11 @@
   "a:https://www.catch-arena.com/austin-creed-espere-voir-tyler-breeze-signer-en-aew-apres-ses-debuts-en-roh/": "2026-12-24",
   "a:https://www.catch-arena.com/chelsea-green-operee-paige-pressentie-pour-defier-tiffany-stratton-a-smackdown/": "2026-12-24",
   "a:https://www.catch-arena.com/mercedes-mone-lance-un-defi-a-toutes-les-catcheuses-avant-aew-revolution/": "2026-12-24",
-  "fr:2026-12-24": "2026-12-24"
+  "fr:2026-12-24": "2026-12-24",
+  "a:https://www.catch-newz.com/wwe/newz/62334-kelani-jordan-revele-les-conseils-de-john-cena-apres-le-john-cena-classic": "2026-12-25",
+  "a:https://www.catch-arena.com/logan-paul-denonce-les-fans-qui-traquent-ses-vols-prives-avant-raw/": "2026-12-25",
+  "a:https://www.catch-arena.com/le-contrat-de-kazuchika-okada-avec-aew-arrive-bientot-a-expiration/": "2026-12-25",
+  "a:https://www.catch-arena.com/logan-paul-prepare-un-retour-spectaculaire-en-wwe-apres-sa-chirurgie-au-triceps/": "2026-12-25"
  },
  "pend": {
   "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
@@ -476,6 +460,14 @@
     "url": "#/",
     "tag": "art",
     "short": "7 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "📰 4 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "4 nouvelles infos"
    }
   ]
  }
