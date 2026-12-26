@@ -1,6 +1,25 @@
 {
- "at": "2026-12-26T08:57:59.871Z",
+ "at": "2026-12-26T15:37:09.251Z",
  "items": [
+  {
+   "t": "Preview : AEW Collision du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-26",
+   "tags": [
+    "AEW",
+    "Collision"
+   ]
+  },
+  {
+   "t": "Athena dépasse le règne de Hulk Hogan",
+   "u": "https://www.catch-newz.com/aew/newz/62382-athena-depasse-le-regne-de-hulk-hogan",
+   "s": "Catch-Newz",
+   "d": "2026-12-26",
+   "tags": [
+    "AEW"
+   ]
+  },
   {
    "t": "Preview : AAA Guerra De Titanes du 26 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62374-preview-aaa-guerra-de-titanes-26-decembre-2026",
@@ -22,20 +41,20 @@
    ]
   },
   {
-   "t": "Aaron Wolf souffre d’une déchirure musculaire avant Wrestle Kingdom 21",
-   "u": "https://www.catch-newz.com/international/newz/62380-aaron-wolf-souffre-dune-dechirure-musculaire-avant-wrestle-kingdom-21",
-   "s": "Catch-Newz",
-   "d": "2026-12-26",
-   "tags": [
-    "NJPW"
-   ]
-  },
-  {
    "t": "Carte de Sendai Girls Pro Wrestling du 26 décembre 2026",
    "u": "https://www.catch-newz.com/international/newz/62386-carte-de-sendai-girls-pro-wrestling-du-26-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-26",
    "tags": []
+  },
+  {
+   "t": "WWE : Alexa Bliss et Austin Theory débattent des meilleurs visages en musique",
+   "u": "https://www.catch-arena.com/wwe-alexa-bliss-et-austin-theory-debattent-des-meilleurs-visages-en-musique/",
+   "s": "Catch Arena",
+   "d": "2026-12-26",
+   "tags": [
+    "WWE"
+   ]
   },
   {
    "t": "Kazuchika Okada proche de la fin de son contrat AEW, WWE en embuscade",
@@ -65,6 +84,15 @@
    "tags": [
     "WWE",
     "TNA"
+   ]
+  },
+  {
+   "t": "Aaron Wolf souffre d’une déchirure musculaire avant Wrestle Kingdom 21",
+   "u": "https://www.catch-newz.com/international/newz/62380-aaron-wolf-souffre-dune-dechirure-musculaire-avant-wrestle-kingdom-21",
+   "s": "Catch-Newz",
+   "d": "2026-12-26",
+   "tags": [
+    "NJPW"
    ]
   },
   {
@@ -251,16 +279,6 @@
    "d": "2026-12-25",
    "tags": [
     "AEW"
-   ]
-  },
-  {
-   "t": "Preview : AEW Collision du 26 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-25",
-   "tags": [
-    "AEW",
-    "Collision"
    ]
   },
   {
@@ -529,20 +547,6 @@
     "WWE",
     "SmackDown"
    ]
-  },
-  {
-   "t": "Résultats de Pro Wrestling HEAT UP GeneRumble - Nagoya Final 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62342-resultats-de-pro-wrestling-heat-up-generumble-nagoya-final-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-24",
-   "tags": []
-  },
-  {
-   "t": "Rhea Ripley confirme qu'elle n'est pas dans GTA 6",
-   "u": "https://www.catch-newz.com/culture/gaming/61988-rhea-ripley-confirme-quelle-nest-pas-dans-gta-6",
-   "s": "Catch-Newz",
-   "d": "2026-12-24",
-   "tags": []
   }
  ],
  "yt": {
@@ -1335,13 +1339,15 @@
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/wwe/resultats/62371-wwe-smackdown-25-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/62225-preview-wwe-smackdown-25-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62382-athena-depasse-le-regne-de-hulk-hogan",
    "https://www.catch-newz.com/wwe/newz/62374-preview-aaa-guerra-de-titanes-26-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62367-preview-roh-du-31-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62366-resultats-de-roh-du-24-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62348-resultats-de-roh-du-17-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62380-aaron-wolf-souffre-dune-dechirure-musculaire-avant-wrestle-kingdom-21",
    "https://www.catch-newz.com/international/newz/62386-carte-de-sendai-girls-pro-wrestling-du-26-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62380-aaron-wolf-souffre-dune-dechirure-musculaire-avant-wrestle-kingdom-21",
    "https://www.catch-newz.com/international/newz/62387-carte-de-tjpw-year-end-party-2026",
    "https://www.catch-newz.com/international/newz/62385-carte-de-gleat-ver-35",
    "https://www.catch-newz.com/international/newz/62384-carte-de-ice-ribbon-1536",
@@ -1359,7 +1365,6 @@
    "https://www.catch-newz.com/international/resultats/62364-resultats-de-la-finale-de-la-goddesses-of-stardom-tag-league-2026",
    "https://www.catch-newz.com/aew/newz/62362-le-contrat-de-kazuchika-okada-avec-laew-se-termine-bientot",
    "https://www.catch-newz.com/international/newz/62344-preview-roh-du-24-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
    "https://www.catch-newz.com/international/resultats/62365-resultats-de-gfw-midnight-girlfight-pajamas-piledrivers",
    "https://www.catch-newz.com/international/resultats/62363-resultats-du-jour-11-de-la-goddesses-of-stardom-tag-league-2026",
    "https://www.catch-newz.com/international/newz/62360-preview-mlw-fusion-du-24-decembre-2026",
@@ -1631,15 +1636,14 @@
    "https://www.catch-newz.com/wwe/newz/62049-lapres-wrestlepalooza-seth-rollins-et-cm-punk-echangent-un-baiser",
    "https://www.catch-newz.com/wwe/newz/62048-wwe-wrestlepalooza-les-veterans-seth-rollins-et-cm-punk-depasses-par-946",
    "https://www.catch-newz.com/wwe/newz/62037-wwe-wrestlepalooza-chad-gable-recupere-sa-ceinture-intercontinentale-apres-une-prestation-surhumaine",
-   "https://www.catch-newz.com/wwe/resultats/62033-wwe-wrestlepalooza-2026",
-   "https://www.catch-newz.com/international/newz/62057-carte-de-gcw-deck-the-halls-with-light-tubes"
+   "https://www.catch-newz.com/wwe/resultats/62033-wwe-wrestlepalooza-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
+  "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
   "VOXcatch": "7 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "5 nouvelles vidéos",
+  "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
