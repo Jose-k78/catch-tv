@@ -1,22 +1,7 @@
 {
- "at": "2026-12-26T19:41:48.238Z",
+ "at": "2026-12-26T23:29:59.101Z",
  "sa": true,
  "sent": {
-  "a:https://www.catch-newz.com/wwe/newz/62014-countdown-to-wwe-wrestlepalooza-2026": "2026-12-12",
-  "a:https://www.catch-newz.com/international/resultats/62028-resultats-du-jour-15-de-la-njpw-world-tag-league-2026": "2026-12-12",
-  "a:https://www.voxcatch.fr/2026/12/12/resultats-wwe-wrestlepalooza-2026/": "2026-12-12",
-  "a:https://www.catch-arena.com/stephanie-mcmahon-obtient-sa-ceinture-violette-en-brazilian-jiu-jitsu/": "2026-12-12",
-  "a:https://www.catch-arena.com/cody-rhodes-affronte-baron-corbin-ce-vendredi-lors-de-wwe-smackdown/": "2026-12-12",
-  "a:https://www.catch-arena.com/aew-revolutionne-le-calendrier-wwe-pourrait-avancer-lannonce-de-summerslam-2027/": "2026-12-12",
-  "a:https://www.catch-newz.com/international/newz/62025-carte-de-cmll-viernes-espectacular-du-11-decembre-2026": "2026-12-12",
-  "ple:WWE:2026-12-12": "2026-12-12",
-  "ple:Marigold:2026-12-12": "2026-12-12",
-  "pick:WWE:2026-12-12": "2026-12-12",
-  "poll:p-20261212-worlds-end-ladder": "2026-12-12",
-  "poll:p-20261212-cody-challenger": "2026-12-12",
-  "poll:p-20261212-oba-femi": "2026-12-12",
-  "story:armageddon-1999-hhh-vince": "2026-12-12",
-  "fd:WWE:2026-12-12": "2026-12-12",
   "a:https://www.catch-newz.com/wwe/resultats/62050-wwe-nxt-tlc-2026": "2026-12-13",
   "a:https://www.catch-newz.com/wwe/newz/62049-lapres-wrestlepalooza-seth-rollins-et-cm-punk-echangent-un-baiser": "2026-12-13",
   "a:https://www.catch-newz.com/wwe/newz/62048-wwe-wrestlepalooza-les-veterans-seth-rollins-et-cm-punk-depasses-par-946": "2026-12-13",
@@ -429,7 +414,34 @@
   "a:https://www.catch-arena.com/le-great-khali-soutient-le-bjp-en-inde-malgre-linterdiction-des-etrangers-dans-les-manifestations/": "2026-12-26",
   "a:https://www.catch-arena.com/jbl-estime-que-matt-et-jeff-hardy-finiront-leur-carriere-a-la-wwe/": "2026-12-26",
   "a:https://www.catch-arena.com/kyle-fletcher-explique-comment-la-blessure-de-will-ospreay-a-bouleverse-ses-plans-en-aew/": "2026-12-26",
-  "a:https://www.catch-arena.com/shiloh-hill-surpris-par-lambiance-et-la-creativite-backstage-de-nxt/": "2026-12-26"
+  "a:https://www.catch-arena.com/shiloh-hill-surpris-par-lambiance-et-la-creativite-backstage-de-nxt/": "2026-12-26",
+  "a:https://www.catch-newz.com/wwe/newz/62393-logan-paul-rejette-la-faute-sur-la-wwe-pour-le-retard-de-son-retour": "2026-12-27",
+  "a:https://www.catch-newz.com/aew/newz/62372-un-gros-programme-pour-aew-dynamite-du-vendredi-1er-janvier-2027": "2026-12-27",
+  "a:https://www.catch-newz.com/international/newz/62390-le-depart-de-mustafa-ali-a-la-tna-etait-inconnu": "2026-12-27",
+  "a:https://www.catch-newz.com/wwe/newz/62388-jacy-jayne-entre-dans-lhistoire-avec-son-championnat-united-states": "2026-12-27",
+  "a:https://www.catch-newz.com/wwe/newz/62389-hornswoggle-de-retour-a-smackdown-du-25-decembre": "2026-12-27",
+  "a:https://www.catch-newz.com/international/resultats/62400-resultats-de-cmll-funcion-especial-de-navidad-2026": "2026-12-27",
+  "a:https://www.catch-newz.com/international/newz/62403-carte-de-cmll-sabado-de-coliseo-du-26-decembre-2026": "2026-12-27",
+  "pick:AAA:2026-12-26": "2026-12-27"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 7 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "7 nouvelles infos"
+   },
+   {
+    "cat": "info",
+    "title": "🎯 Pronostics de Guerra de Titanes — 2e partie",
+    "body": "Derniers instants : fermeture à 01 h 00 (heure de Paris)",
+    "url": "#/pronostic/AAA/2026-12-26",
+    "tag": "pick",
+    "short": "🎯 Pronostics de Guerra de Titanes — 2e partie"
+   }
+  ]
+ }
 }
