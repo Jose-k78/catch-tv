@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T02:45:50.871Z",
+ "at": "2026-12-27T09:59:50.171Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/resultats/62050-wwe-nxt-tlc-2026": "2026-12-13",
@@ -424,34 +424,13 @@
   "a:https://www.catch-newz.com/international/newz/62403-carte-de-cmll-sabado-de-coliseo-du-26-decembre-2026": "2026-12-27",
   "pick:AAA:2026-12-26": "2026-12-27",
   "a:https://www.catch-arena.com/les-good-brothers-anciens-champions-par-equipes-de-raw-pourraient-revenir-a-tna/": "2026-12-27",
-  "a:https://www.catch-arena.com/tony-khan-revele-que-le-match-ospreay-vs-omega-etait-prevu-depuis-des-annees/": "2026-12-27"
+  "a:https://www.catch-arena.com/tony-khan-revele-que-le-match-ospreay-vs-omega-etait-prevu-depuis-des-annees/": "2026-12-27",
+  "a:https://www.catch-newz.com/aew/newz/62397-swerve-strickland-va-revenir-bientot-suite-a-sa-blessure-de-worlds-end": "2026-12-27",
+  "a:https://www.catch-arena.com/death-riders-battent-the-cut-lors-daew-collision-holiday-bash/": "2026-12-27",
+  "a:https://www.catch-newz.com/wwe/resultats/62407-wwe-holiday-tour-a-new-york-26-decembre-2026": "2026-12-27",
+  "a:https://www.catch-newz.com/wwe/resultats/62396-aaa-guerra-de-titanes-26-decembre-2026": "2026-12-27",
+  "a:https://www.catch-newz.com/aew/resultats/62395-aew-collision-26-decembre-2026": "2026-12-27",
+  "ple:Stardom:2026-12-27": "2026-12-27"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 7 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "7 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "🎯 Pronostics de Guerra de Titanes — 2e partie",
-    "body": "Derniers instants : fermeture à 01 h 00 (heure de Paris)",
-    "url": "#/pronostic/AAA/2026-12-26",
-    "tag": "pick",
-    "short": "🎯 Pronostics de Guerra de Titanes — 2e partie"
-   },
-   {
-    "cat": "info",
-    "title": "📰 2 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "2 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }

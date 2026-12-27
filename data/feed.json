@@ -1,6 +1,15 @@
 {
- "at": "2026-12-27T02:45:50.819Z",
+ "at": "2026-12-27T09:59:50.133Z",
  "items": [
+  {
+   "t": "Swerve Strickland va revenir ''bientôt'' suite à sa blessure de Worlds End",
+   "u": "https://www.catch-newz.com/aew/newz/62397-swerve-strickland-va-revenir-bientot-suite-a-sa-blessure-de-worlds-end",
+   "s": "Catch-Newz",
+   "d": "2026-12-27",
+   "tags": [
+    "AEW"
+   ]
+  },
   {
    "t": "Un gros programme pour AEW Dynamite du vendredi 1er janvier 2027",
    "u": "https://www.catch-newz.com/aew/newz/62372-un-gros-programme-pour-aew-dynamite-du-vendredi-1er-janvier-2027",
@@ -12,18 +21,21 @@
    ]
   },
   {
-   "t": "Et les 100 derniers commentaires...",
-   "u": "https://www.catch-newz.com/newz/11984-100-derniers-commentaires-sur-catch-newz",
-   "s": "Catch-Newz",
-   "d": "2026-12-27",
-   "tags": []
-  },
-  {
    "t": "Carte de 2AW Grand Slam in Chiba du 27 décembre 2026",
    "u": "https://www.catch-newz.com/international/newz/62405-carte-de-2aw-grand-slam-in-chiba-du-27-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-27",
    "tags": []
+  },
+  {
+   "t": "Death Riders battent The Cut lors d’AEW Collision Holiday Bash",
+   "u": "https://www.catch-arena.com/death-riders-battent-the-cut-lors-daew-collision-holiday-bash/",
+   "s": "Catch Arena",
+   "d": "2026-12-27",
+   "tags": [
+    "AEW",
+    "Collision"
+   ]
   },
   {
    "t": "Les Good Brothers, anciens champions par équipes de Raw, pourraient revenir à TNA",
@@ -44,6 +56,13 @@
    "tags": [
     "WWE"
    ]
+  },
+  {
+   "t": "Et les 100 derniers commentaires...",
+   "u": "https://www.catch-newz.com/newz/11984-100-derniers-commentaires-sur-catch-newz",
+   "s": "Catch-Newz",
+   "d": "2026-12-27",
+   "tags": []
   },
   {
    "t": "Logan Paul rejette la faute sur la WWE pour le retard de son retour",
@@ -117,6 +136,35 @@
    "d": "2026-12-27",
    "tags": [
     "CMLL"
+   ]
+  },
+  {
+   "t": "Résultats de WWE Holiday Tour à New York du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62407-wwe-holiday-tour-a-new-york-26-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-26",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Résultats et streaming de AAA Guerra de Titanes du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62396-aaa-guerra-de-titanes-26-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-26",
+   "tags": [
+    "WWE",
+    "AAA"
+   ]
+  },
+  {
+   "t": "Résultats de AEW Collision du 26 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/resultats/62395-aew-collision-26-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-26",
+   "tags": [
+    "AEW",
+    "Collision"
    ]
   },
   {
@@ -472,16 +520,6 @@
    ]
   },
   {
-   "t": "Résultats de TNA Impact du 24 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-24",
-   "tags": [
-    "TNA",
-    "Impact"
-   ]
-  },
-  {
    "t": "AEW Dynamite Holiday Bash du 23 décembre : Konosuke Takeshita met en garde MJF, Mustafa Ali rejoint FTR",
    "u": "https://www.voxcatch.fr/2026/12/24/aew-dynamite-holiday-bash-du-23-decembre-konosuke-takeshita-met-en-garde-mjf-mustafa-ali-rejoint-ftr/",
    "s": "VOXcatch",
@@ -492,52 +530,13 @@
    ]
   },
   {
-   "t": "Résultats de ROH du 24 décembre 2026",
-   "u": "https://www.catch-newz.com/aew/resultats/62366-resultats-de-roh-du-24-decembre-2026",
+   "t": "Résultats de TNA Impact du 24 décembre 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-24",
    "tags": [
-    "AEW",
-    "ROH"
-   ]
-  },
-  {
-   "t": "Bully Ray s’inquiète du booking de GUNTHER et de sa perte d’aura à la WWE",
-   "u": "https://www.catch-arena.com/bully-ray-sinquiete-du-booking-de-gunther-et-de-sa-perte-daura-a-la-wwe/",
-   "s": "Catch Arena",
-   "d": "2026-12-24",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Sol Ruca première participante annoncée pour le ladder match féminin à Raw",
-   "u": "https://www.catch-arena.com/sol-ruca-premiere-participante-annoncee-pour-le-ladder-match-feminin-a-raw/",
-   "s": "Catch Arena",
-   "d": "2026-12-24",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Austin Creed espère voir Tyler Breeze signer en AEW après ses débuts en ROH",
-   "u": "https://www.catch-arena.com/austin-creed-espere-voir-tyler-breeze-signer-en-aew-apres-ses-debuts-en-roh/",
-   "s": "Catch Arena",
-   "d": "2026-12-24",
-   "tags": [
-    "AEW",
-    "ROH"
-   ]
-  },
-  {
-   "t": "Chelsea Green opérée, Paige pressentie pour défier Tiffany Stratton à SmackDown",
-   "u": "https://www.catch-arena.com/chelsea-green-operee-paige-pressentie-pour-defier-tiffany-stratton-a-smackdown/",
-   "s": "Catch Arena",
-   "d": "2026-12-24",
-   "tags": [
-    "WWE",
-    "SmackDown"
+    "TNA",
+    "Impact"
    ]
   }
  ],
@@ -1312,6 +1311,62 @@
     "id": "jEIHmvtvhlY",
     "t": "Tatum Paxley contre Nia Jax"
    }
+  ],
+  "AAA|PLE|2026-12-26": [
+   {
+    "id": "bep3uNITWT4",
+    "t": "Psycho Clown contre Pagano & El Carnicero"
+   },
+   {
+    "id": "me-Zlv88wKc",
+    "t": "La Catalina contre Flammer vs. La Hiedra"
+   },
+   {
+    "id": "k_2MuADfG3o",
+    "t": "La Parka contre Daga"
+   }
+  ],
+  "AEW|Collision|2026-12-26": [
+   {
+    "id": "3gRSgqeR_Ok",
+    "t": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta contre The Cut"
+   },
+   {
+    "id": "YgXKoKoWBTk",
+    "t": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta contre The Cut"
+   },
+   {
+    "id": "i_OUOpSy1kk",
+    "t": "Divine Dominion contre Queen Aminata & Thunder Rosa"
+   },
+   {
+    "id": "zIXfI5LxzZg",
+    "t": "Divine Dominion contre Queen Aminata & Thunder Rosa"
+   },
+   {
+    "id": "LiA7aHECPBY",
+    "t": "The Rascalz contre The Swirl"
+   },
+   {
+    "id": "bDUEXoPwJyA",
+    "t": "The Rascalz contre The Swirl"
+   },
+   {
+    "id": "O-8RWvOYkEI",
+    "t": "\"The Jet\" Kevin Knight contre Darius Martin"
+   },
+   {
+    "id": "VPGidrw6BMQ",
+    "t": "\"The Jet\" Kevin Knight contre Darius Martin"
+   },
+   {
+    "id": "t0E8SzhFFI8",
+    "t": "Clark Connors & David Finlay contre Kyle O'Reilly & Roderick Strong"
+   },
+   {
+    "id": "Q3hv-xMyiHo",
+    "t": "Clark Connors & David Finlay contre Kyle O'Reilly & Roderick Strong"
+   }
   ]
  },
  "rss": {
@@ -1323,14 +1378,18 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/aew/newz/62397-swerve-strickland-va-revenir-bientot-suite-a-sa-blessure-de-worlds-end",
    "https://www.catch-newz.com/wwe/resultats/62371-wwe-smackdown-25-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/62407-wwe-holiday-tour-a-new-york-26-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/62396-aaa-guerra-de-titanes-26-decembre-2026",
+   "https://www.catch-newz.com/aew/resultats/62395-aew-collision-26-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62372-un-gros-programme-pour-aew-dynamite-du-vendredi-1er-janvier-2027",
    "https://www.catch-newz.com/aew/newz/62353-preview-aew-collision-26-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/62374-preview-aaa-guerra-de-titanes-26-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
-   "https://www.catch-newz.com/newz/11984-100-derniers-commentaires-sur-catch-newz",
    "https://www.catch-newz.com/international/newz/62405-carte-de-2aw-grand-slam-in-chiba-du-27-decembre-2026",
    "https://www.catch-newz.com/international/newz/62403-carte-de-cmll-sabado-de-coliseo-du-26-decembre-2026",
+   "https://www.catch-newz.com/international/resultats/62375-tna-impact-24-decembre-2026",
+   "https://www.catch-newz.com/newz/11984-100-derniers-commentaires-sur-catch-newz",
    "https://www.catch-newz.com/wwe/newz/62393-logan-paul-rejette-la-faute-sur-la-wwe-pour-le-retard-de-son-retour",
    "https://www.catch-newz.com/culture/gossip/62392-dion-lennox-sest-fiance-pour-noel",
    "https://www.catch-newz.com/culture/gossip/62391-un-premier-enfant-pour-drew-kasper-et-sa-femme",
@@ -1618,19 +1677,15 @@
    "https://www.catch-newz.com/international/resultats/62081-resultats-de-sbw-xmas-kaos-2026",
    "https://www.catch-newz.com/international/resultats/62079-resultats-de-beyond-wrestling-open-series-258",
    "https://www.catch-newz.com/wwe/newz/62074-chad-gable-et-la-knight-sajoutent-au-programme-de-wwe-raw-du-14-decembre",
-   "https://www.catch-newz.com/wwe/newz/62073-trick-williams-challenge-damian-priest-pour-smackdown-le-18-decembre",
-   "https://www.catch-newz.com/international/newz/62036-la-gcw-debarque-sur-myaew-pour-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62072-jinsei-shinzaki-lhomme-le-plus-vieux-a-avoir-fait-un-450-splash",
-   "https://www.catch-newz.com/international/newz/62047-avery-styles-fera-ses-debuts-en-europe-a-la-bzw",
-   "https://www.catch-newz.com/wwe/newz/62064-izzi-dame-et-the-culling-cest-vraiment-termine"
+   "https://www.catch-newz.com/wwe/newz/62073-trick-williams-challenge-damian-priest-pour-smackdown-le-18-decembre"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
+  "Catch-Newz": "pas de flux RSS : 10 nouveaux articles lus sur la page d'accueil (10 liens)",
   "VOXcatch": "5 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "0 nouvelles vidéos",
-  "YouTube AEW": "0 nouvelles vidéos",
+  "YouTube WWE": "3 nouvelles vidéos",
+  "YouTube AEW": "10 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
