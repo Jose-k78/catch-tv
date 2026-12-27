@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T09:59:50.171Z",
+ "at": "2026-12-27T16:52:49.398Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/resultats/62050-wwe-nxt-tlc-2026": "2026-12-13",
@@ -430,7 +430,10 @@
   "a:https://www.catch-newz.com/wwe/resultats/62407-wwe-holiday-tour-a-new-york-26-decembre-2026": "2026-12-27",
   "a:https://www.catch-newz.com/wwe/resultats/62396-aaa-guerra-de-titanes-26-decembre-2026": "2026-12-27",
   "a:https://www.catch-newz.com/aew/resultats/62395-aew-collision-26-decembre-2026": "2026-12-27",
-  "ple:Stardom:2026-12-27": "2026-12-27"
+  "ple:Stardom:2026-12-27": "2026-12-27",
+  "a:https://www.catch-newz.com/wwe/newz/62411-le-programme-du-dernier-wwe-raw-de-2026-se-complete": "2026-12-27",
+  "a:https://www.catch-newz.com/aew/newz/62398-une-nouvelle-facon-de-regarder-laew-sur-myaew": "2026-12-27",
+  "a:https://www.catch-newz.com/wwe/newz/62394-preview-wwe-smackdown-1er-janvier-2027": "2026-12-27"
  },
  "pend": {}
 }
