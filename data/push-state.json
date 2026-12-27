@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T23:29:59.101Z",
+ "at": "2026-12-27T02:45:50.871Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/resultats/62050-wwe-nxt-tlc-2026": "2026-12-13",
@@ -422,7 +422,9 @@
   "a:https://www.catch-newz.com/wwe/newz/62389-hornswoggle-de-retour-a-smackdown-du-25-decembre": "2026-12-27",
   "a:https://www.catch-newz.com/international/resultats/62400-resultats-de-cmll-funcion-especial-de-navidad-2026": "2026-12-27",
   "a:https://www.catch-newz.com/international/newz/62403-carte-de-cmll-sabado-de-coliseo-du-26-decembre-2026": "2026-12-27",
-  "pick:AAA:2026-12-26": "2026-12-27"
+  "pick:AAA:2026-12-26": "2026-12-27",
+  "a:https://www.catch-arena.com/les-good-brothers-anciens-champions-par-equipes-de-raw-pourraient-revenir-a-tna/": "2026-12-27",
+  "a:https://www.catch-arena.com/tony-khan-revele-que-le-match-ospreay-vs-omega-etait-prevu-depuis-des-annees/": "2026-12-27"
  },
  "pend": {
   "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
@@ -441,6 +443,14 @@
     "url": "#/pronostic/AAA/2026-12-26",
     "tag": "pick",
     "short": "🎯 Pronostics de Guerra de Titanes — 2e partie"
+   },
+   {
+    "cat": "info",
+    "title": "📰 2 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "2 nouvelles infos"
    }
   ]
  }
