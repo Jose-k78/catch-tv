@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T01:33:13.118Z",
+ "at": "2026-12-28T08:45:28.741Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/62083-izzy-moreno-la-superfan-de-bayley-deplore-levolution-du-catch-feminin": "2026-12-14",
@@ -397,18 +397,8 @@
   "a:https://www.catch-newz.com/wwe/resultats/62421-wwe-holiday-tour-wilkes-barre-26-decembre-2026": "2026-12-27",
   "fr:2026-12-27": "2026-12-27",
   "a:https://www.catch-newz.com/international/newz/62432-les-good-brothers-bientot-a-la-tna": "2026-12-28",
-  "a:https://www.catch-arena.com/mjf-presente-aew-revolution-2027-comme-le-show-le-plus-important-de-la-federation/": "2026-12-28"
+  "a:https://www.catch-arena.com/mjf-presente-aew-revolution-2027-comme-le-show-le-plus-important-de-la-federation/": "2026-12-28",
+  "ple:Marigold:2026-12-28": "2026-12-28"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 2 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "2 nouvelles infos"
-   }
-  ]
- }
+ "pend": {}
 }

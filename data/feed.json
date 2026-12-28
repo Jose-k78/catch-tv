@@ -1,15 +1,6 @@
 {
- "at": "2026-12-28T01:33:13.062Z",
+ "at": "2026-12-28T08:45:28.696Z",
  "items": [
-  {
-   "t": "Les Good Brothers bientôt à la TNA ?",
-   "u": "https://www.catch-newz.com/international/newz/62432-les-good-brothers-bientot-a-la-tna",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "TNA"
-   ]
-  },
   {
    "t": "Preview : WWE NXT du 29 décembre 2026",
    "u": "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
@@ -41,6 +32,32 @@
    ]
   },
   {
+   "t": "Résultats du jour 5 de DG King Of Gate 2026",
+   "u": "https://www.catch-newz.com/international/resultats/62415-resultats-du-jour-5-de-dg-king-of-gate-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-28",
+   "tags": []
+  },
+  {
+   "t": "MJF présente AEW Revolution 2027 comme le show le plus important de la fédération",
+   "u": "https://www.catch-arena.com/mjf-presente-aew-revolution-2027-comme-le-show-le-plus-important-de-la-federation/",
+   "s": "Catch Arena",
+   "d": "2026-12-28",
+   "tags": [
+    "WWE",
+    "AEW"
+   ]
+  },
+  {
+   "t": "Les Good Brothers bientôt à la TNA ?",
+   "u": "https://www.catch-newz.com/international/newz/62432-les-good-brothers-bientot-a-la-tna",
+   "s": "Catch-Newz",
+   "d": "2026-12-28",
+   "tags": [
+    "TNA"
+   ]
+  },
+  {
    "t": "Carte de La Última Del 26 - Arena Azteca",
    "u": "https://www.catch-newz.com/international/newz/62430-carte-de-la-ultima-del-26-arena-azteca",
    "s": "Catch-Newz",
@@ -59,23 +76,6 @@
    "u": "https://www.catch-newz.com/international/resultats/62413-resultats-du-jour-4-de-dg-king-of-gate-2026",
    "s": "Catch-Newz",
    "d": "2026-12-28",
-   "tags": []
-  },
-  {
-   "t": "MJF présente AEW Revolution 2027 comme le show le plus important de la fédération",
-   "u": "https://www.catch-arena.com/mjf-presente-aew-revolution-2027-comme-le-show-le-plus-important-de-la-federation/",
-   "s": "Catch Arena",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE",
-    "AEW"
-   ]
-  },
-  {
-   "t": "Carte de Invasion Indy Noches De Locos X La Lucha du 27 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62429-carte-de-invasion-indy-noches-de-locos-x-la-lucha-du-27-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-27",
    "tags": []
   },
   {
@@ -126,6 +126,13 @@
    "tags": [
     "WWE"
    ]
+  },
+  {
+   "t": "Carte de Invasion Indy Noches De Locos X La Lucha du 27 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62429-carte-de-invasion-indy-noches-de-locos-x-la-lucha-du-27-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-27",
+   "tags": []
   },
   {
    "t": "MVP revient sur son embrouille avec Court Bauer et la MLW",
@@ -516,13 +523,6 @@
   {
    "t": "Carte de TJPW Year-End Party 2026",
    "u": "https://www.catch-newz.com/international/newz/62387-carte-de-tjpw-year-end-party-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-26",
-   "tags": []
-  },
-  {
-   "t": "Carte de GLEAT Ver.35",
-   "u": "https://www.catch-newz.com/international/newz/62385-carte-de-gleat-ver-35",
    "s": "Catch-Newz",
    "d": "2026-12-26",
    "tags": []
@@ -1327,7 +1327,6 @@
  "seen": {
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/wwe/resultats/62371-wwe-smackdown-25-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62432-les-good-brothers-bientot-a-la-tna",
    "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62421-wwe-holiday-tour-wilkes-barre-26-decembre-2026",
    "https://www.catch-newz.com/wwe/newz/62394-preview-wwe-smackdown-1er-janvier-2027",
@@ -1335,6 +1334,8 @@
    "https://www.catch-newz.com/wwe/resultats/62396-aaa-guerra-de-titanes-26-decembre-2026",
    "https://www.catch-newz.com/aew/resultats/62395-aew-collision-26-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62372-un-gros-programme-pour-aew-dynamite-du-vendredi-1er-janvier-2027",
+   "https://www.catch-newz.com/international/resultats/62415-resultats-du-jour-5-de-dg-king-of-gate-2026",
+   "https://www.catch-newz.com/international/newz/62432-les-good-brothers-bientot-a-la-tna",
    "https://www.catch-newz.com/international/newz/62430-carte-de-la-ultima-del-26-arena-azteca",
    "https://www.catch-newz.com/international/newz/62428-carte-de-arena-jalisco-feliz-navidad-2026",
    "https://www.catch-newz.com/international/resultats/62413-resultats-du-jour-4-de-dg-king-of-gate-2026",
@@ -1624,12 +1625,11 @@
    "https://www.catch-newz.com/aew/newz/62104-anthony-bowens-officialise-son-avenir-aew",
    "https://www.catch-newz.com/wwe/newz/62102-un-documentaire-sur-les-scandales-de-vince-mcmahon-et-la-wwe-bientot-sur-hbo-max",
    "https://www.catch-newz.com/wwe/newz/62092-plus-de-visibilite-a-venir-pour-wwe-main-event",
-   "https://www.catch-newz.com/aew/newz/62096-la-stardom-reste-la-priorite-de-azm",
-   "https://www.catch-newz.com/wwe/resultats/62089-spoilers-wwe-nxt-15-decembre-2026"
+   "https://www.catch-newz.com/aew/newz/62096-la-stardom-reste-la-priorite-de-azm"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 13 nouveaux articles lus sur la page d'accueil (13 liens)",
+  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
   "VOXcatch": "4 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
