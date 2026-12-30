@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T14:58:58.212Z",
+ "at": "2026-12-30T21:10:34.933Z",
  "items": [
   {
    "t": "Spoilers de WWE SmackDown du 1er janvier 2027",
@@ -12,12 +12,50 @@
    ]
   },
   {
-   "t": "Gunther encore à la WWE pour les 4 prochaines années",
-   "u": "https://www.catch-newz.com/wwe/newz/62478-gunther-encore-a-la-wwe-pour-les-4-prochaines-annees",
+   "t": "Danhausen au sommet des ventes de l'AEW et de l'Indy en 2026",
+   "u": "https://www.catch-newz.com/aew/newz/62496-danhausen-au-sommet-des-ventes-de-laew-et-de-lindy-en-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Kenny Omega ouvert pour affronter Bryan Danielson à AEW Revolution 2027",
+   "u": "https://www.catch-newz.com/aew/newz/62495-kenny-omega-ouvert-pour-affronter-bryan-danielson-a-aew-revolution-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Avery Styles aussi sous contrat WWE ID",
+   "u": "https://www.catch-newz.com/wwe/newz/62494-avery-styles-aussi-sous-contrat-wwe-id",
    "s": "Catch-Newz",
    "d": "2026-12-30",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Pas de AEW Dynamite le 30 décembre 2026",
+   "u": "https://www.catch-newz.com/aew/newz/62493-pas-de-aew-dynamite-le-30-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "Les Main Events de l'AEW trop dangereux ? MJF et Kenny Omega sont d'accord",
+   "u": "https://www.catch-newz.com/aew/newz/62492-les-main-events-de-laew-trop-dangereux-mjf-et-kenny-omega-sont-daccord",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "AEW",
+    "Main Event"
    ]
   },
   {
@@ -31,20 +69,32 @@
    ]
   },
   {
-   "t": "Stardom Dream Queendom 2026 : Saya Kamitani chasse Momo Watanabe de H.A.T.E",
-   "u": "https://www.catch-newz.com/international/newz/62476-stardom-dream-queendom-2026-saya-kamitani-chasse-momo-watanabe-de-h-a-t-e",
+   "t": "Rétrospective de l'année 2026 à la NJPW - Septembre : Hirooki Goto y a cru et la NJPW décolle !",
+   "u": "https://www.catch-newz.com/international/newz/62449-retrospective-de-lannee-2026-a-la-njpw-septembre-hirooki-goto-y-a-cru-et-la-njpw-decolle",
    "s": "Catch-Newz",
    "d": "2026-12-30",
    "tags": [
-    "Stardom"
+    "NJPW"
    ]
   },
   {
-   "t": "Tessa Blanchard a dit oui à Esfinge",
-   "u": "https://www.catch-newz.com/culture/gossip/62481-tessa-blanchard-a-dit-oui-a-esfinge",
-   "s": "Catch-Newz",
+   "t": "Kairi Sane annonce qu’elle prépare un grand retour en 2027",
+   "u": "https://www.catch-arena.com/kairi-sane-annonce-quelle-prepare-un-grand-retour-en-2027/",
+   "s": "Catch Arena",
    "d": "2026-12-30",
-   "tags": []
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "WWE a annulé Bayley vs Liv Morgan à MSG pour préserver le suspense de Raw",
+   "u": "https://www.catch-arena.com/wwe-a-annule-bayley-vs-liv-morgan-a-msg-pour-preserver-le-suspense-de-raw/",
+   "s": "Catch Arena",
+   "d": "2026-12-30",
+   "tags": [
+    "WWE",
+    "Raw"
+   ]
   },
   {
    "t": "Kenny Omega dit avoir tenté un partenariat WWE-AEW, mais sans succès",
@@ -103,6 +153,31 @@
    "tags": [
     "WWE"
    ]
+  },
+  {
+   "t": "Gunther encore à la WWE pour les 4 prochaines années",
+   "u": "https://www.catch-newz.com/wwe/newz/62478-gunther-encore-a-la-wwe-pour-les-4-prochaines-annees",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Stardom Dream Queendom 2026 : Saya Kamitani chasse Momo Watanabe de H.A.T.E",
+   "u": "https://www.catch-newz.com/international/newz/62476-stardom-dream-queendom-2026-saya-kamitani-chasse-momo-watanabe-de-h-a-t-e",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "Stardom"
+   ]
+  },
+  {
+   "t": "Tessa Blanchard a dit oui à Esfinge",
+   "u": "https://www.catch-newz.com/culture/gossip/62481-tessa-blanchard-a-dit-oui-a-esfinge",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": []
   },
   {
    "t": "Elio LeFleur découvre son adversaire pour son retour à WWE NXT",
@@ -178,21 +253,22 @@
    ]
   },
   {
-   "t": "Preview : WWE NXT du 29 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
+   "t": "Résultats de WWE Holiday Tour à Nashville du 29 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62491-wwe-holiday-tour-nashville-29-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-29",
    "tags": [
-    "WWE",
-    "NXT"
+    "WWE"
    ]
   },
   {
-   "t": "Carte de LLPN Cierre De Temporada du 29 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62472-carte-de-llpn-cierre-de-temporada-du-29-decembre-2026",
+   "t": "Résultats de WWE Holiday Tour à Détroit du 29 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62490-wwe-holiday-tour-detroit-29-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-29",
-   "tags": []
+   "tags": [
+    "WWE"
+   ]
   },
   {
    "t": "Preview de AEW Dynamite New Year’s Smash 2027 : MJF contre Konosuke Takeshita",
@@ -222,6 +298,23 @@
     "WWE",
     "Raw"
    ]
+  },
+  {
+   "t": "Preview : WWE NXT du 29 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": [
+    "WWE",
+    "NXT"
+   ]
+  },
+  {
+   "t": "Carte de LLPN Cierre De Temporada du 29 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62472-carte-de-llpn-cierre-de-temporada-du-29-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": []
   },
   {
    "t": "Blake Monroe répond aux comparaisons avec Tiffany Stratton à SmackDown",
@@ -454,101 +547,6 @@
    "tags": [
     "WWE",
     "Raw"
-   ]
-  },
-  {
-   "t": "Fallon Henley juge son arrivée au main roster WWE moins intimidante avec Fatal Influence",
-   "u": "https://www.catch-arena.com/fallon-henley-juge-son-arrivee-au-main-roster-wwe-moins-intimidante-avec-fatal-influence/",
-   "s": "Catch Arena",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Matt Riddle confirme son statut de free agent après WWE et MLW",
-   "u": "https://www.catch-arena.com/matt-riddle-confirme-son-statut-de-free-agent-apres-wwe-et-mlw/",
-   "s": "Catch Arena",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "MJF présente AEW Revolution 2027 comme le show le plus important de la fédération",
-   "u": "https://www.catch-arena.com/mjf-presente-aew-revolution-2027-comme-le-show-le-plus-important-de-la-federation/",
-   "s": "Catch Arena",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE",
-    "AEW"
-   ]
-  },
-  {
-   "t": "FTR en première place des équipes du PWI 150 de 2026",
-   "u": "https://www.catch-newz.com/aew/newz/62441-ftr-en-premiere-place-des-equipes-du-pwi-150-de-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Chelsea Green partage la liste de ses blessures",
-   "u": "https://www.catch-newz.com/wwe/newz/62437-chelsea-green-partage-la-liste-de-ses-blessures",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Preview : WWE RAW du 28 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/newz/62294-preview-wwe-raw-28-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Lourde chute pour Cody Rhodes en tournée WWE Holiday Tour",
-   "u": "https://www.catch-newz.com/wwe/newz/62442-lourde-chute-pour-cody-rhodes-en-tournee-wwe-holiday-tour",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Après la TNA, Sami Callihan pose ses valises à l'AEW",
-   "u": "https://www.catch-newz.com/aew/newz/62434-apres-la-tna-sami-callihan-pose-ses-valises-a-laew",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "AEW",
-    "TNA"
-   ]
-  },
-  {
-   "t": "Comment regarder AEW Halftime Havoc ?",
-   "u": "https://www.catch-newz.com/aew/newz/62438-comment-regarder-aew-halftime-havoc",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Preview : AEW Dynamite du 1 janvier 2027",
-   "u": "https://www.catch-newz.com/aew/newz/62409-preview-aew-dynamite-1-janvier-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-28",
-   "tags": [
-    "AEW",
-    "Dynamite"
    ]
   }
  ],
@@ -1388,8 +1386,16 @@
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/wwe/resultats/62485-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62459-spoilers-wwe-smackdown-1-janvier-2027",
-   "https://www.catch-newz.com/wwe/newz/62478-gunther-encore-a-la-wwe-pour-les-4-prochaines-annees",
+   "https://www.catch-newz.com/aew/newz/62496-danhausen-au-sommet-des-ventes-de-laew-et-de-lindy-en-2026",
+   "https://www.catch-newz.com/aew/newz/62495-kenny-omega-ouvert-pour-affronter-bryan-danielson-a-aew-revolution-2027",
+   "https://www.catch-newz.com/wwe/newz/62494-avery-styles-aussi-sous-contrat-wwe-id",
+   "https://www.catch-newz.com/aew/newz/62493-pas-de-aew-dynamite-le-30-decembre-2026",
+   "https://www.catch-newz.com/aew/newz/62492-les-main-events-de-laew-trop-dangereux-mjf-et-kenny-omega-sont-daccord",
+   "https://www.catch-newz.com/wwe/resultats/62491-wwe-holiday-tour-nashville-29-decembre-2026",
+   "https://www.catch-newz.com/wwe/resultats/62490-wwe-holiday-tour-detroit-29-decembre-2026",
    "https://www.catch-newz.com/international/newz/62418-preview-tna-impact-31-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62449-retrospective-de-lannee-2026-a-la-njpw-septembre-hirooki-goto-y-a-cru-et-la-njpw-decolle",
+   "https://www.catch-newz.com/wwe/newz/62478-gunther-encore-a-la-wwe-pour-les-4-prochaines-annees",
    "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/international/newz/62476-stardom-dream-queendom-2026-saya-kamitani-chasse-momo-watanabe-de-h-a-t-e",
    "https://www.catch-newz.com/international/newz/62472-carte-de-llpn-cierre-de-temporada-du-29-decembre-2026",
@@ -1677,22 +1683,14 @@
    "https://www.catch-newz.com/international/resultats/62163-resultats-de-invasion-indy-du-12-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62144-wwe-nxt-15-decembre-2026",
    "https://www.catch-newz.com/international/newz/62156-preview-tna-impact-17-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62161-resultats-de-cmll-martes-de-glamour-du-15-decembre-2026",
-   "https://www.catch-newz.com/wwe/resultats/62166-wwe-worlds-collide-doosmday-2026",
-   "https://www.catch-newz.com/aew/newz/62170-les-demi-finales-du-tournoi-aew-contiental-classic-2026-se-confirment",
-   "https://www.catch-newz.com/aew/newz/62168-laew-rend-hommage-a-jim-ross-a-dynamite",
-   "https://www.catch-newz.com/wwe/newz/62154-sports-illustrated-awards-2026-la-wwe-sauve-lhonneur",
-   "https://www.catch-newz.com/international/newz/62164-carte-de-invasion-indy-producciones-sanchez-posada-de-la-neza",
-   "https://www.catch-newz.com/chroniques/nos-interviews/62149-interview-exclusive-avec-reda-apc-doomsday-swerve-strickland-et-lannee-2026-du-catch-francais",
-   "https://www.catch-newz.com/aew/newz/62071-preview-aew-dynamite-16-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62153-will-ospreay-rafle-tout-aux-pro-wrestling-awards-2026-de-sports-illustrated"
+   "https://www.catch-newz.com/international/resultats/62161-resultats-de-cmll-martes-de-glamour-du-15-decembre-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
+  "Catch-Newz": "pas de flux RSS : 11 nouveaux articles lus sur la page d'accueil (11 liens)",
   "VOXcatch": "4 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "5 nouvelles vidéos",
+  "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
