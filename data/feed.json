@@ -1,41 +1,57 @@
 {
- "at": "2026-12-29T18:41:10.684Z",
+ "at": "2026-12-30T00:19:36.440Z",
  "items": [
+  {
+   "t": "Vers un contrat record pour Bayley ?",
+   "u": "https://www.catch-newz.com/wwe/newz/62469-vers-un-contrat-record-pour-bayley",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "WWE"
+   ]
+  },
   {
    "t": "Spoilers de WWE SmackDown du 1er janvier 2027",
    "u": "https://www.catch-newz.com/wwe/resultats/62459-spoilers-wwe-smackdown-1-janvier-2027",
    "s": "Catch-Newz",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "tags": [
     "WWE",
     "SmackDown"
    ]
   },
   {
-   "t": "Des questionnements sur l'absence de Sami Zayn et CM Punk en Live Event",
-   "u": "https://www.catch-newz.com/wwe/newz/62468-des-questionnements-sur-labsence-de-sami-zayn-et-cm-punk-en-live-event",
+   "t": "La TNA annonce Victory Road 2027",
+   "u": "https://www.catch-newz.com/international/newz/62474-la-tna-annonce-victory-road-2027",
    "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "BDE ne sera plus sous contrat à temps plein avec la TNA en 2027",
-   "u": "https://www.catch-newz.com/international/newz/62465-bde-ne-sera-plus-sous-contrat-a-temps-plein-avec-la-tna-en-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "tags": [
     "TNA"
    ]
   },
   {
-   "t": "Ric Flair n'est plus sous contrat avec l'AEW",
-   "u": "https://www.catch-newz.com/aew/newz/62464-ric-flair-nest-plus-sous-contrat-avec-laew",
+   "t": "Ricky Morton contraint de passer quelques nuits à l’hôpital",
+   "u": "https://www.catch-newz.com/international/newz/62482-ricky-morton-contraint-de-passer-quelques-nuits-a-lhopital",
    "s": "Catch-Newz",
-   "d": "2026-12-29",
+   "d": "2026-12-30",
+   "tags": []
+  },
+  {
+   "t": "Stardom Dream Queendom 2026 : Hazuki s’adjuge le Wonder Of Stardom Championship face à Hanan",
+   "u": "https://www.catch-newz.com/international/newz/62477-stardom-dream-queendom-2026-hazuki-sadjuge-le-wonder-of-stardom-championship-face-a-hanan",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
    "tags": [
-    "AEW"
+    "Stardom"
+   ]
+  },
+  {
+   "t": "La CMLL offre gratuitement son dernier Martes Populares de l’année",
+   "u": "https://www.catch-newz.com/international/newz/62480-la-cmll-offre-gratuitement-son-dernier-martes-populares-de-lannee",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
+   "tags": [
+    "CMLL"
    ]
   },
   {
@@ -49,20 +65,11 @@
    ]
   },
   {
-   "t": "La 11e édition du Nick Gage Invitational se déroulera à Los Angeles",
-   "u": "https://www.catch-newz.com/international/newz/62446-la-11e-edition-du-nick-gage-invitational-se-deroulera-a-los-angeles",
+   "t": "Carte de LLPN Cierre De Temporada du 29 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62472-carte-de-llpn-cierre-de-temporada-du-29-decembre-2026",
    "s": "Catch-Newz",
    "d": "2026-12-29",
    "tags": []
-  },
-  {
-   "t": "Rétrospective de l'année 2026 à la NJPW - Août : L’été de Ryohei Oiwa",
-   "u": "https://www.catch-newz.com/international/newz/62408-retrospective-de-lannee-2026-a-la-njpw-aout-lete-de-ryohei-oiwa",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "NJPW"
-   ]
   },
   {
    "t": "Preview de AEW Dynamite New Year’s Smash 2027 : MJF contre Konosuke Takeshita",
@@ -129,6 +136,49 @@
    "d": "2026-12-29",
    "tags": [
     "WWE"
+   ]
+  },
+  {
+   "t": "Des questionnements sur l'absence de Sami Zayn et CM Punk en Live Event",
+   "u": "https://www.catch-newz.com/wwe/newz/62468-des-questionnements-sur-labsence-de-sami-zayn-et-cm-punk-en-live-event",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "BDE ne sera plus sous contrat à temps plein avec la TNA en 2027",
+   "u": "https://www.catch-newz.com/international/newz/62465-bde-ne-sera-plus-sous-contrat-a-temps-plein-avec-la-tna-en-2027",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": [
+    "TNA"
+   ]
+  },
+  {
+   "t": "Ric Flair n'est plus sous contrat avec l'AEW",
+   "u": "https://www.catch-newz.com/aew/newz/62464-ric-flair-nest-plus-sous-contrat-avec-laew",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "La 11e édition du Nick Gage Invitational se déroulera à Los Angeles",
+   "u": "https://www.catch-newz.com/international/newz/62446-la-11e-edition-du-nick-gage-invitational-se-deroulera-a-los-angeles",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": []
+  },
+  {
+   "t": "Rétrospective de l'année 2026 à la NJPW - Août : L’été de Ryohei Oiwa",
+   "u": "https://www.catch-newz.com/international/newz/62408-retrospective-de-lannee-2026-a-la-njpw-aout-lete-de-ryohei-oiwa",
+   "s": "Catch-Newz",
+   "d": "2026-12-29",
+   "tags": [
+    "NJPW"
    ]
   },
   {
@@ -484,63 +534,6 @@
    "d": "2026-12-27",
    "tags": [
     "WWE"
-   ]
-  },
-  {
-   "t": "Kane admet ne pas avoir réussi en tant qu’entraîneur à la WWE",
-   "u": "https://www.catch-arena.com/kane-admet-ne-pas-avoir-reussi-en-tant-quentraineur-a-la-wwe/",
-   "s": "Catch Arena",
-   "d": "2026-12-27",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Death Riders battent The Cut lors d’AEW Collision Holiday Bash",
-   "u": "https://www.catch-arena.com/death-riders-battent-the-cut-lors-daew-collision-holiday-bash/",
-   "s": "Catch Arena",
-   "d": "2026-12-27",
-   "tags": [
-    "AEW",
-    "Collision"
-   ]
-  },
-  {
-   "t": "Les Good Brothers, anciens champions par équipes de Raw, pourraient revenir à TNA",
-   "u": "https://www.catch-arena.com/les-good-brothers-anciens-champions-par-equipes-de-raw-pourraient-revenir-a-tna/",
-   "s": "Catch Arena",
-   "d": "2026-12-27",
-   "tags": [
-    "WWE",
-    "TNA",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Tony Khan révèle que le match Ospreay vs Omega était prévu depuis des années",
-   "u": "https://www.catch-arena.com/tony-khan-revele-que-le-match-ospreay-vs-omega-etait-prevu-depuis-des-annees/",
-   "s": "Catch Arena",
-   "d": "2026-12-27",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Résultats de WWE Holiday Tour à Syracuse du 27 décembre 2026",
-   "u": "https://www.catch-newz.com/wwe/resultats/62439-wwe-holiday-tour-syracuse-27-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-27",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Résultats de CMLL Domingo Familiar du 27 décembre 2026",
-   "u": "https://www.catch-newz.com/international/resultats/62435-resultats-de-cmll-domingo-familiar-du-27-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-27",
-   "tags": [
-    "CMLL"
    ]
   }
  ],
@@ -1355,12 +1348,18 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/wwe/newz/62469-vers-un-contrat-record-pour-bayley",
    "https://www.catch-newz.com/wwe/resultats/62459-spoilers-wwe-smackdown-1-janvier-2027",
    "https://www.catch-newz.com/wwe/resultats/62451-wwe-raw-28-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62474-la-tna-annonce-victory-road-2027",
+   "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62482-ricky-morton-contraint-de-passer-quelques-nuits-a-lhopital",
+   "https://www.catch-newz.com/international/newz/62477-stardom-dream-queendom-2026-hazuki-sadjuge-le-wonder-of-stardom-championship-face-a-hanan",
+   "https://www.catch-newz.com/international/newz/62472-carte-de-llpn-cierre-de-temporada-du-29-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62480-la-cmll-offre-gratuitement-son-dernier-martes-populares-de-lannee",
    "https://www.catch-newz.com/wwe/newz/62468-des-questionnements-sur-labsence-de-sami-zayn-et-cm-punk-en-live-event",
    "https://www.catch-newz.com/international/newz/62465-bde-ne-sera-plus-sous-contrat-a-temps-plein-avec-la-tna-en-2027",
    "https://www.catch-newz.com/aew/newz/62464-ric-flair-nest-plus-sous-contrat-avec-laew",
-   "https://www.catch-newz.com/wwe/newz/62332-preview-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/international/newz/62446-la-11e-edition-du-nick-gage-invitational-se-deroulera-a-los-angeles",
    "https://www.catch-newz.com/international/newz/62408-retrospective-de-lannee-2026-a-la-njpw-aout-lete-de-ryohei-oiwa",
    "https://www.catch-newz.com/wwe/newz/62457-le-retour-de-randy-orton-a-la-wwe-attendu-en-2027",
@@ -1648,22 +1647,16 @@
    "https://www.catch-newz.com/aew/newz/62115-adam-hangman-page-apprecie-son-nouveau-theme-song-malgre-les-critiques",
    "https://www.catch-newz.com/aew/newz/62152-matt-riddle-tres-emballe-a-lidee-de-rejoindre-laew",
    "https://www.catch-newz.com/wwe/newz/62151-rey-mysterio-prend-le-micro-et-fait-un-discours-touchant-a-brisbane-dans-un-live-event-en-australie",
-   "https://www.catch-newz.com/aew/newz/62117-will-ospreay-confiant-pour-revenir-des-debut-2027",
-   "https://www.catch-newz.com/wwe/newz/62129-regardez-wwe-worlds-collide-doomsday-2026-gratuitement",
-   "https://www.catch-newz.com/wwe/resultats/62150-resultats-du-wwe-live-event-a-brisbane-en-australie-du-15-decembre-2026",
-   "https://www.catch-newz.com/international/newz/62142-les-titres-par-equipe-de-la-eve-seront-defendus-a-la-stardom",
-   "https://www.catch-newz.com/wwe/newz/62146-iyo-sky-blessee-suite-a-une-attaque-au-performance-center",
-   "https://www.catch-newz.com/wwe/resultats/62148-spoilers-wwe-worlds-collide-doomsday-2026",
-   "https://www.catch-newz.com/wwe/newz/62147-trois-matchs-de-championnats-sannoncent-pour-nxt-le-22-decembre"
+   "https://www.catch-newz.com/aew/newz/62117-will-ospreay-confiant-pour-revenir-des-debut-2027"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 8 nouveaux articles lus sur la page d'accueil (8 liens)",
-  "VOXcatch": "5 articles (7 j)",
+  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
+  "VOXcatch": "4 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
-  "YouTube ROH": "1 nouvelles vidéos",
+  "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
   "YouTube NJPW": "0 nouvelles vidéos",
