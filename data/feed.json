@@ -1,16 +1,6 @@
 {
- "at": "2026-12-31T01:52:37.525Z",
+ "at": "2026-12-31T09:10:03.477Z",
  "items": [
-  {
-   "t": "La WWE annonce la dernière participante du Ladder Match à RAW le 11 janvier",
-   "u": "https://www.catch-newz.com/wwe/newz/62497-la-wwe-annonce-la-derniere-participante-du-ladder-match-a-raw-le-11-janvier",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
   {
    "t": "Spoilers de WWE SmackDown du 1er janvier 2027",
    "u": "https://www.catch-newz.com/wwe/resultats/62459-spoilers-wwe-smackdown-1-janvier-2027",
@@ -19,6 +9,97 @@
    "tags": [
     "WWE",
     "SmackDown"
+   ]
+  },
+  {
+   "t": "Triple H n'aurait jamais cru en Joe Hendry",
+   "u": "https://www.catch-newz.com/wwe/newz/62506-triple-h-naurait-jamais-cru-en-joe-hendry",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "La sœur de MJF n'a pas terminé son aventure à l'AEW",
+   "u": "https://www.catch-newz.com/aew/newz/62500-la-soeur-de-mjf-na-pas-termine-son-aventure-a-laew",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Shawn Spears en fin de contrat avec la WWE",
+   "u": "https://www.catch-newz.com/wwe/newz/62499-shawn-spears-en-fin-de-contrat-avec-la-wwe",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": [
+    "WWE"
+   ]
+  },
+  {
+   "t": "Carte de Ryukyu Dragon Pro du 31 décembre 2026",
+   "u": "https://www.catch-newz.com/international/newz/62509-carte-de-ryukyu-dragon-pro-du-31-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": []
+  },
+  {
+   "t": "Carte de ChocoPro 564",
+   "u": "https://www.catch-newz.com/international/newz/62508-carte-de-chocopro-564",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": []
+  },
+  {
+   "t": "Carte de BJW Deathmatch World War 2026",
+   "u": "https://www.catch-newz.com/international/newz/62507-carte-de-bjw-deathmatch-world-war-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": []
+  },
+  {
+   "t": "Carte de Ice Ribbon RIBBONMANIA 2026",
+   "u": "https://www.catch-newz.com/international/newz/62504-carte-de-ice-ribbon-ribbonmania-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": []
+  },
+  {
+   "t": "Carte de NOAH The New Year Eve 2026",
+   "u": "https://www.catch-newz.com/international/newz/62505-carte-de-noah-the-new-year-eve-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": []
+  },
+  {
+   "t": "Kenny Omega évoque un possible match contre Bryan Danielson à AEW Revolution 2027",
+   "u": "https://www.catch-arena.com/kenny-omega-evoque-un-possible-match-contre-bryan-danielson-a-aew-revolution-2027/",
+   "s": "Catch Arena",
+   "d": "2026-12-31",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Kenny Omega révèle avoir tenté un rapprochement entre AEW et WWE avec New Day",
+   "u": "https://www.catch-arena.com/kenny-omega-revele-avoir-tente-un-rapprochement-entre-aew-et-wwe-avec-new-day/",
+   "s": "Catch Arena",
+   "d": "2026-12-31",
+   "tags": [
+    "WWE",
+    "AEW"
+   ]
+  },
+  {
+   "t": "La WWE annonce la dernière participante du Ladder Match à RAW le 11 janvier",
+   "u": "https://www.catch-newz.com/wwe/newz/62497-la-wwe-annonce-la-derniere-participante-du-ladder-match-a-raw-le-11-janvier",
+   "s": "Catch-Newz",
+   "d": "2026-12-31",
+   "tags": [
+    "WWE",
+    "Raw"
    ]
   },
   {
@@ -49,22 +130,13 @@
    ]
   },
   {
-   "t": "Kenny Omega évoque un possible match contre Bryan Danielson à AEW Revolution 2027",
-   "u": "https://www.catch-arena.com/kenny-omega-evoque-un-possible-match-contre-bryan-danielson-a-aew-revolution-2027/",
-   "s": "Catch Arena",
-   "d": "2026-12-31",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Kenny Omega révèle avoir tenté un rapprochement entre AEW et WWE avec New Day",
-   "u": "https://www.catch-arena.com/kenny-omega-revele-avoir-tente-un-rapprochement-entre-aew-et-wwe-avec-new-day/",
-   "s": "Catch Arena",
-   "d": "2026-12-31",
+   "t": "Résultats de WWE Main Event du 30 décembre 2026",
+   "u": "https://www.catch-newz.com/wwe/resultats/62501-wwe-main-event-30-decembre-2026",
+   "s": "Catch-Newz",
+   "d": "2026-12-30",
    "tags": [
     "WWE",
-    "AEW"
+    "Main Event"
    ]
   },
   {
@@ -469,92 +541,6 @@
    "d": "2026-12-29",
    "tags": [
     "Stardom"
-   ]
-  },
-  {
-   "t": "Tetsuya Naito promet de conclure 2026 en beauté face à Kaito Kiyomiya",
-   "u": "https://www.catch-newz.com/international/newz/62444-tetsuya-naito-promet-de-conclure-2026-en-beaute-face-a-kaito-kiyomiya",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": []
-  },
-  {
-   "t": "WWE RAW : Jacob Fatu de retour pour chasser 946",
-   "u": "https://www.catch-newz.com/wwe/newz/62461-wwe-raw-jacob-fatu-de-retour-pour-chasser-946",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "L'adversaire d'Oba Femi pour son retour à RAW en 2027 s'annonce",
-   "u": "https://www.catch-newz.com/wwe/newz/62453-ladversaire-doba-femi-pour-son-retour-a-raw-en-2027-sannonce",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "WWE RAW : Carmelo Hayes et Cruz Montana décrochent les titres par équipe à Tampa",
-   "u": "https://www.catch-newz.com/wwe/newz/62454-wwe-raw-carmelo-hayes-et-cruz-montana-decrochent-les-titres-par-equipe-a-tampa",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "WWE RAW : Liv Morgan en difficulté face à Bayley malgré l'aide de Roxanne Perez",
-   "u": "https://www.catch-newz.com/wwe/newz/62458-wwe-raw-liv-morgan-en-difficulte-face-a-bayley-malgre-laide-de-roxanne-perez",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "WWE RAW : Surconfiant, Ethan Page se fait surprendre par un roll-up de Joe Hendry",
-   "u": "https://www.catch-newz.com/wwe/newz/62456-wwe-raw-surconfiant-ethan-page-se-fait-surprendre-par-un-roll-up-de-joe-hendry",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "WWE RAW : Becky Lynch s'en prend encore au Judgement Day et coûte la victoire à Raquel Rodriguez",
-   "u": "https://www.catch-newz.com/wwe/newz/62455-wwe-raw-becky-lynch-sen-prend-encore-au-judgement-day-et-coute-la-victoire-a-raquel-rodriguez",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Jaida Parker fera son premier match à WWE RAW le 11 janvier",
-   "u": "https://www.catch-newz.com/wwe/newz/62452-jaida-parker-fera-son-premier-match-a-wwe-raw",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "WWE",
-    "Raw"
-   ]
-  },
-  {
-   "t": "Carte de CMLL/Nueva Era Producciones Gran Cierre De Temporada 2026",
-   "u": "https://www.catch-newz.com/international/newz/62450-carte-de-cmll-nueva-era-producciones-gran-cierre-de-temporada-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-29",
-   "tags": [
-    "CMLL"
    ]
   }
  ],
@@ -1366,14 +1352,23 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
-   "https://www.catch-newz.com/wwe/newz/62497-la-wwe-annonce-la-derniere-participante-du-ladder-match-a-raw-le-11-janvier",
    "https://www.catch-newz.com/wwe/resultats/62485-wwe-nxt-29-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62459-spoilers-wwe-smackdown-1-janvier-2027",
-   "https://www.catch-newz.com/international/newz/62489-jamie-hayter-prend-la-place-de-marina-shafir-face-a-syuri",
-   "https://www.catch-newz.com/wwe/newz/62498-precision-sur-lavenir-dhornswoggle-a-la-wwe-suite-a-son-retour-a-smackdown",
+   "https://www.catch-newz.com/wwe/newz/62506-triple-h-naurait-jamais-cru-en-joe-hendry",
+   "https://www.catch-newz.com/aew/newz/62500-la-soeur-de-mjf-na-pas-termine-son-aventure-a-laew",
+   "https://www.catch-newz.com/wwe/newz/62499-shawn-spears-en-fin-de-contrat-avec-la-wwe",
+   "https://www.catch-newz.com/wwe/resultats/62501-wwe-main-event-30-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62493-pas-de-aew-dynamite-le-30-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62491-wwe-holiday-tour-nashville-29-decembre-2026",
    "https://www.catch-newz.com/wwe/resultats/62490-wwe-holiday-tour-detroit-29-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62509-carte-de-ryukyu-dragon-pro-du-31-decembre-2026",
+   "https://www.catch-newz.com/international/newz/62508-carte-de-chocopro-564",
+   "https://www.catch-newz.com/international/newz/62507-carte-de-bjw-deathmatch-world-war-2026",
+   "https://www.catch-newz.com/international/newz/62504-carte-de-ice-ribbon-ribbonmania-2026",
+   "https://www.catch-newz.com/international/newz/62505-carte-de-noah-the-new-year-eve-2026",
+   "https://www.catch-newz.com/wwe/newz/62497-la-wwe-annonce-la-derniere-participante-du-ladder-match-a-raw-le-11-janvier",
+   "https://www.catch-newz.com/international/newz/62489-jamie-hayter-prend-la-place-de-marina-shafir-face-a-syuri",
+   "https://www.catch-newz.com/wwe/newz/62498-precision-sur-lavenir-dhornswoggle-a-la-wwe-suite-a-son-retour-a-smackdown",
    "https://www.catch-newz.com/international/newz/62418-preview-tna-impact-31-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62496-danhausen-au-sommet-des-ventes-de-laew-et-de-lindy-en-2026",
    "https://www.catch-newz.com/aew/newz/62495-kenny-omega-ouvert-pour-affronter-bryan-danielson-a-aew-revolution-2027",
@@ -1656,20 +1651,11 @@
    "https://www.catch-newz.com/wwe/newz/62175-eugene-toujours-a-lhopital-mais-avec-du-progres",
    "https://www.catch-newz.com/international/resultats/62191-resultats-du-jour-6-de-la-goddesses-of-stardom-tag-league-2026",
    "https://www.catch-newz.com/international/newz/62190-carte-de-beyond-wrestling-open-series-259",
-   "https://www.catch-newz.com/international/newz/62189-carte-de-new-texas-pro-wrestling-super-texas-contenders-series-xiv",
-   "https://www.catch-newz.com/wwe/newz/62182-la-wwe-annule-le-retour-de-logan-paul-prevu-pour-decembre",
-   "https://www.catch-newz.com/wwe/newz/62181-le-john-cena-classic-renouvele-pour-2027",
-   "https://www.catch-newz.com/wwe/newz/62180-un-royal-rumble-a-40-pour-la-40e-edition-en-2027",
-   "https://www.catch-newz.com/wwe/newz/62178-wwe-raw-va-commencer-plus-tot-pour-terminer-2026",
-   "https://www.catch-newz.com/aew/newz/62159-laew-elue-promotion-de-lannee-par-sports-illustrated",
-   "https://www.catch-newz.com/international/newz/62174-the-righteous-et-elayna-black-vont-rester-a-la-tna-en-2027",
-   "https://www.catch-newz.com/international/newz/62165-carte-de-wxw-we-love-wrestling-live-in-borken-du-18-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62162-resultats-de-cmll-martes-populares-du-15-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62163-resultats-de-invasion-indy-du-12-decembre-2026"
+   "https://www.catch-newz.com/international/newz/62189-carte-de-new-texas-pro-wrestling-super-texas-contenders-series-xiv"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 9 nouveaux articles lus sur la page d'accueil (9 liens)",
+  "Catch-Newz": "pas de flux RSS : 14 nouveaux articles lus sur la page d'accueil (14 liens)",
   "VOXcatch": "2 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
   "YouTube WWE": "0 nouvelles vidéos",
