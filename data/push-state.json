@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T17:27:47.303Z",
+ "at": "2026-12-31T22:48:03.879Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/aew/newz/62168-laew-rend-hommage-a-jim-ross-a-dynamite": "2026-12-17",
@@ -371,7 +371,25 @@
   "a:https://www.catch-newz.com/international/newz/62517-les-hardy-boyz-vont-participer-au-weekend-de-aew-revolution-2027": "2026-12-31",
   "a:https://www.catch-newz.com/international/newz/62502-le-point-sur-le-contrat-de-kairi-sane-suite-a-son-retour-a-la-stardom": "2026-12-31",
   "a:https://www.catch-arena.com/lizzy-rain-revient-a-progress-wrestling-avant-de-poursuivre-sa-carriere-a-nxt/": "2026-12-31",
-  "a:https://www.catch-arena.com/lex-patron-de-playstation-compare-les-guerres-des-consoles-au-spectacle-wwe/": "2026-12-31"
+  "a:https://www.catch-arena.com/lex-patron-de-playstation-compare-les-guerres-des-consoles-au-spectacle-wwe/": "2026-12-31",
+  "a:https://www.catch-newz.com/wwe/newz/62503-preview-aaa-lucha-libre-2-janvier-2027": "2026-12-31",
+  "a:https://www.catch-newz.com/aew/newz/62519-laew-va-augmenter-les-prix-de-myaew-en-fevrier-2027": "2026-12-31",
+  "a:https://www.catch-newz.com/wwe/newz/62516-la-wwe-interessee-par-xia-brookside-et-m-by-elegance-de-la-tna": "2026-12-31",
+  "a:https://www.catch-newz.com/international/newz/62514-noah-the-new-year-eve-2026-un-ancien-de-la-wwe-rafle-tout-lors-du-rumble": "2026-12-31",
+  "a:https://www.catch-newz.com/international/newz/62483-retrospective-de-lannee-2026-a-la-njpw-octobre-kenny-omega-seme-le-chaos-au-ryogoku": "2026-12-31",
+  "a:https://www.catch-arena.com/shawn-layden-compare-les-console-wars-au-spectacle-du-wwe-plutot-qua-une-vraie-bataille/": "2026-12-31",
+  "fr:2026-12-31": "2026-12-31"
  },
- "pend": {}
+ "pend": {
+  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
+   {
+    "cat": "info",
+    "title": "📰 6 nouvelles infos",
+    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
+    "url": "#/",
+    "tag": "art",
+    "short": "6 nouvelles infos"
+   }
+  ]
+ }
 }
