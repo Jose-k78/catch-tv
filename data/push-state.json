@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T03:40:30.420Z",
+ "at": "2027-01-01T12:27:43.493Z",
  "sa": true,
  "sent": {
   "a:https://www.catch-newz.com/wwe/newz/62175-eugene-toujours-a-lhopital-mais-avec-du-progres": "2026-12-18",
@@ -343,26 +343,12 @@
   "a:https://www.catch-newz.com/international/newz/62483-retrospective-de-lannee-2026-a-la-njpw-octobre-kenny-omega-seme-le-chaos-au-ryogoku": "2026-12-31",
   "a:https://www.catch-arena.com/shawn-layden-compare-les-console-wars-au-spectacle-du-wwe-plutot-qua-une-vraie-bataille/": "2026-12-31",
   "fr:2026-12-31": "2026-12-31",
-  "a:https://www.catch-newz.com/wwe/newz/62467-a-quel-moment-aj-lee-pourrait-faire-son-retour-a-la-wwe-en-2027": "2027-01-01"
+  "a:https://www.catch-newz.com/wwe/newz/62467-a-quel-moment-aj-lee-pourrait-faire-son-retour-a-la-wwe-en-2027": "2027-01-01",
+  "a:https://www.catch-newz.com/wwe/chroniques/62510-ce-que-lon-veut-tous-voir-a-la-wwe-en-2027": "2027-01-01",
+  "a:https://www.catch-newz.com/wwe/newz/62532-est-ce-que-2027-sera-lannee-de-lizzy-rain": "2027-01-01",
+  "a:https://www.catch-newz.com/wwe/newz/62512-peter-rosenberg-cetait-lune-des-meilleures-annees-de-roman-reigns-en-terme-de-catch": "2027-01-01",
+  "a:https://www.catch-newz.com/wwe/newz/62531-hornswoggle-pourrait-revenir-plus-souvent-a-la-wwe": "2027-01-01",
+  "a:https://www.catch-newz.com/aew/resultats/62530-aew-halftime-havoc-au-onion-holiday-bowl-2026": "2027-01-01"
  },
- "pend": {
-  "UL5oOcltrRaff2dyZN6QZBaqd8J2": [
-   {
-    "cat": "info",
-    "title": "📰 6 nouvelles infos",
-    "body": "Ouvre TCC TV pour les lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "6 nouvelles infos"
-   },
-   {
-    "cat": "info",
-    "title": "📰 Nouvelle info · Catch-Newz",
-    "body": "Ouvre TCC TV pour la lire (sans spoiler ici).",
-    "url": "#/",
-    "tag": "art",
-    "short": "1 nouvelle info"
-   }
-  ]
- }
+ "pend": {}
 }
