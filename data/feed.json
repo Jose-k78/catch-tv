@@ -1,13 +1,14 @@
 {
- "at": "2027-01-02T01:29:44.435Z",
+ "at": "2027-01-02T08:18:19.710Z",
  "items": [
   {
-   "t": "Andrade El Idolo utilise son contrat et s’offre MJF pour AEW Dynasty 2027",
-   "u": "https://www.catch-newz.com/aew/newz/62562-andrade-el-idolo-utilise-son-contrat-et-soffre-mjf-pour-aew-dynasty-2027",
+   "t": "Charlotte Flair débute 2027 comme nouvelle championne à SmackDown",
+   "u": "https://www.catch-newz.com/wwe/newz/62564-charlotte-flair-debute-2027-comme-nouvelle-championne-a-smackdown",
    "s": "Catch-Newz",
    "d": "2027-01-02",
    "tags": [
-    "AEW"
+    "WWE",
+    "SmackDown"
    ]
   },
   {
@@ -21,36 +22,6 @@
    ]
   },
   {
-   "t": "AEW Dynamite New Year’s Smash : Megan Bayne surprend Queen Aminata et s’empare du TBS Championship",
-   "u": "https://www.catch-newz.com/aew/newz/62559-aew-dynamite-new-years-smash-megan-bayne-surprend-queen-aminata-et-sempare-du-tbs-championship",
-   "s": "Catch-Newz",
-   "d": "2027-01-02",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
-   "t": "AEW Dynamite New Year’s Smash : Ilja Dragunov repousse la menace Brody King",
-   "u": "https://www.catch-newz.com/aew/newz/62558-aew-dynamite-new-years-smash-ilja-dragunov-repousse-la-menace-brody-king",
-   "s": "Catch-Newz",
-   "d": "2027-01-02",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
-   "t": "AEW Dynamite New Year’s Smash : Kyle Fletcher détrône Darby Allin grâce à Nick Wayne",
-   "u": "https://www.catch-newz.com/aew/newz/62557-aew-dynamite-new-years-smash-kyle-fletcher-detrone-darby-allin-grace-a-nick-wayne",
-   "s": "Catch-Newz",
-   "d": "2027-01-02",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
    "t": "Darby Allin s'ajoute au show APC du 9 janvier 2027",
    "u": "https://www.catch-newz.com/international/newz/62547-darby-allin-sajoute-au-show-apc-du-9-janvier-2027",
    "s": "Catch-Newz",
@@ -58,31 +29,8 @@
    "tags": []
   },
   {
-   "t": "Carte de Invasion Indy/Producciones Sanchez 49 Aniversario Arena Neza",
-   "u": "https://www.catch-newz.com/international/newz/62560-carte-de-invasion-indy-producciones-sanchez-49-aniversario-arena-neza",
-   "s": "Catch-Newz",
-   "d": "2027-01-02",
-   "tags": []
-  },
-  {
-   "t": "Carte de CMLL Sin Salida 2027",
-   "u": "https://www.catch-newz.com/international/newz/62556-carte-de-cmll-sin-salida-2027",
-   "s": "Catch-Newz",
-   "d": "2027-01-02",
-   "tags": [
-    "CMLL"
-   ]
-  },
-  {
-   "t": "La Marvelous a dit au revoir à l’une de ses catcheuses !",
-   "u": "https://www.catch-newz.com/international/newz/62545-la-marvelous-a-dit-au-revoir-a-lune-de-ses-catcheuses",
-   "s": "Catch-Newz",
-   "d": "2027-01-02",
-   "tags": []
-  },
-  {
-   "t": "Résultats de BJW Dance With Deathmatch",
-   "u": "https://www.catch-newz.com/international/resultats/62554-resultats-de-bjw-dance-with-deathmatch",
+   "t": "Sakura Mizushima pose ses valises à l’OZ Academy",
+   "u": "https://www.catch-newz.com/international/newz/62544-sakura-mizushima-pose-ses-valises-a-loz-academy",
    "s": "Catch-Newz",
    "d": "2027-01-02",
    "tags": []
@@ -118,6 +66,85 @@
    ]
   },
   {
+   "t": "Andrade El Idolo utilise son contrat et s’offre MJF pour AEW Dynasty 2027",
+   "u": "https://www.catch-newz.com/aew/newz/62562-andrade-el-idolo-utilise-son-contrat-et-soffre-mjf-pour-aew-dynasty-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "AEW Dynamite New Year’s Smash : Megan Bayne surprend Queen Aminata et s’empare du TBS Championship",
+   "u": "https://www.catch-newz.com/aew/newz/62559-aew-dynamite-new-years-smash-megan-bayne-surprend-queen-aminata-et-sempare-du-tbs-championship",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "AEW Dynamite New Year’s Smash : Ilja Dragunov repousse la menace Brody King",
+   "u": "https://www.catch-newz.com/aew/newz/62558-aew-dynamite-new-years-smash-ilja-dragunov-repousse-la-menace-brody-king",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "AEW Dynamite New Year’s Smash : Kyle Fletcher détrône Darby Allin grâce à Nick Wayne",
+   "u": "https://www.catch-newz.com/aew/newz/62557-aew-dynamite-new-years-smash-kyle-fletcher-detrone-darby-allin-grace-a-nick-wayne",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "Carte de Invasion Indy/Producciones Sanchez 49 Aniversario Arena Neza",
+   "u": "https://www.catch-newz.com/international/newz/62560-carte-de-invasion-indy-producciones-sanchez-49-aniversario-arena-neza",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": []
+  },
+  {
+   "t": "Carte de CMLL Sin Salida 2027",
+   "u": "https://www.catch-newz.com/international/newz/62556-carte-de-cmll-sin-salida-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "CMLL"
+   ]
+  },
+  {
+   "t": "La Marvelous a dit au revoir à l’une de ses catcheuses !",
+   "u": "https://www.catch-newz.com/international/newz/62545-la-marvelous-a-dit-au-revoir-a-lune-de-ses-catcheuses",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": []
+  },
+  {
+   "t": "Résultats de BJW Dance With Deathmatch",
+   "u": "https://www.catch-newz.com/international/resultats/62554-resultats-de-bjw-dance-with-deathmatch",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": []
+  },
+  {
+   "t": "Résultats de WWE SmackDown du 1 janvier 2027",
+   "u": "https://www.catch-newz.com/wwe/resultats/62549-wwe-smackdown-1-janvier-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-01",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
    "t": "Résultats de AEW Dynamite du 1 janvier 2027",
    "u": "https://www.catch-newz.com/aew/resultats/62550-aew-dynamite-1-janvier-2027",
    "s": "Catch-Newz",
@@ -125,26 +152,6 @@
    "tags": [
     "AEW",
     "Dynamite"
-   ]
-  },
-  {
-   "t": "Preview : AEW Dynamite du 1 janvier 2027",
-   "u": "https://www.catch-newz.com/aew/newz/62409-preview-aew-dynamite-1-janvier-2027",
-   "s": "Catch-Newz",
-   "d": "2027-01-01",
-   "tags": [
-    "AEW",
-    "Dynamite"
-   ]
-  },
-  {
-   "t": "Preview : WWE SmackDown du 1er janvier 2027",
-   "u": "https://www.catch-newz.com/wwe/newz/62394-preview-wwe-smackdown-1er-janvier-2027",
-   "s": "Catch-Newz",
-   "d": "2027-01-01",
-   "tags": [
-    "WWE",
-    "SmackDown"
    ]
   },
   {
@@ -200,6 +207,26 @@
    "tags": [
     "WWE",
     "NXT"
+   ]
+  },
+  {
+   "t": "Preview : AEW Dynamite du 1 janvier 2027",
+   "u": "https://www.catch-newz.com/aew/newz/62409-preview-aew-dynamite-1-janvier-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-01",
+   "tags": [
+    "AEW",
+    "Dynamite"
+   ]
+  },
+  {
+   "t": "Preview : WWE SmackDown du 1er janvier 2027",
+   "u": "https://www.catch-newz.com/wwe/newz/62394-preview-wwe-smackdown-1er-janvier-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-01",
+   "tags": [
+    "WWE",
+    "SmackDown"
    ]
   },
   {
@@ -502,33 +529,6 @@
    "d": "2026-12-31",
    "tags": [
     "WWE"
-   ]
-  },
-  {
-   "t": "Rétrospective de l'année 2026 à la NJPW - Octobre : Kenny Omega sème le chaos au Ryogoku",
-   "u": "https://www.catch-newz.com/international/newz/62483-retrospective-de-lannee-2026-a-la-njpw-octobre-kenny-omega-seme-le-chaos-au-ryogoku",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "NJPW"
-   ]
-  },
-  {
-   "t": "Les Hardy Boyz vont participer au weekend de AEW Revolution 2027",
-   "u": "https://www.catch-newz.com/international/newz/62517-les-hardy-boyz-vont-participer-au-weekend-de-aew-revolution-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Le point sur le contrat de Kairi Sane suite à son retour à la Stardom",
-   "u": "https://www.catch-newz.com/international/newz/62502-le-point-sur-le-contrat-de-kairi-sane-suite-a-son-retour-a-la-stardom",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "Stardom"
    ]
   }
  ],
@@ -1305,6 +1305,44 @@
     "id": "suqxcl-jWv4",
     "t": "MJF contre Konosuke Takeshita"
    }
+  ],
+  "WWE|SmackDown|2027-01-01": [
+   {
+    "id": "_JbafboRp8M",
+    "t": "Full SmackDown highlights: Jan. 1, 2027"
+   },
+   {
+    "id": "QOQ4L356epg",
+    "t": "Baron Corbin unleashes a 2x4 ATTACK on Cody Rhodes: SmackDown highlights, Jan. 1, 2027"
+   },
+   {
+    "id": "vJ5yevW1h2I",
+    "t": "Naraku MISTS War Raiders as Street Profits earn huge win: SmackDown highlights, Jan. 1, 2027",
+    "sp": true
+   },
+   {
+    "id": "glUJ9hduxDM",
+    "t": "Charlotte Flair beats Jacy Jayne to win U.S. Title: SmackDown highlights, Jan. 1, 2027",
+    "sp": true
+   },
+   {
+    "id": "DEF4SyKjFXg",
+    "t": "Danhausen offers Sami Zayn “human monies” for the WWE Title: SmackDown highlights, Jan. 1, 2027"
+   },
+   {
+    "id": "kC5vgO3Nzcg",
+    "t": "Gunther steals a win after attempting to remove Axiom’s mask: SmackDown highlights, Jan. 1, 2027",
+    "sp": true
+   },
+   {
+    "id": "swJS6qPvHdc",
+    "t": "The Miz and Kit Wilson attack Shiloh Hill after his debut win: SmackDown highlights, Jan. 1, 2027",
+    "sp": true
+   },
+   {
+    "id": "jOSorzvzcF4",
+    "t": "Ricky Saints takes down Akira Tozawa: SmackDown highlights, Jan. 1, 2027"
+   }
   ]
  },
  "rss": {
@@ -1316,18 +1354,21 @@
  },
  "seen": {
   "https://www.catch-newz.com/": [
+   "https://www.catch-newz.com/wwe/resultats/62549-wwe-smackdown-1-janvier-2027",
    "https://www.catch-newz.com/aew/resultats/62550-aew-dynamite-1-janvier-2027",
+   "https://www.catch-newz.com/wwe/newz/62564-charlotte-flair-debute-2027-comme-nouvelle-championne-a-smackdown",
+   "https://www.catch-newz.com/aew/newz/62561-preview-aew-collision-du-2-janvier-2027",
+   "https://www.catch-newz.com/international/newz/62547-darby-allin-sajoute-au-show-apc-du-9-janvier-2027",
+   "https://www.catch-newz.com/international/newz/62544-sakura-mizushima-pose-ses-valises-a-loz-academy",
+   "https://www.catch-newz.com/international/resultats/62555-resultats-de-cmll-martes-populares-du-29-decembre-2026",
    "https://www.catch-newz.com/aew/newz/62409-preview-aew-dynamite-1-janvier-2027",
    "https://www.catch-newz.com/wwe/newz/62394-preview-wwe-smackdown-1er-janvier-2027",
    "https://www.catch-newz.com/aew/newz/62562-andrade-el-idolo-utilise-son-contrat-et-soffre-mjf-pour-aew-dynasty-2027",
-   "https://www.catch-newz.com/aew/newz/62561-preview-aew-collision-du-2-janvier-2027",
    "https://www.catch-newz.com/aew/newz/62559-aew-dynamite-new-years-smash-megan-bayne-surprend-queen-aminata-et-sempare-du-tbs-championship",
    "https://www.catch-newz.com/aew/newz/62558-aew-dynamite-new-years-smash-ilja-dragunov-repousse-la-menace-brody-king",
    "https://www.catch-newz.com/aew/newz/62557-aew-dynamite-new-years-smash-kyle-fletcher-detrone-darby-allin-grace-a-nick-wayne",
-   "https://www.catch-newz.com/international/newz/62547-darby-allin-sajoute-au-show-apc-du-9-janvier-2027",
    "https://www.catch-newz.com/international/newz/62560-carte-de-invasion-indy-producciones-sanchez-49-aniversario-arena-neza",
    "https://www.catch-newz.com/international/newz/62556-carte-de-cmll-sin-salida-2027",
-   "https://www.catch-newz.com/international/resultats/62555-resultats-de-cmll-martes-populares-du-29-decembre-2026",
    "https://www.catch-newz.com/international/newz/62545-la-marvelous-a-dit-au-revoir-a-lune-de-ses-catcheuses",
    "https://www.catch-newz.com/international/resultats/62554-resultats-de-bjw-dance-with-deathmatch",
    "https://www.catch-newz.com/chroniques/nos-interviews/62533-interview-exclusive-avec-mathilde-cheffe-decoratrice-et-accessoiriste-pour-final-slam",
@@ -1612,18 +1653,15 @@
    "https://www.catch-newz.com/wwe/newz/62236-la-wwe-va-bientot-adresser-le-futur-de-iyo-sky",
    "https://www.catch-newz.com/international/newz/62224-carte-de-cmll-sabado-de-coliseo-du-19-decembre-2025",
    "https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62233-aew-worlds-end-mjf-est-le-nouveau-champion-mondial",
-   "https://www.catch-newz.com/aew/newz/62232-jon-moxley-remporte-le-aew-continental-classic-2026",
-   "https://www.catch-newz.com/aew/resultats/62231-aew-worlds-end-2026",
-   "https://www.catch-newz.com/wwe/newz/62235-rusev-fait-ses-debuts-a-la-aaa-a-guerra-de-titanes"
+   "https://www.catch-newz.com/aew/newz/62233-aew-worlds-end-mjf-est-le-nouveau-champion-mondial"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 14 nouveaux articles lus sur la page d'accueil (14 liens)",
+  "Catch-Newz": "pas de flux RSS : 7 nouveaux articles lus sur la page d'accueil (7 liens)",
   "VOXcatch": "9 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "0 nouvelles vidéos",
-  "YouTube AEW": "4 nouvelles vidéos",
+  "YouTube WWE": "8 nouvelles vidéos",
+  "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
   "YouTube TNA": "0 nouvelles vidéos",
