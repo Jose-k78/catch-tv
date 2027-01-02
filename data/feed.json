@@ -1,14 +1,49 @@
 {
- "at": "2027-01-02T08:18:19.710Z",
+ "at": "2027-01-02T15:42:20.022Z",
  "items": [
   {
-   "t": "Charlotte Flair débute 2027 comme nouvelle championne à SmackDown",
-   "u": "https://www.catch-newz.com/wwe/newz/62564-charlotte-flair-debute-2027-comme-nouvelle-championne-a-smackdown",
+   "t": "Carte de CMLL Sabado De Coliseo du 2 janvier 2027",
+   "u": "https://www.catch-newz.com/international/newz/62574-carte-de-cmll-sabado-de-coliseo-du-2-janvier-2027",
    "s": "Catch-Newz",
    "d": "2027-01-02",
    "tags": [
-    "WWE",
-    "SmackDown"
+    "CMLL"
+   ]
+  },
+  {
+   "t": "Carte de AEW Dynasty 2027",
+   "u": "https://www.catch-newz.com/aew/newz/62568-carte-de-aew-dynasty-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "AEW"
+   ]
+  },
+  {
+   "t": "Carte de Stardom New Year Dream 2027",
+   "u": "https://www.catch-newz.com/international/newz/62575-carte-de-stardom-new-year-dream-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "Stardom"
+   ]
+  },
+  {
+   "t": "Résultats de CMLL Sin Salida 2027",
+   "u": "https://www.catch-newz.com/international/resultats/62573-resultats-de-cmll-sin-salida-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "CMLL"
+   ]
+  },
+  {
+   "t": "La TNA dévoile le lieu de Victory Road 2027",
+   "u": "https://www.catch-newz.com/international/newz/62569-la-tna-devoile-le-lieu-de-victory-road-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "TNA"
    ]
   },
   {
@@ -22,21 +57,40 @@
    ]
   },
   {
-   "t": "Darby Allin s'ajoute au show APC du 9 janvier 2027",
-   "u": "https://www.catch-newz.com/international/newz/62547-darby-allin-sajoute-au-show-apc-du-9-janvier-2027",
+   "t": "Résultats de GLEAT 2026 Final",
+   "u": "https://www.catch-newz.com/international/resultats/62572-resultats-de-gleat-2026-final",
    "s": "Catch-Newz",
    "d": "2027-01-02",
    "tags": []
   },
   {
-   "t": "Sakura Mizushima pose ses valises à l’OZ Academy",
-   "u": "https://www.catch-newz.com/international/newz/62544-sakura-mizushima-pose-ses-valises-a-loz-academy",
+   "t": "Carte de Beyond Wrestling RSP Presents Cannonball Run 2027",
+   "u": "https://www.catch-newz.com/international/newz/62579-carte-de-beyond-wrestling-rsp-presents-cannonball-run-2027",
    "s": "Catch-Newz",
    "d": "2027-01-02",
    "tags": []
   },
   {
-   "t": "WWE SmackDown du 1er janvier : Cody Rhodes vs. Baron Corbin",
+   "t": "Carte de Marigold First Dream 2027",
+   "u": "https://www.catch-newz.com/international/newz/62576-carte-de-marigold-first-dream-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "Marigold"
+   ]
+  },
+  {
+   "t": "WWE SmackDown : Charlotte Flair devient championne des États-Unis",
+   "u": "https://www.voxcatch.fr/2027/01/02/resultats-wwe-smackdown-charlotte-flair-championne-etats-unis/",
+   "s": "VOXcatch",
+   "d": "2027-01-02",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "Résultats de WWE SmackDown du 1er janvier : Cody Rhodes vs. Baron Corbin",
    "u": "https://www.voxcatch.fr/2027/01/02/resultats-wwe-smackdown-1er-janvier-2027/",
    "s": "VOXcatch",
    "d": "2027-01-02",
@@ -64,6 +118,30 @@
     "AEW",
     "Dynamite"
    ]
+  },
+  {
+   "t": "Charlotte Flair débute 2027 comme nouvelle championne à SmackDown",
+   "u": "https://www.catch-newz.com/wwe/newz/62564-charlotte-flair-debute-2027-comme-nouvelle-championne-a-smackdown",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": [
+    "WWE",
+    "SmackDown"
+   ]
+  },
+  {
+   "t": "Darby Allin s'ajoute au show APC du 9 janvier 2027",
+   "u": "https://www.catch-newz.com/international/newz/62547-darby-allin-sajoute-au-show-apc-du-9-janvier-2027",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": []
+  },
+  {
+   "t": "Sakura Mizushima pose ses valises à l’OZ Academy",
+   "u": "https://www.catch-newz.com/international/newz/62544-sakura-mizushima-pose-ses-valises-a-loz-academy",
+   "s": "Catch-Newz",
+   "d": "2027-01-02",
+   "tags": []
   },
   {
    "t": "Andrade El Idolo utilise son contrat et s’offre MJF pour AEW Dynasty 2027",
@@ -165,7 +243,7 @@
    ]
   },
   {
-   "t": "AEW Dynamite New Year’s Smash 2027 : MJF vs. Konosuke Takeshita",
+   "t": "Résultats de AEW Dynamite New Year’s Smash 2027 : MJF vs. Konosuke Takeshita",
    "u": "https://www.voxcatch.fr/2027/01/01/resultats-aew-dynamite-new-years-smash-mjf-konosuke-takeshita/",
    "s": "VOXcatch",
    "d": "2027-01-01",
@@ -452,83 +530,6 @@
    "tags": [
     "WWE",
     "NXT"
-   ]
-  },
-  {
-   "t": "L’ex-patron de PlayStation compare les guerres des consoles au spectacle WWE",
-   "u": "https://www.catch-arena.com/lex-patron-de-playstation-compare-les-guerres-des-consoles-au-spectacle-wwe/",
-   "s": "Catch Arena",
-   "d": "2026-12-31",
-   "tags": [
-    "WWE"
-   ]
-  },
-  {
-   "t": "Kenny Omega évoque un possible match contre Bryan Danielson à AEW Revolution 2027",
-   "u": "https://www.catch-arena.com/kenny-omega-evoque-un-possible-match-contre-bryan-danielson-a-aew-revolution-2027/",
-   "s": "Catch Arena",
-   "d": "2026-12-31",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Kenny Omega révèle avoir tenté un rapprochement entre AEW et WWE avec New Day",
-   "u": "https://www.catch-arena.com/kenny-omega-revele-avoir-tente-un-rapprochement-entre-aew-et-wwe-avec-new-day/",
-   "s": "Catch Arena",
-   "d": "2026-12-31",
-   "tags": [
-    "WWE",
-    "AEW"
-   ]
-  },
-  {
-   "t": "Preview : MLW Fusion du 31 décembre 2026",
-   "u": "https://www.catch-newz.com/international/newz/62526-preview-mlw-fusion-du-31-decembre-2026",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": []
-  },
-  {
-   "t": "L'AEW va augmenter les prix de MyAEW en février 2027",
-   "u": "https://www.catch-newz.com/aew/newz/62519-laew-va-augmenter-les-prix-de-myaew-en-fevrier-2027",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "AEW"
-   ]
-  },
-  {
-   "t": "Comment regarder ''Ringleader Vince McMahon'' au Canada et au Québec ?",
-   "u": "https://www.catch-newz.com/culture/cineserie/62518-comment-regarder-ringleader-vince-mcmahon-au-canada-et-au-quebec",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": []
-  },
-  {
-   "t": "La WWE intéressée par Xia Brookside et M By Elegance de la TNA",
-   "u": "https://www.catch-newz.com/wwe/newz/62516-la-wwe-interessee-par-xia-brookside-et-m-by-elegance-de-la-tna",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "WWE",
-    "TNA"
-   ]
-  },
-  {
-   "t": "Ulka Sasaki expédie Tetsuya Endo et s’adjuge le GHC200 Championship",
-   "u": "https://www.catch-newz.com/international/newz/62520-ulka-sasaki-expedie-tetsuya-endo-et-sadjuge-le-ghc200-championship",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": []
-  },
-  {
-   "t": "NOAH The New Year Eve 2026 : un ancien de la WWE rafle tout lors du Rumble",
-   "u": "https://www.catch-newz.com/international/newz/62514-noah-the-new-year-eve-2026-un-ancien-de-la-wwe-rafle-tout-lors-du-rumble",
-   "s": "Catch-Newz",
-   "d": "2026-12-31",
-   "tags": [
-    "WWE"
    ]
   }
  ],
@@ -1356,8 +1357,16 @@
   "https://www.catch-newz.com/": [
    "https://www.catch-newz.com/wwe/resultats/62549-wwe-smackdown-1-janvier-2027",
    "https://www.catch-newz.com/aew/resultats/62550-aew-dynamite-1-janvier-2027",
-   "https://www.catch-newz.com/wwe/newz/62564-charlotte-flair-debute-2027-comme-nouvelle-championne-a-smackdown",
+   "https://www.catch-newz.com/international/newz/62574-carte-de-cmll-sabado-de-coliseo-du-2-janvier-2027",
+   "https://www.catch-newz.com/aew/newz/62568-carte-de-aew-dynasty-2027",
+   "https://www.catch-newz.com/international/newz/62575-carte-de-stardom-new-year-dream-2027",
+   "https://www.catch-newz.com/international/resultats/62573-resultats-de-cmll-sin-salida-2027",
+   "https://www.catch-newz.com/international/newz/62569-la-tna-devoile-le-lieu-de-victory-road-2027",
    "https://www.catch-newz.com/aew/newz/62561-preview-aew-collision-du-2-janvier-2027",
+   "https://www.catch-newz.com/international/resultats/62572-resultats-de-gleat-2026-final",
+   "https://www.catch-newz.com/international/newz/62579-carte-de-beyond-wrestling-rsp-presents-cannonball-run-2027",
+   "https://www.catch-newz.com/international/newz/62576-carte-de-marigold-first-dream-2027",
+   "https://www.catch-newz.com/wwe/newz/62564-charlotte-flair-debute-2027-comme-nouvelle-championne-a-smackdown",
    "https://www.catch-newz.com/international/newz/62547-darby-allin-sajoute-au-show-apc-du-9-janvier-2027",
    "https://www.catch-newz.com/international/newz/62544-sakura-mizushima-pose-ses-valises-a-loz-academy",
    "https://www.catch-newz.com/international/resultats/62555-resultats-de-cmll-martes-populares-du-29-decembre-2026",
@@ -1645,22 +1654,14 @@
    "https://www.catch-newz.com/aew/newz/62239-le-dream-match-opposant-new-level-aux-young-bucks-approche",
    "https://www.catch-newz.com/international/newz/62250-carte-de-ovw-christmas-chaos-2026",
    "https://www.catch-newz.com/international/resultats/62246-resultats-du-jour-2-de-njpw-road-to-tokyo-dome-2026",
-   "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62244-resultats-de-noah-lethal-odyssey-tour-du-19-decembre-2026",
-   "https://www.catch-newz.com/international/resultats/62245-resultats-de-noah-thanksgiving-2026",
-   "https://www.catch-newz.com/wwe/newz/62238-dominik-mysterio-fait-ses-adieux-a-la-aaa",
-   "https://www.catch-newz.com/aew/newz/62237-swerve-strickland-blesse-suite-a-aew-worlds-end",
-   "https://www.catch-newz.com/wwe/newz/62236-la-wwe-va-bientot-adresser-le-futur-de-iyo-sky",
-   "https://www.catch-newz.com/international/newz/62224-carte-de-cmll-sabado-de-coliseo-du-19-decembre-2025",
-   "https://www.catch-newz.com/international/resultats/62223-resultats-de-cmll-viernes-espectacular-du-18-decembre-2026",
-   "https://www.catch-newz.com/aew/newz/62233-aew-worlds-end-mjf-est-le-nouveau-champion-mondial"
+   "https://www.catch-newz.com/international/resultats/62248-resultats-de-cmll-sabado-de-coliseo-du-19-decembre-2026"
   ]
  },
  "diag": {
-  "Catch-Newz": "pas de flux RSS : 7 nouveaux articles lus sur la page d'accueil (7 liens)",
-  "VOXcatch": "9 articles (7 j)",
+  "Catch-Newz": "pas de flux RSS : 11 nouveaux articles lus sur la page d'accueil (11 liens)",
+  "VOXcatch": "10 articles (7 j)",
   "Catch Arena": "10 articles (7 j)",
-  "YouTube WWE": "8 nouvelles vidéos",
+  "YouTube WWE": "0 nouvelles vidéos",
   "YouTube AEW": "0 nouvelles vidéos",
   "YouTube ROH": "0 nouvelles vidéos",
   "YouTube CMLL": "0 nouvelles vidéos",
